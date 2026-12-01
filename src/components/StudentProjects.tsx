@@ -159,7 +159,7 @@ export default function StudentProjects() {
             </div>
           </div>
           <a
-            href="#pilot"
+            href="#lms-walkthrough"
             className="shrink-0 rounded-xl bg-[#F7F9FC] border border-slate-200 px-4 py-2 font-mono text-xs font-semibold text-[#0F172A] hover:bg-slate-100 transition-colors"
           >
             Request Full Student Archive

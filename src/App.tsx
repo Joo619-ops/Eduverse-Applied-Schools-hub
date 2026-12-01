@@ -6,7 +6,6 @@ import Certifications from './components/Certifications';
 import TrustAccreditation from './components/TrustAccreditation';
 import LmsWalkthrough from './components/LmsWalkthrough';
 import OperationalModel from './components/OperationalModel';
-import PilotCTA from './components/PilotCTA';
 import Footer from './components/Footer';
 import CursorAura from './components/ui/CursorAura';
 import ScrollProgress from './components/ui/ScrollProgress';
@@ -25,7 +24,6 @@ export default function App() {
         <TrustAccreditation />
         <LmsWalkthrough />
         <OperationalModel />
-        <PilotCTA />
       </main>
       <Footer />
     </div>

@@ -10,7 +10,6 @@ const links = [
   { label: 'LMS Tour', href: '#lms-walkthrough' },
   { label: 'Standards', href: '#standards' },
   { label: 'Operations', href: '#how-it-works' },
-  { label: 'Pilot', href: '#pilot' },
 ];
 
 export default function Navbar() {
@@ -58,7 +57,7 @@ export default function Navbar() {
           </nav>
 
           {/* Tactile Royal Button */}
-          <RoyalButton href="#pilot" variant="secondary" size="sm">
+          <RoyalButton href="#lms-walkthrough" variant="secondary" size="sm">
             Book a Demo
           </RoyalButton>
         </div>
@@ -95,7 +94,7 @@ export default function Navbar() {
                 </a>
               ))}
               <RoyalButton
-                href="#pilot"
+                href="#lms-walkthrough"
                 variant="primary"
                 size="sm"
                 className="mt-3 w-full"
