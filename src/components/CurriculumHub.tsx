@@ -43,7 +43,7 @@ const phaseItemVariants = {
   },
 };
 
-export default function CurriculumHub() {
+export default function CurriculumHub({ embedded = false }: { embedded?: boolean }) {
   const [expandedTrack, setExpandedTrack] = useState<string | null>(null);
   const [modalData, setModalData] = useState<{
     track: Track;
@@ -54,11 +54,9 @@ export default function CurriculumHub() {
   const toggleTrack = (id: string) =>
     setExpandedTrack((prev) => (prev === id ? null : id));
 
-  return (
-    <section id="tracks" className="relative bg-[#F7F9FC] pt-14 pb-24 sm:pt-18 sm:pb-32">
-      <div className="mx-auto max-w-6xl px-6">
-        
-        {/* Section Heading — Editorial Scroll Reveal */}
+  const content = (
+    <>
+      {!embedded && (
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -73,6 +71,7 @@ export default function CurriculumHub() {
             Select a discipline to inspect phase progression, academic frameworks, and sample literature.
           </p>
         </motion.div>
+      )}
 
         {/* 4 Track Cards with 3D Tilt, Glossy Sheen, and Lively Lift */}
         <div className="grid gap-6 sm:grid-cols-2">
@@ -264,8 +263,6 @@ export default function CurriculumHub() {
           </div>
         </motion.div>
 
-      </div>
-
       {/* Cinematic Interactive Modal */}
       <AnimatePresence>
         {modalData && (
@@ -277,6 +274,14 @@ export default function CurriculumHub() {
           />
         )}
       </AnimatePresence>
+    </>
+  );
+
+  if (embedded) return content;
+
+  return (
+    <section id="tracks" className="relative bg-[#F7F9FC] pt-14 pb-24 sm:pt-18 sm:pb-32">
+      <div className="mx-auto max-w-6xl px-6">{content}</div>
     </section>
   );
 }

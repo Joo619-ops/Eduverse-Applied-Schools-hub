@@ -6,6 +6,9 @@ import MagicCard from './ui/MagicCard';
 
 export default function StudentProjects() {
   const [selectedProject, setSelectedProject] = useState<StudentProject | null>(null);
+  const [showAll, setShowAll] = useState(false);
+
+  const visibleProjects = showAll ? studentProjects : studentProjects.slice(0, 3);
 
   return (
     <section id="projects" className="relative bg-[#F7F9FC] py-24 sm:py-32 border-t border-slate-200/60">
@@ -33,9 +36,9 @@ export default function StudentProjects() {
           </motion.div>
         </div>
 
-        {/* ── 3D Video Showcase Cards Grid (Unified Stream, No Categories) ── */}
+        {/* ── 3D Video Showcase Cards Grid (3 Featured + Expandable Full Showcase) ── */}
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {studentProjects.map((project, i) => (
+          {visibleProjects.map((project, i) => (
             <motion.div
               key={project.id}
               initial={{ opacity: 0, y: 24 }}
@@ -136,6 +139,22 @@ export default function StudentProjects() {
             </motion.div>
           ))}
         </div>
+
+        {studentProjects.length > 3 && (
+          <div className="mt-10 flex justify-center">
+            <button
+              type="button"
+              onClick={() => setShowAll((prev) => !prev)}
+              className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-6 py-2.5 text-xs font-bold text-[#150568] shadow-sm transition hover:border-[#6843E6]/50 hover:text-[#6843E6]"
+            >
+              <span>
+                {showAll
+                  ? 'Show Fewer Projects'
+                  : `View All ${studentProjects.length} Student Projects (+${studentProjects.length - 3} More)`}
+              </span>
+            </button>
+          </div>
+        )}
 
         {/* ── Additional Note Band ── */}
         <motion.div

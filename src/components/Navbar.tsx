@@ -4,13 +4,10 @@ import { Menu, X } from 'lucide-react';
 import RoyalButton from './ui/RoyalButton';
 
 const links = [
-  { label: 'Tracks', href: '#tracks' },
-  { label: 'Tech Plans', href: '#study-plans' },
-  { label: 'Business Plans', href: '#business-study-plans' },
+  { label: 'Programs & Plans', href: '#tracks' },
   { label: 'Projects', href: '#projects' },
-  { label: 'Certificates', href: '#certificates' },
   { label: 'LMS Tour', href: '#lms-walkthrough' },
-  { label: 'Standards', href: '#standards' },
+  { label: 'Accreditations', href: '#certificates' },
   { label: 'Operations', href: '#how-it-works' },
 ];
 

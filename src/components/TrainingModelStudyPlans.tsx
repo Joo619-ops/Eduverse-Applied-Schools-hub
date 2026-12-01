@@ -11,9 +11,6 @@ import {
   X,
   FileText,
   ListChecks,
-  GraduationCap,
-  HeartHandshake,
-  Sparkles,
 } from 'lucide-react';
 import {
   trainingStages,
@@ -27,7 +24,6 @@ import {
   type BookStage,
 } from '../data/hubData';
 import MagicCard from './ui/MagicCard';
-import RoyalButton from './ui/RoyalButton';
 import StudyPlanFlipbook, { type FlipbookPage } from './StudyPlanFlipbook';
 
 type StudyModelKind = 'book' | 'training';
@@ -38,8 +34,15 @@ type ModalState =
   | { kind: 'book-grade'; grade: BookGrade }
   | { kind: 'book-stage'; stage: BookStage; pages: FlipbookPage[] };
 
-export default function TrainingModelStudyPlans() {
-  const [activeModel, setActiveModel] = useState<StudyModelKind>('book');
+interface Props {
+  mode?: StudyModelKind;
+  embedded?: boolean;
+}
+
+export default function TrainingModelStudyPlans({
+  mode = 'book',
+  embedded = false,
+}: Props) {
   const [activeBookStageId, setActiveBookStageId] = useState<string>(bookStages[0].id);
   const [activeTrainingStageId, setActiveTrainingStageId] = useState<string>(
     trainingStages[0].id
@@ -93,501 +96,345 @@ export default function TrainingModelStudyPlans() {
     setModalView('flipbook');
   };
 
-  return (
-    <section
-      id="study-plans"
-      className="relative border-t border-slate-200/70 bg-[#F7F9FC] py-24 sm:py-32"
-    >
-      <div className="mx-auto max-w-6xl px-6">
-        {/* Section Header */}
-        <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.2 }}
-            transition={{ duration: 0.55, ease: [0.16, 1, 0.3, 1] }}
-            className="max-w-2xl"
-          >
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#6843E6]/20 bg-[#6843E6]/5 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-[#6843E6]">
-              <Layers size={14} />
-              Academic Study Plans · Tech Book &amp; Training Models
+  const innerContent = (
+    <div>
+      {/* ═══════════════════════════════════════════════════════════════════════ */}
+      {/* MODEL A: TECH BOOK MODEL (Grades 1–9 across 3 Stages)                   */}
+      {/* ═══════════════════════════════════════════════════════════════════════ */}
+      {mode === 'book' && (
+        <div>
+          {/* Compact Top Bar: Description + Full PDF Download */}
+          <div className="mb-5 flex flex-col gap-3 rounded-2xl border border-slate-200/80 bg-white px-5 py-4 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <div className="flex items-center gap-2">
+                <span className="rounded-full bg-[#2C1B54]/10 px-2.5 py-0.5 text-[11px] font-bold text-[#2C1B54]">
+                  Tech Book Model · Grades 1–9
+                </span>
+                <span className="text-xs font-medium text-[#6843E6]">
+                  11-Week School Term
+                </span>
+              </div>
+              <p className="mt-1 text-xs text-[#64748B]">
+                4 Coding + 4 AI + 2 Cybersecurity + 1 Final Tech Capstone Project + Parents&apos; Corner.
+              </p>
             </div>
-            <h2 className="mt-4 font-heading text-3xl font-bold tracking-tight text-[#0F172A] sm:text-4xl">
-              Complete Term &amp; Intensive Study Plans
-            </h2>
-            <p className="mt-3 text-base leading-relaxed text-[#64748B]">
-              Switch between our 11-Week Tech Book Curriculum (Grades 1–9) and our 24-Level
-              Applied Intensive Track—complete with interactive 3D flipbooks and downloadable PDFs.
-            </p>
-          </motion.div>
+            <a
+              href={BOOK_MODEL_FULL_PDF}
+              download
+              className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-[#2C1B54] px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-[#3B2570]"
+            >
+              <Download size={14} />
+              <span>Download Full Book Model PDF (G1–G9)</span>
+            </a>
+          </div>
 
-          {/* Primary Master Action */}
-          <div className="flex flex-wrap items-center gap-3 shrink-0">
-            {activeModel === 'book' ? (
-              <RoyalButton href={BOOK_MODEL_FULL_PDF} download variant="primary" size="md">
-                <Download size={15} />
-                <span>Download Full Book Model PDF (G1–G9)</span>
-              </RoyalButton>
-            ) : (
-              <RoyalButton
+          {/* 3 Stage Tabs */}
+          <div className="flex gap-2 overflow-x-auto pb-2">
+            {bookStages.map((stage) => {
+              const isActive = stage.id === activeBookStageId;
+              return (
+                <button
+                  key={stage.id}
+                  type="button"
+                  onClick={() => setActiveBookStageId(stage.id)}
+                  className={`flex shrink-0 items-center gap-2 rounded-xl border px-3.5 py-2 text-xs font-bold transition-all ${
+                    isActive
+                      ? 'border-[#2C1B54] bg-[#2C1B54] text-white shadow-sm'
+                      : 'border-slate-200 bg-white text-slate-700 hover:border-[#6843E6]/40'
+                  }`}
+                >
+                  <span>{stage.label}</span>
+                  <span
+                    className={`rounded-full px-2 py-0.5 text-[10px] ${
+                      isActive ? 'bg-white/15 text-[#C29FFA]' : 'bg-slate-100 text-slate-500'
+                    }`}
+                  >
+                    {stage.gradeRange}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+
+          {/* Stage Quick Actions Bar */}
+          <div className="mt-3 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-200/70 bg-white/80 px-4 py-2.5">
+            <span className="flex items-center gap-2 text-xs font-medium text-[#64748B]">
+              <FileText size={14} className="text-[#2C1B54]" />
+              {activeBookStage.description}
+            </span>
+            <div className="flex items-center gap-4 shrink-0">
+              <button
+                type="button"
+                onClick={() => openBookStageFlipbook(activeBookStage)}
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#6843E6] hover:text-[#2C1B54]"
+              >
+                <BookOpen size={13} />
+                <span>Flip Stage Book</span>
+              </button>
+              <a
+                href={activeBookStage.pdfUrl}
+                download
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#2C1B54] hover:text-[#6843E6]"
+              >
+                <Download size={13} />
+                <span>Download Stage PDF</span>
+              </a>
+            </div>
+          </div>
+
+          {/* Compact Grade Cards (Numerically Sorted Grades 1–9) */}
+          <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {currentBookGrades.map((gradeItem) => (
+              <MagicCard
+                key={gradeItem.grade}
+                theme="light"
+                className="flex flex-col justify-between overflow-hidden bg-white p-0 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#2C1B54]/30 hover:shadow-md"
+              >
+                <div>
+                  {/* Compact Thumbnail Header */}
+                  <button
+                    type="button"
+                    onClick={() => openBookGradeFlipbook(gradeItem)}
+                    className="group relative block aspect-[16/9] w-full overflow-hidden border-b border-slate-100 bg-slate-100 text-left"
+                  >
+                    <img
+                      src={gradeItem.p1Image}
+                      alt={`Grade ${gradeItem.grade} Book Study Plan Page 1`}
+                      loading="lazy"
+                      className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#16082B]/75 via-transparent to-transparent" />
+                    <div className="absolute inset-x-3 bottom-2.5 flex items-center justify-between">
+                      <span className="rounded-full bg-white/95 px-2.5 py-0.5 text-xs font-bold text-[#2C1B54] shadow-sm">
+                        Grade {gradeItem.grade}
+                      </span>
+                      <span className="rounded-full bg-[#2C1B54]/85 px-2 py-0.5 text-[10px] font-semibold text-white">
+                        11-Week Term
+                      </span>
+                    </div>
+                  </button>
+
+                  {/* Compact Track Pills Summary */}
+                  <div className="p-4 space-y-1.5 text-[11px] leading-snug">
+                    <div className="flex items-start gap-1.5">
+                      <Code2 size={13} className="mt-0.5 shrink-0 text-[#6843E6]" />
+                      <p className="text-slate-600 line-clamp-1">
+                        <span className="font-bold text-[#0F172A]">Coding: </span>
+                        {gradeItem.tracks.coding}
+                      </p>
+                    </div>
+                    <div className="flex items-start gap-1.5">
+                      <Brain size={13} className="mt-0.5 shrink-0 text-[#0096D6]" />
+                      <p className="text-slate-600 line-clamp-1">
+                        <span className="font-bold text-[#0F172A]">AI: </span>
+                        {gradeItem.tracks.ai}
+                      </p>
+                    </div>
+                    <div className="flex items-start gap-1.5">
+                      <ShieldCheck size={13} className="mt-0.5 shrink-0 text-emerald-600" />
+                      <p className="text-slate-600 line-clamp-1">
+                        <span className="font-bold text-[#0F172A]">Cyber: </span>
+                        {gradeItem.tracks.cybersecurity}
+                      </p>
+                    </div>
+                    <div className="flex items-start gap-1.5">
+                      <Rocket size={13} className="mt-0.5 shrink-0 text-[#2C1B54]" />
+                      <p className="text-slate-600 line-clamp-1">
+                        <span className="font-bold text-[#0F172A]">Capstone: </span>
+                        {gradeItem.tracks.capstone}
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Actions */}
+                <div className="grid grid-cols-2 gap-2 border-t border-slate-100 bg-[#F7F9FC]/60 p-3">
+                  <button
+                    type="button"
+                    onClick={() => openBookGradeFlipbook(gradeItem)}
+                    className="inline-flex items-center justify-center gap-1.5 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-[11px] font-semibold text-[#0F172A] transition hover:border-[#2C1B54]/40 hover:text-[#2C1B54]"
+                  >
+                    <BookOpen size={12} />
+                    <span>Preview Study Plan</span>
+                  </button>
+                  <a
+                    href={gradeItem.pdfUrl}
+                    download
+                    className="inline-flex items-center justify-center gap-1.5 rounded-lg bg-[#2C1B54] px-2.5 py-1.5 text-[11px] font-semibold text-white transition hover:bg-[#3B2570]"
+                  >
+                    <Download size={12} />
+                    <span>Download Grade PDF</span>
+                  </a>
+                </div>
+              </MagicCard>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {/* ═══════════════════════════════════════════════════════════════════════ */}
+      {/* MODEL B: TRAINING MODEL (24 Levels across 4 Stages)                     */}
+      {/* ═══════════════════════════════════════════════════════════════════════ */}
+      {mode === 'training' && (
+        <div>
+          {/* Compact Top Bar */}
+          <div className="mb-5 flex flex-col gap-3 rounded-2xl border border-slate-200/80 bg-white px-5 py-4 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <div className="flex items-center gap-2">
+                <span className="rounded-full bg-[#2C1B54]/10 px-2.5 py-0.5 text-[11px] font-bold text-[#2C1B54]">
+                  Training Model · 24 Levels
+                </span>
+                <span className="text-xs font-medium text-[#6843E6]">
+                  Applied Intensive Track (KG3–G12)
+                </span>
+              </div>
+              <p className="mt-1 text-xs text-[#64748B]">
+                Progressive intensive program (12 applied lessons per level: 4 Programming + 4 AI + 4 Cybersecurity).
+              </p>
+            </div>
+            <a
+              href={activeTrainingStage.pdfUrl}
+              download
+              className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-[#2C1B54] px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-[#3B2570]"
+            >
+              <Download size={14} />
+              <span>Download Stage PDF ({activeTrainingStage.levelRange})</span>
+            </a>
+          </div>
+
+          {/* 4 Stage Tabs */}
+          <div className="flex gap-2 overflow-x-auto pb-2">
+            {trainingStages.map((stage) => {
+              const isActive = stage.id === activeTrainingStageId;
+              return (
+                <button
+                  key={stage.id}
+                  type="button"
+                  onClick={() => setActiveTrainingStageId(stage.id)}
+                  className={`flex shrink-0 items-center gap-2 rounded-xl border px-3.5 py-2 text-xs font-bold transition-all ${
+                    isActive
+                      ? 'border-[#2C1B54] bg-[#2C1B54] text-white shadow-sm'
+                      : 'border-slate-200 bg-white text-slate-700 hover:border-[#6843E6]/40'
+                  }`}
+                >
+                  <span>{stage.label}</span>
+                  <span
+                    className={`rounded-full px-2 py-0.5 text-[10px] ${
+                      isActive ? 'bg-white/15 text-[#C29FFA]' : 'bg-slate-100 text-slate-500'
+                    }`}
+                  >
+                    {stage.levelRange}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+
+          {/* Stage Quick Actions Bar */}
+          <div className="mt-3 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-200/70 bg-white/80 px-4 py-2.5">
+            <span className="flex items-center gap-2 text-xs font-medium text-[#64748B]">
+              <Layers size={14} className="text-[#2C1B54]" />
+              {activeTrainingStage.description}
+            </span>
+            <div className="flex items-center gap-4 shrink-0">
+              <button
+                type="button"
+                onClick={() => openTrainingStageFlipbook(activeTrainingStage)}
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#6843E6] hover:text-[#2C1B54]"
+              >
+                <BookOpen size={13} />
+                <span>Flip Stage Book</span>
+              </button>
+              <a
                 href={activeTrainingStage.pdfUrl}
                 download
-                variant="primary"
-                size="md"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#2C1B54] hover:text-[#6843E6]"
               >
-                <Download size={15} />
-                <span>Download Full Stage PDF ({activeTrainingStage.levelRange})</span>
-              </RoyalButton>
-            )}
+                <Download size={13} />
+                <span>Download Full Stage PDF</span>
+              </a>
+            </div>
           </div>
-        </div>
 
-        {/* ── Model Switcher (Book Model vs Training Model) ── */}
-        <div className="mt-10 grid gap-4 md:grid-cols-2">
-          <button
-            type="button"
-            onClick={() => setActiveModel('book')}
-            className={`group relative flex flex-col items-start rounded-3xl border p-5 text-left transition-all duration-200 sm:p-6 ${
-              activeModel === 'book'
-                ? 'border-[#2C1B54] bg-[#2C1B54] text-white shadow-xl shadow-[#2C1B54]/15'
-                : 'border-slate-200 bg-white text-[#0F172A] hover:border-[#6843E6]/40'
-            }`}
-          >
-            <div className="flex w-full items-center justify-between gap-3">
-              <div className="flex items-center gap-2.5">
-                <span
-                  className={`flex h-9 w-9 items-center justify-center rounded-xl ${
-                    activeModel === 'book'
-                      ? 'bg-white/15 text-[#C29FFA]'
-                      : 'bg-[#2C1B54]/10 text-[#2C1B54]'
-                  }`}
-                >
-                  <GraduationCap size={18} />
-                </span>
-                <div>
-                  <div className="font-heading text-base font-bold sm:text-lg">
-                    Tech Book Model
-                  </div>
-                  <div
-                    className={`text-xs font-semibold ${
-                      activeModel === 'book' ? 'text-[#C29FFA]' : 'text-[#6843E6]'
-                    }`}
-                  >
-                    Grades 1–9 • 11-Week Term
-                  </div>
-                </div>
-              </div>
-              <span
-                className={`rounded-full px-3 py-1 text-[11px] font-bold uppercase tracking-wide ${
-                  activeModel === 'book'
-                    ? 'bg-white text-[#2C1B54]'
-                    : 'bg-slate-100 text-slate-500'
-                }`}
+          {/* Compact Level Cards (Numerically Sorted) */}
+          <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {currentTrainingLevels.map((lvl) => (
+              <MagicCard
+                key={lvl.level}
+                theme="light"
+                className="flex flex-col justify-between overflow-hidden bg-white p-0 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#2C1B54]/30 hover:shadow-md"
               >
-                9 Grades
-              </span>
-            </div>
-            <p
-              className={`mt-3 text-xs leading-relaxed sm:text-sm ${
-                activeModel === 'book' ? 'text-slate-200' : 'text-[#64748B]'
-              }`}
-            >
-              Schoolbook curriculum synced with the academic term (11 weeks: 4 Coding + 4 AI + 2
-              Cybersecurity + 1 Final Tech Capstone Project + Parents&apos; Corner).
-            </p>
-          </button>
-
-          <button
-            type="button"
-            onClick={() => setActiveModel('training')}
-            className={`group relative flex flex-col items-start rounded-3xl border p-5 text-left transition-all duration-200 sm:p-6 ${
-              activeModel === 'training'
-                ? 'border-[#2C1B54] bg-[#2C1B54] text-white shadow-xl shadow-[#2C1B54]/15'
-                : 'border-slate-200 bg-white text-[#0F172A] hover:border-[#6843E6]/40'
-            }`}
-          >
-            <div className="flex w-full items-center justify-between gap-3">
-              <div className="flex items-center gap-2.5">
-                <span
-                  className={`flex h-9 w-9 items-center justify-center rounded-xl ${
-                    activeModel === 'training'
-                      ? 'bg-white/15 text-[#C29FFA]'
-                      : 'bg-[#2C1B54]/10 text-[#2C1B54]'
-                  }`}
-                >
-                  <Sparkles size={18} />
-                </span>
                 <div>
-                  <div className="font-heading text-base font-bold sm:text-lg">
-                    Training Model
-                  </div>
-                  <div
-                    className={`text-xs font-semibold ${
-                      activeModel === 'training' ? 'text-[#C29FFA]' : 'text-[#6843E6]'
-                    }`}
-                  >
-                    24 Levels • Applied Intensive
-                  </div>
-                </div>
-              </div>
-              <span
-                className={`rounded-full px-3 py-1 text-[11px] font-bold uppercase tracking-wide ${
-                  activeModel === 'training'
-                    ? 'bg-white text-[#2C1B54]'
-                    : 'bg-slate-100 text-slate-500'
-                }`}
-              >
-                24 Levels
-              </span>
-            </div>
-            <p
-              className={`mt-3 text-xs leading-relaxed sm:text-sm ${
-                activeModel === 'training' ? 'text-slate-200' : 'text-[#64748B]'
-              }`}
-            >
-              Progressive intensive applied program (12 lessons per level: 4 Programming + 4 AI +
-              4 Cybersecurity) extending through High School (Grade 10+).
-            </p>
-          </button>
-        </div>
-
-        {/* ═══════════════════════════════════════════════════════════════════════ */}
-        {/* MODEL A: BOOK MODEL (Grades 1–9 across 3 Stages)                        */}
-        {/* ═══════════════════════════════════════════════════════════════════════ */}
-        {activeModel === 'book' && (
-          <div className="mt-8">
-            {/* 3 Stage Tabs */}
-            <div className="flex gap-2.5 overflow-x-auto pb-2">
-              {bookStages.map((stage) => {
-                const isActive = stage.id === activeBookStageId;
-                return (
                   <button
-                    key={stage.id}
-                    onClick={() => setActiveBookStageId(stage.id)}
-                    className={`group flex shrink-0 flex-col items-start rounded-2xl border px-4 py-3 text-left transition-all duration-200 ${
-                      isActive
-                        ? 'border-[#2C1B54] bg-[#2C1B54] text-white shadow-md shadow-[#2C1B54]/15'
-                        : 'border-slate-200 bg-white text-slate-700 hover:border-[#6843E6]/40'
-                    }`}
+                    type="button"
+                    onClick={() => openTrainingLevelFlipbook(lvl)}
+                    className="group relative block aspect-[16/9] w-full overflow-hidden border-b border-slate-100 bg-slate-100 text-left"
                   >
-                    <span className="text-xs font-bold tracking-tight sm:text-sm">
-                      {stage.label}
-                    </span>
-                    <span
-                      className={`mt-0.5 text-[11px] font-medium ${
-                        isActive ? 'text-[#C29FFA]' : 'text-slate-400'
-                      }`}
-                    >
-                      {stage.gradeRange}
-                    </span>
+                    <img
+                      src={lvl.p1Image}
+                      alt={`Level ${lvl.level} Study Plan Page 1`}
+                      loading="lazy"
+                      className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#16082B]/75 via-transparent to-transparent" />
+                    <div className="absolute inset-x-3 bottom-2.5 flex items-center justify-between">
+                      <span className="rounded-full bg-white/95 px-2.5 py-0.5 text-xs font-bold text-[#2C1B54] shadow-sm">
+                        Level {lvl.level}
+                      </span>
+                      <span className="rounded-full bg-[#2C1B54]/85 px-2 py-0.5 text-[10px] font-semibold text-white">
+                        12 Lessons
+                      </span>
+                    </div>
                   </button>
-                );
-              })}
-            </div>
 
-            {/* Book Stage Action Banner */}
-            <div className="mt-4 flex flex-col gap-3 rounded-2xl border border-slate-200/80 bg-white px-5 py-4 sm:flex-row sm:items-center sm:justify-between">
-              <div className="flex items-center gap-3">
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#2C1B54]/10 text-[#2C1B54]">
-                  <FileText size={16} />
-                </span>
-                <div>
-                  <p className="text-sm font-bold text-[#0F172A]">
-                    {activeBookStage.label} ({activeBookStage.gradeRange})
-                  </p>
-                  <p className="text-xs text-[#64748B]">{activeBookStage.description}</p>
-                </div>
-              </div>
-              <div className="flex flex-wrap items-center gap-4 shrink-0">
-                <button
-                  type="button"
-                  onClick={() => openBookStageFlipbook(activeBookStage)}
-                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#6843E6] hover:text-[#2C1B54] transition-colors"
-                >
-                  <BookOpen size={14} />
-                  <span>Flip Stage Book</span>
-                </button>
-                <a
-                  href={activeBookStage.pdfUrl}
-                  download
-                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#2C1B54] hover:text-[#6843E6] transition-colors"
-                >
-                  <Download size={14} />
-                  <span>Download Full Stage PDF</span>
-                </a>
-              </div>
-            </div>
-
-            {/* Book Model Grade Cards (Numerically Sorted Grades 1–9) */}
-            <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {currentBookGrades.map((gradeItem) => (
-                <MagicCard
-                  key={gradeItem.grade}
-                  theme="light"
-                  className="flex flex-col justify-between overflow-hidden bg-white p-0 transition-all duration-300 hover:-translate-y-1 hover:border-[#2C1B54]/25 hover:shadow-[0_16px_35px_rgba(44,27,84,0.06)]"
-                >
-                  <div>
-                    {/* Thumbnail Preview of Grade Page 1 */}
-                    <button
-                      type="button"
-                      onClick={() => openBookGradeFlipbook(gradeItem)}
-                      className="group relative block aspect-[16/10] w-full overflow-hidden border-b border-slate-100 bg-slate-100 text-left"
-                    >
-                      <img
-                        src={gradeItem.p1Image}
-                        alt={`Grade ${gradeItem.grade} Book Study Plan Page 1`}
-                        loading="lazy"
-                        className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-t from-[#16082B]/75 via-transparent to-transparent opacity-85" />
-                      <div className="absolute inset-x-3 bottom-3 flex items-center justify-between">
-                        <span className="rounded-full bg-white/95 px-3 py-1 text-xs font-bold text-[#2C1B54] shadow-sm">
-                          Grade {gradeItem.grade}
-                        </span>
-                        <span className="rounded-full bg-[#2C1B54]/85 px-2.5 py-1 text-[10px] font-semibold text-white backdrop-blur-sm">
-                          11-Week Term
-                        </span>
-                      </div>
-                    </button>
-
-                    {/* Card Body: 3 Tech Tracks + Week 11 Capstone */}
-                    <div className="p-5">
-                      <div className="flex items-center justify-between text-[11px] font-semibold text-slate-400">
-                        <span>{gradeItem.stage}</span>
-                        <span>3 Tech Tracks + Capstone</span>
-                      </div>
-
-                      <div className="mt-3.5 space-y-2 text-xs leading-relaxed">
-                        <div className="flex items-start gap-2">
-                          <Code2 size={14} className="mt-0.5 shrink-0 text-[#6843E6]" />
-                          <p className="text-slate-600 line-clamp-2">
-                            <span className="font-semibold text-[#0F172A]">Coding: </span>
-                            {gradeItem.tracks.coding}
-                          </p>
-                        </div>
-                        <div className="flex items-start gap-2">
-                          <Brain size={14} className="mt-0.5 shrink-0 text-[#0096D6]" />
-                          <p className="text-slate-600 line-clamp-2">
-                            <span className="font-semibold text-[#0F172A]">AI: </span>
-                            {gradeItem.tracks.ai}
-                          </p>
-                        </div>
-                        <div className="flex items-start gap-2">
-                          <ShieldCheck
-                            size={14}
-                            className="mt-0.5 shrink-0 text-emerald-600"
-                          />
-                          <p className="text-slate-600 line-clamp-2">
-                            <span className="font-semibold text-[#0F172A]">
-                              Cybersecurity:{' '}
-                            </span>
-                            {gradeItem.tracks.cybersecurity}
-                          </p>
-                        </div>
-                        <div className="flex items-start gap-2">
-                          <Rocket size={14} className="mt-0.5 shrink-0 text-[#2C1B54]" />
-                          <p className="text-slate-600 line-clamp-2">
-                            <span className="font-semibold text-[#0F172A]">
-                              Week 11 Capstone:{' '}
-                            </span>
-                            {gradeItem.tracks.capstone}
-                          </p>
-                        </div>
-                      </div>
+                  <div className="p-4 space-y-1.5 text-[11px] leading-snug">
+                    <div className="flex items-start gap-1.5">
+                      <Code2 size={13} className="mt-0.5 shrink-0 text-[#6843E6]" />
+                      <p className="text-slate-600 line-clamp-1">
+                        <span className="font-bold text-[#0F172A]">Code: </span>
+                        {lvl.curriculum.programming}
+                      </p>
+                    </div>
+                    <div className="flex items-start gap-1.5">
+                      <Brain size={13} className="mt-0.5 shrink-0 text-[#0096D6]" />
+                      <p className="text-slate-600 line-clamp-1">
+                        <span className="font-bold text-[#0F172A]">AI: </span>
+                        {lvl.curriculum.ai}
+                      </p>
+                    </div>
+                    <div className="flex items-start gap-1.5">
+                      <ShieldCheck size={13} className="mt-0.5 shrink-0 text-emerald-600" />
+                      <p className="text-slate-600 line-clamp-1">
+                        <span className="font-bold text-[#0F172A]">Cyber: </span>
+                        {lvl.curriculum.cybersecurity}
+                      </p>
                     </div>
                   </div>
-
-                  {/* Card Footer Actions */}
-                  <div className="grid grid-cols-2 gap-2.5 border-t border-slate-100 bg-[#F7F9FC]/60 p-4">
-                    <button
-                      type="button"
-                      onClick={() => openBookGradeFlipbook(gradeItem)}
-                      className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-[#0F172A] transition hover:border-[#2C1B54]/40 hover:text-[#2C1B54]"
-                    >
-                      <BookOpen size={13} />
-                      <span>Preview Study Plan</span>
-                    </button>
-                    <a
-                      href={gradeItem.pdfUrl}
-                      download
-                      className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#2C1B54] px-3 py-2 text-xs font-semibold text-white transition hover:bg-[#3B2570]"
-                    >
-                      <Download size={13} />
-                      <span>Download Grade PDF</span>
-                    </a>
-                  </div>
-                </MagicCard>
-              ))}
-            </div>
-          </div>
-        )}
-
-        {/* ═══════════════════════════════════════════════════════════════════════ */}
-        {/* MODEL B: TRAINING MODEL (24 Levels across 4 Stages)                     */}
-        {/* ═══════════════════════════════════════════════════════════════════════ */}
-        {activeModel === 'training' && (
-          <div className="mt-8">
-            {/* 4 Stage Tabs */}
-            <div className="flex gap-2.5 overflow-x-auto pb-2">
-              {trainingStages.map((stage) => {
-                const isActive = stage.id === activeTrainingStageId;
-                return (
-                  <button
-                    key={stage.id}
-                    onClick={() => setActiveTrainingStageId(stage.id)}
-                    className={`group flex shrink-0 flex-col items-start rounded-2xl border px-4 py-3 text-left transition-all duration-200 ${
-                      isActive
-                        ? 'border-[#2C1B54] bg-[#2C1B54] text-white shadow-md shadow-[#2C1B54]/15'
-                        : 'border-slate-200 bg-white text-slate-700 hover:border-[#6843E6]/40 hover:bg-white'
-                    }`}
-                  >
-                    <span className="text-xs font-bold tracking-tight sm:text-sm">
-                      {stage.label}
-                    </span>
-                    <span
-                      className={`mt-0.5 text-[11px] font-medium ${
-                        isActive ? 'text-[#C29FFA]' : 'text-slate-400'
-                      }`}
-                    >
-                      {stage.levelRange}
-                    </span>
-                  </button>
-                );
-              })}
-            </div>
-
-            {/* Stage Info Banner */}
-            <div className="mt-4 flex flex-col gap-3 rounded-2xl border border-slate-200/80 bg-white px-5 py-4 sm:flex-row sm:items-center sm:justify-between">
-              <div className="flex items-center gap-3">
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#2C1B54]/10 text-[#2C1B54]">
-                  <FileText size={16} />
-                </span>
-                <div>
-                  <p className="text-sm font-bold text-[#0F172A]">
-                    {activeTrainingStage.label} ({activeTrainingStage.levelRange})
-                  </p>
-                  <p className="text-xs text-[#64748B]">
-                    {activeTrainingStage.description}
-                  </p>
                 </div>
-              </div>
-              <div className="flex flex-wrap items-center gap-4 shrink-0">
-                <button
-                  type="button"
-                  onClick={() => openTrainingStageFlipbook(activeTrainingStage)}
-                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#6843E6] hover:text-[#2C1B54] transition-colors"
-                >
-                  <BookOpen size={14} />
-                  <span>Flip Stage Book</span>
-                </button>
-                <a
-                  href={activeTrainingStage.pdfUrl}
-                  download
-                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#2C1B54] hover:text-[#6843E6] transition-colors"
-                >
-                  <Download size={14} />
-                  <span>Download Full Stage PDF</span>
-                </a>
-              </div>
-            </div>
 
-            {/* Level Cards Grid (Numerically Sorted) */}
-            <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {currentTrainingLevels.map((lvl) => (
-                <MagicCard
-                  key={lvl.level}
-                  theme="light"
-                  className="flex flex-col justify-between overflow-hidden bg-white p-0 transition-all duration-300 hover:-translate-y-1 hover:border-[#2C1B54]/25 hover:shadow-[0_16px_35px_rgba(44,27,84,0.06)]"
-                >
-                  <div>
-                    {/* Thumbnail Preview of Page 1 */}
-                    <button
-                      type="button"
-                      onClick={() => openTrainingLevelFlipbook(lvl)}
-                      className="group relative block aspect-[16/10] w-full overflow-hidden border-b border-slate-100 bg-slate-100 text-left"
-                    >
-                      <img
-                        src={lvl.p1Image}
-                        alt={`Level ${lvl.level} Study Plan Page 1`}
-                        loading="lazy"
-                        className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-t from-[#16082B]/70 via-transparent to-transparent opacity-80" />
-                      <div className="absolute inset-x-3 bottom-3 flex items-center justify-between">
-                        <span className="rounded-full bg-white/95 px-3 py-1 text-xs font-bold text-[#2C1B54] shadow-sm">
-                          Level {lvl.level}
-                        </span>
-                        <span className="rounded-full bg-[#2C1B54]/85 px-2.5 py-1 text-[10px] font-semibold text-white backdrop-blur-sm">
-                          {lvl.stageLabel}
-                        </span>
-                      </div>
-                    </button>
-
-                    {/* Card Body: 3 Track Summaries */}
-                    <div className="p-5">
-                      <div className="flex items-center justify-between text-[11px] font-semibold text-slate-400">
-                        <span>{lvl.sequencePosition}</span>
-                        <span>12 Applied Lessons</span>
-                      </div>
-
-                      <div className="mt-3.5 space-y-2.5 text-xs leading-relaxed">
-                        <div className="flex items-start gap-2">
-                          <Code2 size={14} className="mt-0.5 shrink-0 text-[#6843E6]" />
-                          <p className="text-slate-600 line-clamp-2">
-                            <span className="font-semibold text-[#0F172A]">
-                              Programming:{' '}
-                            </span>
-                            {lvl.curriculum.programming}
-                          </p>
-                        </div>
-                        <div className="flex items-start gap-2">
-                          <Brain size={14} className="mt-0.5 shrink-0 text-[#0096D6]" />
-                          <p className="text-slate-600 line-clamp-2">
-                            <span className="font-semibold text-[#0F172A]">AI: </span>
-                            {lvl.curriculum.ai}
-                          </p>
-                        </div>
-                        <div className="flex items-start gap-2">
-                          <ShieldCheck
-                            size={14}
-                            className="mt-0.5 shrink-0 text-emerald-600"
-                          />
-                          <p className="text-slate-600 line-clamp-2">
-                            <span className="font-semibold text-[#0F172A]">
-                              Cybersecurity:{' '}
-                            </span>
-                            {lvl.curriculum.cybersecurity}
-                          </p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-
-                  {/* Card Footer Actions */}
-                  <div className="grid grid-cols-2 gap-2.5 border-t border-slate-100 bg-[#F7F9FC]/60 p-4">
-                    <button
-                      type="button"
-                      onClick={() => openTrainingLevelFlipbook(lvl)}
-                      className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-[#0F172A] transition hover:border-[#2C1B54]/40 hover:text-[#2C1B54]"
-                    >
-                      <BookOpen size={13} />
-                      <span>Preview Pages</span>
-                    </button>
-                    <a
-                      href={lvl.pdfUrl}
-                      download
-                      className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#2C1B54] px-3 py-2 text-xs font-semibold text-white transition hover:bg-[#3B2570]"
-                    >
-                      <Download size={13} />
-                      <span>Download Level PDF</span>
-                    </a>
-                  </div>
-                </MagicCard>
-              ))}
-            </div>
+                <div className="grid grid-cols-2 gap-2 border-t border-slate-100 bg-[#F7F9FC]/60 p-3">
+                  <button
+                    type="button"
+                    onClick={() => openTrainingLevelFlipbook(lvl)}
+                    className="inline-flex items-center justify-center gap-1.5 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-[11px] font-semibold text-[#0F172A] transition hover:border-[#2C1B54]/40 hover:text-[#2C1B54]"
+                  >
+                    <BookOpen size={12} />
+                    <span>Preview Pages</span>
+                  </button>
+                  <a
+                    href={lvl.pdfUrl}
+                    download
+                    className="inline-flex items-center justify-center gap-1.5 rounded-lg bg-[#2C1B54] px-2.5 py-1.5 text-[11px] font-semibold text-white transition hover:bg-[#3B2570]"
+                  >
+                    <Download size={12} />
+                    <span>Download Level PDF</span>
+                  </a>
+                </div>
+              </MagicCard>
+            ))}
           </div>
-        )}
-      </div>
+        </div>
+      )}
 
       {/* ═══════════════════════════════════════════════════════════════════════ */}
       {/* SHARED INTERACTIVE 3D FLIPBOOK & LESSON MATRIX MODAL                    */}
@@ -709,7 +556,7 @@ export default function TrainingModelStudyPlans() {
                 </div>
               </div>
 
-              {/* Modal View Switcher (when viewing an individual Level or Grade) */}
+              {/* Modal View Switcher */}
               {(modalState.kind === 'training-level' ||
                 modalState.kind === 'book-grade') && (
                 <div className="flex items-center gap-2 border-b border-slate-100 bg-[#F7F9FC] px-5 py-2.5 sm:px-6">
@@ -806,18 +653,15 @@ export default function TrainingModelStudyPlans() {
                   />
                 ) : (
                   <div className="space-y-5">
-                    {/* Parents' Corner Highlight */}
                     <div className="rounded-2xl border border-[#6843E6]/20 bg-white p-4 shadow-sm">
-                      <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#6843E6]">
-                        <HeartHandshake size={15} />
-                        <span>Parents&apos; Corner</span>
-                      </div>
+                      <p className="text-xs font-bold uppercase tracking-wider text-[#6843E6]">
+                        Parents&apos; Corner
+                      </p>
                       <p className="mt-1.5 text-sm leading-relaxed text-[#0F172A]">
                         {modalState.grade.parentsCorner}
                       </p>
                     </div>
 
-                    {/* Weekly Lessons Grid (Week 1–10 + Week 11 Final Project) */}
                     <div className="grid gap-3 sm:grid-cols-2">
                       {modalState.grade.lessons.map((lesson) => (
                         <div
@@ -838,20 +682,9 @@ export default function TrainingModelStudyPlans() {
                           <p className="mt-1 text-xs leading-relaxed text-[#64748B]">
                             {lesson.classWork}
                           </p>
-                          <div className="mt-2.5 flex flex-wrap gap-1.5">
-                            {lesson.skills.map((sk) => (
-                              <span
-                                key={sk}
-                                className="rounded-full bg-[#F7F9FC] border border-slate-200 px-2 py-0.5 text-[10px] font-medium text-slate-600"
-                              >
-                                {sk}
-                              </span>
-                            ))}
-                          </div>
                         </div>
                       ))}
 
-                      {/* Week 11 Final Capstone Project */}
                       <div className="sm:col-span-2 rounded-2xl border border-[#2C1B54]/25 bg-gradient-to-r from-[#2C1B54]/5 to-[#6843E6]/5 p-4 shadow-sm">
                         <div className="flex items-center justify-between gap-2">
                           <span className="rounded-md bg-[#2C1B54] px-2.5 py-0.5 text-[11px] font-bold text-white">
@@ -876,6 +709,17 @@ export default function TrainingModelStudyPlans() {
           </motion.div>
         )}
       </AnimatePresence>
+    </div>
+  );
+
+  if (embedded) return innerContent;
+
+  return (
+    <section
+      id="study-plans"
+      className="relative border-t border-slate-200/70 bg-[#F7F9FC] py-24 sm:py-32"
+    >
+      <div className="mx-auto max-w-6xl px-6">{innerContent}</div>
     </section>
   );
 }
