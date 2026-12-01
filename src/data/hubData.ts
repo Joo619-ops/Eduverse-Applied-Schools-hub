@@ -113,7 +113,7 @@ export const tracks: Track[] = [
         content: {
           academicImage: '/images/ai-lower-academic.webp',
           parentsImage: '/images/ai-lower-academic.webp',
-          videoUrl: 'https://www.youtube.com/embed/GoO2M_Mzry0',
+          videoUrl: 'https://www.youtube.com/embed/Qn6e3WJ4At0',
           bookSampleUrl: 'https://heyzine.com/flip-book/f6c06c3b4d.html',
           bookDownloadUrl: 'https://heyzine.com/flip-book/f6c06c3b4d.html',
           summary: 'Foundational AI awareness and pattern recognition for KG3 – Grade 3. Young learners discover how smart machines perceive images, sounds, and instructions through interactive play.',
@@ -126,7 +126,7 @@ export const tracks: Track[] = [
         content: {
           academicImage: '/images/ai-upper-academic.webp',
           parentsImage: '/images/ai-upper-academic.webp',
-          videoUrl: 'https://www.youtube.com/embed/GoO2M_Mzry0',
+          videoUrl: 'https://www.youtube.com/embed/Qn6e3WJ4At0',
           bookSampleUrl: 'https://heyzine.com/flip-book/6463b6ad3c.html',
           bookDownloadUrl: 'https://heyzine.com/flip-book/6463b6ad3c.html',
           summary: 'Applied AI and machine learning concepts for Grade 4 – Grade 6. Students train visual and audio classifiers, explore smart assistants, and build intelligent block-based projects.',
@@ -139,7 +139,7 @@ export const tracks: Track[] = [
         content: {
           academicImage: '/images/ai-middle-academic.webp',
           parentsImage: '/images/ai-middle-academic.webp',
-          videoUrl: 'https://www.youtube.com/embed/GoO2M_Mzry0',
+          videoUrl: 'https://www.youtube.com/embed/Qn6e3WJ4At0',
           bookSampleUrl: 'https://heyzine.com/flip-book/47386ee56c.html',
           bookDownloadUrl: 'https://heyzine.com/flip-book/47386ee56c.html',
           summary: 'Data science, computer vision, and natural language processing for Grade 7 – Grade 9. Learners work with datasets, decision trees, and ethical AI design frameworks.',
@@ -152,7 +152,7 @@ export const tracks: Track[] = [
         content: {
           academicImage: '/images/ai-senior-academic.webp',
           parentsImage: '/images/ai-senior-academic.webp',
-          videoUrl: 'https://www.youtube.com/embed/GoO2M_Mzry0',
+          videoUrl: 'https://www.youtube.com/embed/Qn6e3WJ4At0',
           bookSampleUrl: 'https://heyzine.com/flip-book/47386ee56c.html',
           bookDownloadUrl: 'https://heyzine.com/flip-book/47386ee56c.html',
           summary: 'Advanced neural networks, predictive modeling, and generative AI engineering for Grade 10 – Grade 12. Students build and deploy real-world AI solutions in Python.',
@@ -175,7 +175,7 @@ export const tracks: Track[] = [
         content: {
           academicImage: '/images/programming-lower-academic.webp',
           parentsImage: '/images/programming-lower-academic.webp',
-          videoUrl: 'https://www.youtube.com/embed/K-pF4Gl2ni8',
+          videoUrl: 'https://www.youtube.com/embed/_VVrm11L9OM',
           bookSampleUrl: 'https://heyzine.com/flip-book/869c14bc5b.html',
           bookDownloadUrl: 'https://heyzine.com/flip-book/869c14bc5b.html',
           summary: 'Early computational thinking and visual sequencing for KG3 – Grade 3. Young learners build problem-solving habits through logic puzzles, block navigation, and creative storytelling.',
@@ -188,7 +188,7 @@ export const tracks: Track[] = [
         content: {
           academicImage: '/images/programming-upper-academic.webp',
           parentsImage: '/images/programming-upper-academic.webp',
-          videoUrl: 'https://www.youtube.com/embed/rIYfvKsV6Tc',
+          videoUrl: 'https://www.youtube.com/embed/_VVrm11L9OM',
           bookSampleUrl: 'https://heyzine.com/flip-book/e609f9e7a2.html',
           bookDownloadUrl: 'https://heyzine.com/flip-book/e609f9e7a2.html',
           summary: 'Comprehensive hands-on coding curriculum for Grade 4 – Grade 6 (Upper Junior). Students master game loops, conditional branching, coordinates, and arcade mechanics using official Eduverse textbooks and platforms.',
@@ -201,7 +201,7 @@ export const tracks: Track[] = [
         content: {
           academicImage: '/images/programming-middle-academic.webp',
           parentsImage: '/images/programming-middle-academic.webp',
-          videoUrl: 'https://www.youtube.com/embed/pVl-mGgoK1U',
+          videoUrl: 'https://www.youtube.com/embed/_VVrm11L9OM',
           bookSampleUrl: 'https://heyzine.com/flip-book/3097d9b0bb.html',
           bookDownloadUrl: 'https://heyzine.com/flip-book/3097d9b0bb.html',
           summary: 'Bridge from visual blocks to text-based coding in Python for Grade 7 – Grade 9. Students construct algorithmic data processors, command-line applications, and interactive software modules.',
@@ -214,7 +214,7 @@ export const tracks: Track[] = [
         content: {
           academicImage: '/images/programming-senior-academic.webp',
           parentsImage: '/images/programming-senior-academic.webp',
-          videoUrl: 'https://www.youtube.com/embed/B6eVPwTkD0k',
+          videoUrl: 'https://www.youtube.com/embed/_VVrm11L9OM',
           bookSampleUrl: 'https://heyzine.com/flip-book/3097d9b0bb.html',
           bookDownloadUrl: 'https://heyzine.com/flip-book/3097d9b0bb.html',
           summary: 'Advanced software engineering for Grade 10 – Grade 12. Covers full-stack web development (HTML/CSS/JavaScript), REST APIs, version control, and scalable digital portfolio projects.',
@@ -237,7 +237,7 @@ export const tracks: Track[] = [
         content: {
           academicImage: '/images/cyber-lower-academic.webp',
           parentsImage: '/images/cyber-lower-academic.webp',
-          videoUrl: 'https://www.youtube.com/embed/7jXMvNO2AV8',
+          videoUrl: 'https://www.youtube.com/embed/-vCqWb7elTA',
           bookSampleUrl: 'https://heyzine.com/flip-book/e609f9e7a2.html',
           bookDownloadUrl: 'https://heyzine.com/flip-book/e609f9e7a2.html',
           summary: 'Digital citizenship, online safety, and privacy awareness for KG3 – Grade 3. Young learners practice safe browsing habits, password basics, and responsible digital behavior.',
@@ -250,7 +250,7 @@ export const tracks: Track[] = [
         content: {
           academicImage: '/images/cyber-upper-academic.webp',
           parentsImage: '/images/cyber-upper-academic.webp',
-          videoUrl: 'https://www.youtube.com/embed/7jXMvNO2AV8',
+          videoUrl: 'https://www.youtube.com/embed/-vCqWb7elTA',
           bookSampleUrl: 'https://heyzine.com/flip-book/e609f9e7a2.html',
           bookDownloadUrl: 'https://heyzine.com/flip-book/e609f9e7a2.html',
           summary: 'Foundations of cryptography, phishing detection, and device protection for Grade 4 – Grade 6. Students learn how encryption secures data and how to spot social engineering.',
@@ -263,7 +263,7 @@ export const tracks: Track[] = [
         content: {
           academicImage: '/images/cyber-middle-academic.webp',
           parentsImage: '/images/cyber-middle-academic.webp',
-          videoUrl: 'https://www.youtube.com/embed/7jXMvNO2AV8',
+          videoUrl: 'https://www.youtube.com/embed/-vCqWb7elTA',
           bookSampleUrl: 'https://heyzine.com/flip-book/e609f9e7a2.html',
           bookDownloadUrl: 'https://heyzine.com/flip-book/e609f9e7a2.html',
           summary: 'Network architecture, firewall rules, and defensive security for Grade 7 – Grade 9. Learners analyze network packets, authentication protocols, and system vulnerabilities.',
@@ -276,7 +276,7 @@ export const tracks: Track[] = [
         content: {
           academicImage: '/images/cyber-senior-academic.webp',
           parentsImage: '/images/cyber-senior-academic.webp',
-          videoUrl: 'https://www.youtube.com/embed/7jXMvNO2AV8',
+          videoUrl: 'https://www.youtube.com/embed/-vCqWb7elTA',
           bookSampleUrl: 'https://heyzine.com/flip-book/e609f9e7a2.html',
           bookDownloadUrl: 'https://heyzine.com/flip-book/e609f9e7a2.html',
           summary: 'Ethical hacking, penetration testing, and security auditing for Grade 10 – Grade 12. Students write automated security validators in Python and practice incident response.',

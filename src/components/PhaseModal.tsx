@@ -37,7 +37,7 @@ const baseTabs: { key: ModalTab; label: string; icon: React.FC<{ size?: number; 
 function formatVideoUrl(url: string) {
   if (!url) return '';
   if (url.includes('youtube.com/embed/')) return url;
-  const m = url.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/))([a-zA-Z0-9_-]+)/);
+  const m = url.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([a-zA-Z0-9_-]+)/);
   return m ? `https://www.youtube.com/embed/${m[1]}` : url;
 }
 
