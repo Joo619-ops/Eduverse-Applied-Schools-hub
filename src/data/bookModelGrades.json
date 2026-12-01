@@ -1,0 +1,902 @@
+[
+  {
+    "grade": 1,
+    "stage": "Lower Primary (Grades 1–3)",
+    "subtitle": "Coding • Artificial Intelligence • Cybersecurity • Business",
+    "tagline": "Explore. Create. Protect. Succeed.",
+    "overview": "Introduce young learners to everyday computers, keyboard and touchpad control, smart machine helpers, online privacy habits, and a creative first project pitch.",
+    "tracks": {
+      "coding": "Identify computers and daily digital tools while building early keyboard typing and touchpad navigation control.",
+      "ai": "Explore virtual assistants and smart machines, talk with helpful bots, and test how robots follow ordered commands.",
+      "cybersecurity": "Recognize private personal details that stay secret and learn when and how to ask a trusted adult for help online.",
+      "business": "Explore simple real-world ideas, solve everyday problems creatively, and present a final project showing everything learned."
+    },
+    "lessons": [
+      {
+        "week": "Week 1",
+        "track": "PROG",
+        "title": "What Is a Computer?",
+        "classWork": "Identify and explore the main parts of a computer and how they work together.",
+        "skills": ["Digital Awareness", "Observation"]
+      },
+      {
+        "week": "Week 2",
+        "track": "PROG",
+        "title": "Where Do We Use Computers?",
+        "classWork": "Find real-life examples of computers used at home, school, and in the community.",
+        "skills": ["Identification", "Real-World Connection"]
+      },
+      {
+        "week": "Week 3",
+        "track": "PROG",
+        "title": "All About the Keyboard",
+        "classWork": "Practice typing letters, numbers, and basic keys cleanly with confidence.",
+        "skills": ["Keyboarding", "Typing Accuracy"]
+      },
+      {
+        "week": "Week 4",
+        "track": "PROG",
+        "title": "Using the Touchpad",
+        "classWork": "Move, click, select, and drag digital objects accurately using a touchpad.",
+        "skills": ["Cursor Navigation", "Motor Control"]
+      },
+      {
+        "week": "Week 5",
+        "track": "AI",
+        "title": "What Is a Smart Helper?",
+        "classWork": "Explore voice assistants and everyday smart helpers that answer simple questions.",
+        "skills": ["Curiosity", "AI Awareness"]
+      },
+      {
+        "week": "Week 6",
+        "track": "AI",
+        "title": "What Can Smart Machines Do?",
+        "classWork": "Discover how smart machines see, hear, and assist people in everyday life.",
+        "skills": ["Concept Understanding", "Example Matching"]
+      },
+      {
+        "week": "Week 7",
+        "track": "AI",
+        "title": "How Do We Talk to Robots?",
+        "classWork": "Interact with a helpful robot by giving clear, simple voice or step commands.",
+        "skills": ["Communication", "Clear Prompting"]
+      },
+      {
+        "week": "Week 8",
+        "track": "AI",
+        "title": "Robots Following Commands",
+        "classWork": "Give ordered step-by-step instructions and guide robots smoothly to a target.",
+        "skills": ["Sequencing", "Logical Order"]
+      },
+      {
+        "week": "Week 9",
+        "track": "CS",
+        "title": "Meet My Private Info",
+        "classWork": "Distinguish private information (name, address, school) from safe details to share.",
+        "skills": ["Privacy Awareness", "Safe Sharing"]
+      },
+      {
+        "week": "Week 10",
+        "track": "CS",
+        "title": "Ask for Help!",
+        "classWork": "Spot tricky pop-ups or unsafe online requests and practice asking a trusted adult.",
+        "skills": ["Online Safety", "Responsibility"]
+      }
+    ],
+    "finalProject": {
+      "week": "Week 11",
+      "title": "First Tech & Business Showcase",
+      "classWork": "Create and present a beginner project combining computer skills, a smart helper idea, and safe digital habits.",
+      "skills": ["Creativity", "Presentation"]
+    },
+    "studentGains": [
+      "Digital literacy from the start",
+      "Logical sequencing & problem solving",
+      "Safe & responsible online habits",
+      "Curiosity about smart machines",
+      "Confidence in presenting ideas",
+      "Early entrepreneurial mindset"
+    ],
+    "parentsCorner": "Together, we build foundational digital confidence, safe online habits, and joyful creative thinking for young innovators."
+  },
+  {
+    "grade": 2,
+    "stage": "Lower Primary (Grades 1–3)",
+    "subtitle": "Coding • Artificial Intelligence • Cybersecurity • Business",
+    "tagline": "Explore. Create. Protect. Succeed.",
+    "overview": "Transition from computer basics to software creation with Word and PowerPoint, explore how AI senses and learns rules, practice username and password safety, and pitch a visual showcase.",
+    "tracks": {
+      "coding": "Understand software tools and create formatted documents and slide presentations using Microsoft Word and PowerPoint.",
+      "ai": "Discover how AI senses through cameras and microphones, learns from labeled examples, applies sorting rules, and fixes mistakes.",
+      "cybersecurity": "Build safe anonymous usernames and learn practical rules to keep personal passwords secret and protected.",
+      "business": "Turn digital stories and slide presentations into clear creative ideas designed to help others and solve everyday problems."
+    },
+    "lessons": [
+      {
+        "week": "Week 1",
+        "track": "PROG",
+        "title": "What Is Software?",
+        "classWork": "Distinguish computer hardware from software apps and identify everyday programs used to create work.",
+        "skills": ["System Concepts", "App Recognition"]
+      },
+      {
+        "week": "Week 2",
+        "track": "PROG",
+        "title": "My Word (Part 1)",
+        "classWork": "Create a new document, type structured sentences, and save work neatly in folders.",
+        "skills": ["Word Processing", "Digital Writing"]
+      },
+      {
+        "week": "Week 3",
+        "track": "PROG",
+        "title": "Word Styles & Formatting",
+        "classWork": "Format titles, fonts, colors, and clean paragraphs to make readable documents.",
+        "skills": ["Visual Formatting", "Document Design"]
+      },
+      {
+        "week": "Week 4",
+        "track": "PROG",
+        "title": "Introduction to PowerPoint",
+        "classWork": "Build simple slides combining headings, images, and short ideas to tell a story.",
+        "skills": ["Slide Design", "Visual Storytelling"]
+      },
+      {
+        "week": "Week 5",
+        "track": "AI",
+        "title": "What Can AI Sense?",
+        "classWork": "Match cameras, microphones, and sensors to how AI systems see images and hear sounds.",
+        "skills": ["Sensor Inputs", "AI Perception"]
+      },
+      {
+        "week": "Week 6",
+        "track": "AI",
+        "title": "What Makes AI Learn?",
+        "classWork": "Sort labeled examples into categories and observe how patterns help smart systems learn.",
+        "skills": ["Labeled Data", "Pattern Recognition"]
+      },
+      {
+        "week": "Week 7",
+        "track": "AI",
+        "title": "What's the Rule?",
+        "classWork": "Design and test simple if–then sorting rules for smart helpers and fair decisions.",
+        "skills": ["Rule-Based Logic", "Fairness Check"]
+      },
+      {
+        "week": "Week 8",
+        "track": "AI",
+        "title": "Can Robots Make Mistakes?",
+        "classWork": "Test unclear clues or missing rules to see why AI can fail and fix the instructions.",
+        "skills": ["Debugging Thinking", "Accuracy Check"]
+      },
+      {
+        "week": "Week 9",
+        "track": "CS",
+        "title": "Create a Safe Username",
+        "classWork": "Design fun, creative usernames without revealing names, birthdays, schools, or addresses.",
+        "skills": ["Identity Protection", "Privacy Design"]
+      },
+      {
+        "week": "Week 10",
+        "track": "CS",
+        "title": "Protect Your Password",
+        "classWork": "Apply strong password DOs and DON'Ts and keep logins private across games and apps.",
+        "skills": ["Password Safety", "Safe Habits"]
+      }
+    ],
+    "finalProject": {
+      "week": "Week 11",
+      "title": "Smart Helper Presentation Pitch",
+      "classWork": "Create a PowerPoint showcase presenting a helpful tech idea, safe account habits, and clean document layout.",
+      "skills": ["Creativity", "Slide Pitching"]
+    },
+    "studentGains": [
+      "Confidence with productivity tools",
+      "Structured thinking with AI rules",
+      "Strong username & password habits",
+      "Creative slide storytelling skills",
+      "Testing & fixing simple mistakes",
+      "Early entrepreneurial mindset"
+    ],
+    "parentsCorner": "Together, we guide students from using devices passively to creating real documents, smart rule ideas, and safe digital accounts."
+  },
+  {
+    "grade": 3,
+    "stage": "Lower Primary (Grades 1–3)",
+    "subtitle": "Coding • Artificial Intelligence • Cybersecurity • Business",
+    "tagline": "Explore. Create. Protect. Succeed.",
+    "overview": "Build interactive animations and classic arcade games in Scratch, program conditional AI sorting logic, defend against phishing tricks and malware, and pitch an original game concept.",
+    "tracks": {
+      "coding": "Master Scratch events, sprites, costumes, repeat loops, and movement controls by building a playable Pac-Man arcade game.",
+      "ai": "Connect sound and vision sensing with labeled examples, sorting features, and if–then rules inside interactive AI logic activities.",
+      "cybersecurity": "Recognize phishing tricks used to steal information and identify warning signs of harmful malware on devices.",
+      "business": "Turn interactive game builds into engaging user experiences with clear goals, scoring value, and confident presentation."
+    },
+    "lessons": [
+      {
+        "week": "Week 1",
+        "track": "PROG",
+        "title": "Events & Actions in Scratch",
+        "classWork": "Make sprites move, react, and speak smoothly when keys or click events trigger them.",
+        "skills": ["Event Logic", "Block Sequencing"]
+      },
+      {
+        "week": "Week 2",
+        "track": "PROG",
+        "title": "Sprites, Costumes & Sounds",
+        "classWork": "Customize characters, scenes, and sound effects to build an interactive Scratch story.",
+        "skills": ["Creative Design", "Interactive Media"]
+      },
+      {
+        "week": "Week 3",
+        "track": "PROG",
+        "title": "Loops & Repeats",
+        "classWork": "Use repeat and forever loop blocks to animate smooth continuous motion without extra code.",
+        "skills": ["Loop Efficiency", "Pattern Control"]
+      },
+      {
+        "week": "Week 4",
+        "track": "PROG",
+        "title": "Make a Pac-Man Game",
+        "classWork": "Build a playable player character with arrow-key maze controls, collectibles, and live scoring.",
+        "skills": ["Game Logic", "Interactive Controls"]
+      },
+      {
+        "week": "Week 5",
+        "track": "AI",
+        "title": "Machine Sensing with Sound & Vision",
+        "classWork": "Explore AI tools that classify pictures, words, and sounds across everyday apps.",
+        "skills": ["Vision & Audio AI", "Tool Discovery"]
+      },
+      {
+        "week": "Week 6",
+        "track": "AI",
+        "title": "Learning from Examples",
+        "classWork": "Create clean labeled examples and observe how good training sets improve AI recognition.",
+        "skills": ["Training Data", "Label Accuracy"]
+      },
+      {
+        "week": "Week 7",
+        "track": "AI",
+        "title": "AI Sorting & Classification",
+        "classWork": "Group items by color, shape, and features to mimic how classifiers separate categories.",
+        "skills": ["Feature Sorting", "Classification"]
+      },
+      {
+        "week": "Week 8",
+        "track": "AI",
+        "title": "Conditional AI Logic",
+        "classWork": "Use if–then rule blocks to control smart decisions and predict agent behavior.",
+        "skills": ["Decision Rules", "Prediction"]
+      },
+      {
+        "week": "Week 9",
+        "track": "CS",
+        "title": "Don't Get Tricked!",
+        "classWork": "Identify fake messages and phishing clues designed to trick people into sharing info.",
+        "skills": ["Phishing Defense", "Critical Checking"]
+      },
+      {
+        "week": "Week 10",
+        "track": "CS",
+        "title": "Watch Out for Malware Patrol",
+        "classWork": "Recognize bad software warning signs like fake pop-ups and choose safe device actions.",
+        "skills": ["Malware Awareness", "Device Safety"]
+      }
+    ],
+    "finalProject": {
+      "week": "Week 11",
+      "title": "Arcade Game & Smart Pitch",
+      "classWork": "Complete your interactive Scratch game, test win/score rules with classmates, and present the design value.",
+      "skills": ["Game Design", "Project Pitching"]
+    },
+    "studentGains": [
+      "Interactive game coding in Scratch",
+      "Feature-based AI logic thinking",
+      "Spotting phishing & malware clues",
+      "Debugging & testing block scripts",
+      "Creative product presentation skills",
+      "Entrepreneurial problem solving"
+    ],
+    "parentsCorner": "Students move from playing games to engineering their own playable arcade experiences with real logic, AI rules, and digital defense."
+  },
+  {
+    "grade": 4,
+    "stage": "Upper Primary (Grades 4–6)",
+    "subtitle": "Coding • Artificial Intelligence • Cybersecurity • Business",
+    "tagline": "Explore. Create. Protect. Succeed.",
+    "overview": "Make the exciting leap into text-based Python coding, explore rule-based AI and data quality, protect device health and passwords, and design a practical tech-powered business concept.",
+    "tracks": {
+      "coding": "Transition into text-based Python programming by writing outputs, storing variables, and making smart conditional branches.",
+      "ai": "Investigate multi-input AI sensing, rule-based decision paths, data quality, and how biased or noisy data creates errors.",
+      "cybersecurity": "Audit device health across storage and updates and simulate how attackers crack weak passwords so defenses stay strong.",
+      "business": "Combine Python scripts, clean AI logic, and safe digital practices into a simple value-creating tech business proposal."
+    },
+    "lessons": [
+      {
+        "week": "Week 1",
+        "track": "PROG",
+        "title": "What Is Programming?",
+        "classWork": "Meet PyBot and learn how written instructions control software behavior step by step.",
+        "skills": ["Program Logic", "Sequencing"]
+      },
+      {
+        "week": "Week 2",
+        "track": "PROG",
+        "title": "Writing Your First Python Code",
+        "classWork": "Write clean Python print commands and debug simple syntax messages on screen.",
+        "skills": ["Python Syntax", "Text Output"]
+      },
+      {
+        "week": "Week 3",
+        "track": "PROG",
+        "title": "Using Variables in Python",
+        "classWork": "Store, update, and display names, scores, and numbers using clear Python variables.",
+        "skills": ["Data Storage", "Variable Naming"]
+      },
+      {
+        "week": "Week 4",
+        "track": "PROG",
+        "title": "Conditional Statements in Python",
+        "classWork": "Control program flow using if–else branches to respond differently to user choices.",
+        "skills": ["Decision Making", "Branching Logic"]
+      },
+      {
+        "week": "Week 5",
+        "track": "AI",
+        "title": "What Can My AI Sense?",
+        "classWork": "Compare sound, color, text, and button inputs feeding multi-sensor AI behaviors.",
+        "skills": ["Sensory Data", "Input Mapping"]
+      },
+      {
+        "week": "Week 6",
+        "track": "AI",
+        "title": "How Does AI Decide?",
+        "classWork": "Build explicit if–then decision trees explaining why a rule-based helper picks each answer.",
+        "skills": ["Rule Logic", "Decision Paths"]
+      },
+      {
+        "week": "Week 7",
+        "track": "AI",
+        "title": "Good Data Makes Smart AI!",
+        "classWork": "Test clean versus messy examples to discover why high-quality data drives accurate models.",
+        "skills": ["Data Quality", "Pattern Accuracy"]
+      },
+      {
+        "week": "Week 8",
+        "track": "AI",
+        "title": "What If the Data Is Wrong?",
+        "classWork": "Spot bias and mislabeled samples and fix dataset errors that confuse smart classifiers.",
+        "skills": ["Bias Detection", "Error Fixing"]
+      },
+      {
+        "week": "Week 9",
+        "track": "CS",
+        "title": "My Device Health Check",
+        "classWork": "Inspect storage, battery, pending updates, and suspicious apps using a safety checklist.",
+        "skills": ["Device Audits", "Security Hygiene"]
+      },
+      {
+        "week": "Week 10",
+        "track": "CS",
+        "title": "How Computers Crack Passwords!",
+        "classWork": "Simulate how brute-force guessing breaks short passwords and build stronger passphrases.",
+        "skills": ["Password Strength", "Brute-Force Defense"]
+      }
+    ],
+    "finalProject": {
+      "week": "Week 11",
+      "title": "Tech-Enabled Business Pitch",
+      "classWork": "Design a simple business idea solving a school or home problem using Python, smart data, and security.",
+      "skills": ["Solution Design", "Idea Pitching"]
+    },
+    "studentGains": [
+      "Real text-based Python foundations",
+      "Rule-based AI & clean data mindset",
+      "Device health & password defense",
+      "Systematic debugging & testing",
+      "Confident idea pitching skills",
+      "Entrepreneurial problem framing"
+    ],
+    "parentsCorner": "At Grade 4, students write real Python code and learn both how data powers AI and how strong digital hygiene keeps devices safe."
+  },
+  {
+    "grade": 5,
+    "stage": "Upper Primary (Grades 4–6)",
+    "subtitle": "Coding • Artificial Intelligence • Cybersecurity • Business",
+    "tagline": "Explore. Create. Protect. Succeed.",
+    "overview": "Level up Python skills with lists and reusable functions, simulate adaptive AI feedback loops, expose social-engineering traps, and showcase a four-track entrepreneurial build.",
+    "tracks": {
+      "coding": "Organize collections of data in Python lists, update list items dynamically, and build modular reusable functions.",
+      "ai": "Combine multi-input text sensing with elif decision chains, interactive guessing quizzes, and loop-based feedback.",
+      "cybersecurity": "Analyze how scammers exploit fear and curiosity via phishing and detect fake profiles and impersonation traps.",
+      "business": "Package modular code, intelligent interaction, and user-trust safeguards into an entrepreneurial mini-venture pitch."
+    },
+    "lessons": [
+      {
+        "week": "Week 1",
+        "track": "PROG",
+        "title": "Working with Lists",
+        "classWork": "Store multiple items cleanly inside Python lists and explore ordered list indexing.",
+        "skills": ["Data Collections", "Python Syntax"]
+      },
+      {
+        "week": "Week 2",
+        "track": "PROG",
+        "title": "Accessing & Changing Lists",
+        "classWork": "Add, remove, and update items dynamically inside lists to power interactive apps.",
+        "skills": ["Data Manipulation", "List Indexing"]
+      },
+      {
+        "week": "Week 3",
+        "track": "PROG",
+        "title": "Creating Functions",
+        "classWork": "Group repeatable logic into clean, named Python functions that reduce duplicate code.",
+        "skills": ["Code Reusability", "Modular Thinking"]
+      },
+      {
+        "week": "Week 4",
+        "track": "PROG",
+        "title": "Using Functions with Lists",
+        "classWork": "Write custom functions that search, filter, and organize list data cleanly.",
+        "skills": ["Modular Logic", "Efficiency"]
+      },
+      {
+        "week": "Week 5",
+        "track": "AI",
+        "title": "Multi-Input Text Sensing",
+        "classWork": "Capture text inputs cleanly and prepare responses for interactive AI helpers.",
+        "skills": ["Text Input", "Data Perception"]
+      },
+      {
+        "week": "Week 6",
+        "track": "AI",
+        "title": "Decision Logic for AI (elif)",
+        "classWork": "Use if, elif, and else chains to route multi-branch rule-based AI choices.",
+        "skills": ["Multi-Branch Logic", "Classifier Flow"]
+      },
+      {
+        "week": "Week 7",
+        "track": "AI",
+        "title": "Can My AI Guess?",
+        "classWork": "Build an interactive 3–5 question guessing model that narrows down likely categories.",
+        "skills": ["Prediction", "Feature Questions"]
+      },
+      {
+        "week": "Week 8",
+        "track": "AI",
+        "title": "Does My AI Get Smarter?",
+        "classWork": "Use while loops and user feedback to refine guesses and improve accuracy over rounds.",
+        "skills": ["Feedback Loops", "Iterative Tuning"]
+      },
+      {
+        "week": "Week 9",
+        "track": "CS",
+        "title": "Scams & Social Engineering",
+        "classWork": "Spot emotional pressure tactics (fear, urgency, curiosity) across fake links and messages.",
+        "skills": ["Scam Detection", "Critical Thinking"]
+      },
+      {
+        "week": "Week 10",
+        "track": "CS",
+        "title": "Fake Profiles & Identity Traps",
+        "classWork": "Inspect suspicious profile photos and bio clues to avoid online imposters safely.",
+        "skills": ["Identity Verification", "Safe Habits"]
+      }
+    ],
+    "finalProject": {
+      "week": "Week 11",
+      "title": "Integrated Python & AI Venture",
+      "classWork": "Showcase a smart Python list app integrating feedback-driven AI logic, user safety checks, and pitch slides.",
+      "skills": ["Problem Solving", "Venture Pitch"]
+    },
+    "studentGains": [
+      "Modular Python lists & functions",
+      "Iterative AI feedback thinking",
+      "Defense against social engineering",
+      "Structured multi-branch decision code",
+      "Confident demo & pitch storytelling",
+      "Entrepreneurial creation mindset"
+    ],
+    "parentsCorner": "Students connect modular coding with adaptive AI logic and learn to think critically against online scams and impersonation."
+  },
+  {
+    "grade": 6,
+    "stage": "Upper Primary (Grades 4–6)",
+    "subtitle": "Coding • Artificial Intelligence • Cybersecurity • Business",
+    "tagline": "Explore. Create. Protect. Succeed.",
+    "overview": "Master structured Python dictionaries, parameterized functions, and nested logic; evaluate AI accuracy and confidence scores; upgrade personal risk rules; and pitch a smart product.",
+    "tracks": {
+      "coding": "Combine Python dictionaries, parameterized functions, and nested conditional checks to build structured applications.",
+      "ai": "Separate training vs. testing data, build feature matrices, measure classifier accuracy, and interpret confidence levels.",
+      "cybersecurity": "Analyze cyber threats and vulnerabilities, evaluate daily risks, and upgrade personal security rules across devices.",
+      "business": "Transform structured software, measurable AI predictions, and digital risk controls into an executive mini-product pitch."
+    },
+    "lessons": [
+      {
+        "week": "Week 1",
+        "track": "PROG",
+        "title": "Introduction to Dictionaries",
+        "classWork": "Organize real-world records cleanly with Python key–value dictionaries.",
+        "skills": ["Data Structures", "Key-Value Mapping"]
+      },
+      {
+        "week": "Week 2",
+        "track": "PROG",
+        "title": "Functions with Inputs (Parameters)",
+        "classWork": "Write flexible functions accepting input parameters to reuse logic cleanly.",
+        "skills": ["Function Design", "Dynamic Parameters"]
+      },
+      {
+        "week": "Week 3",
+        "track": "PROG",
+        "title": "Applying Nested if Statements",
+        "classWork": "Place conditions inside conditions to evaluate multi-factor rules accurately.",
+        "skills": ["Nested Logic", "Flow Decomposition"]
+      },
+      {
+        "week": "Week 4",
+        "track": "PROG",
+        "title": "Combining Data Types in Programs",
+        "classWork": "Integrate lists, dictionaries, and functions together inside a unified mini-app.",
+        "skills": ["Data Integration", "App Architecture"]
+      },
+      {
+        "week": "Week 5",
+        "track": "AI",
+        "title": "What Is Training Data?",
+        "classWork": "Split datasets into training and testing groups and see why unseen testing matters.",
+        "skills": ["Train/Test Split", "Data Diversity"]
+      },
+      {
+        "week": "Week 6",
+        "track": "AI",
+        "title": "Teaching AI with Features",
+        "classWork": "Construct feature tables with dictionaries to separate categories clearly.",
+        "skills": ["Feature Matrix", "Model Inputs"]
+      },
+      {
+        "week": "Week 7",
+        "track": "AI",
+        "title": "How Do We Know AI Is Smart?",
+        "classWork": "Measure model accuracy using prediction counters and evaluate wrong guesses.",
+        "skills": ["Accuracy Metrics", "Model Testing"]
+      },
+      {
+        "week": "Week 8",
+        "track": "AI",
+        "title": "How Sure Is the AI?",
+        "classWork": "Interpret probability confidence levels (e.g., 70% vs. 95%) before trusting outputs.",
+        "skills": ["Confidence Scores", "Decision Thresholds"]
+      },
+      {
+        "week": "Week 9",
+        "track": "CS",
+        "title": "What's the Risk?",
+        "classWork": "Identify threats, system weaknesses, and risky daily habits across apps and chats.",
+        "skills": ["Risk Analysis", "Threat Spotting"]
+      },
+      {
+        "week": "Week 10",
+        "track": "CS",
+        "title": "How Do I Stay Safe? (Rule Upgrade)",
+        "classWork": "Upgrade elementary safety habits into a stronger personal cyber defense toolkit.",
+        "skills": ["Security Rules", "Defense Upgrades"]
+      }
+    ],
+    "finalProject": {
+      "week": "Week 11",
+      "title": "Smart Product & Risk Pitch",
+      "classWork": "Design and present a dictionary-powered app with measurable confidence scores and built-in user safety.",
+      "skills": ["Product Integration", "Executive Pitch"]
+    },
+    "studentGains": [
+      "Structured Python data architectures",
+      "Quantitative AI accuracy testing",
+      "Proactive personal risk assessment",
+      "Multi-condition problem solving",
+      "Clear evidence-based presentations",
+      "Entrepreneurial product mindset"
+    ],
+    "parentsCorner": "Upper Primary finishes strong: students evaluate AI with real metrics, organize complex data, and think responsibly about online risk."
+  },
+  {
+    "grade": 7,
+    "stage": "Middle School (Grades 7–9)",
+    "subtitle": "Coding • Artificial Intelligence • Cybersecurity • Business",
+    "tagline": "Explore. Create. Protect. Succeed.",
+    "overview": "Handle persistent files and CSV tables in Python for web backends, train supervised and unsupervised ML models, secure wireless networks and physical workspaces, and build a file-based solution.",
+    "tracks": {
+      "coding": "Master Python web foundations, persistent text file I/O, structured CSV data processing, and build a Student Grade Tracker.",
+      "ai": "Compare supervised vs. unsupervised learning in Python using labeled splits, K-Means clustering, and feature refinement.",
+      "cybersecurity": "Evaluate wireless encryption (WPA2/WPA3) on public Wi-Fi and implement practical physical access security controls.",
+      "business": "Turn persistent Python data pipelines and machine-learning insights into an entrepreneurial analytical web tool pitch."
+    },
+    "lessons": [
+      {
+        "week": "Week 1",
+        "track": "PROG",
+        "title": "Intro to Python for Web Projects",
+        "classWork": "Learn how Python powers backend checks, form responses, and persistent website scores.",
+        "skills": ["Backend Logic", "Web Foundations"]
+      },
+      {
+        "week": "Week 2",
+        "track": "PROG",
+        "title": "Reading & Writing Text Files",
+        "classWork": "Write automated scripts that save application logs and read stored data cleanly.",
+        "skills": ["File I/O", "Data Persistence"]
+      },
+      {
+        "week": "Week 3",
+        "track": "PROG",
+        "title": "Working with CSV Files",
+        "classWork": "Parse, filter, and analyze structured spreadsheet datasets cleanly inside Python.",
+        "skills": ["Structured Data", "CSV Processing"]
+      },
+      {
+        "week": "Week 4",
+        "track": "PROG",
+        "title": "Mini Project: Student Grade Tracker",
+        "classWork": "Build an automated grade tracker storing records to files and calculating summaries.",
+        "skills": ["App Architecture", "Logic Integration"]
+      },
+      {
+        "week": "Week 5",
+        "track": "AI",
+        "title": "What Is Machine Learning?",
+        "classWork": "Distinguish supervised, unsupervised, and reinforcement learning across real use cases.",
+        "skills": ["ML Paradigms", "AI Foundations"]
+      },
+      {
+        "week": "Week 6",
+        "track": "AI",
+        "title": "Supervised Learning with Labels",
+        "classWork": "Load labeled datasets with Pandas and split clean training and testing sets.",
+        "skills": ["Pandas Basics", "Train/Test Split"]
+      },
+      {
+        "week": "Week 7",
+        "track": "AI",
+        "title": "Unsupervised Learning (K-Means)",
+        "classWork": "Discover hidden clusters in unlabeled data using K-Means clustering in Python.",
+        "skills": ["Clustering", "Pattern Discovery"]
+      },
+      {
+        "week": "Week 8",
+        "track": "AI",
+        "title": "Features Matter — Better Predictions",
+        "classWork": "Compare model accuracy with one versus multiple engineered features in a table.",
+        "skills": ["Feature Selection", "Model Lift"]
+      },
+      {
+        "week": "Week 9",
+        "track": "CS",
+        "title": "Wireless Risks & Safe Wi-Fi",
+        "classWork": "Differentiate safe vs. risky public Wi-Fi hotspots and explain WPA2/WPA3 protection.",
+        "skills": ["Wi-Fi Encryption", "Network Caution"]
+      },
+      {
+        "week": "Week 10",
+        "track": "CS",
+        "title": "Physical Security Patrol",
+        "classWork": "Audit physical workspace access controls, device locks, and shoulder-surfing defense.",
+        "skills": ["Access Control", "Physical Safety"]
+      }
+    ],
+    "finalProject": {
+      "week": "Week 11",
+      "title": "Data-Driven Analytics Venture",
+      "classWork": "Architect a Python CSV analyzer enriched with ML insights and pitch its real-world value for schools or teams.",
+      "skills": ["System Integration", "Solution Pitch"]
+    },
+    "studentGains": [
+      "Persistent file & CSV engineering",
+      "Hands-on Python Machine Learning",
+      "Wireless & physical cyber defense",
+      "Supervised vs. clustering reasoning",
+      "Professional technical presentations",
+      "Entrepreneurial solution design"
+    ],
+    "parentsCorner": "In Middle School, students transition to authentic data science with Pandas/CSV files and evaluate real-world ML and network defenses."
+  },
+  {
+    "grade": 8,
+    "stage": "Middle School (Grades 7–9)",
+    "subtitle": "Coding • Artificial Intelligence • Cybersecurity • Business",
+    "tagline": "Explore. Create. Protect. Succeed.",
+    "overview": "Architect database-backed Node.js/TypeScript APIs with MySQL and Prisma, compare and tune ML algorithms using confusion matrices and precision–recall, automate Linux security logs, and pitch a full-stack system.",
+    "tracks": {
+      "coding": "Design MySQL database schemas with Prisma and build working Node.js/TypeScript Express backends supporting full CRUD APIs.",
+      "ai": "Compare Decision Tree vs. k-NN classifiers, analyze confusion matrices and precision–recall, and tune hyperparameters.",
+      "cybersecurity": "Automate Linux operating-system checks with Bash scripts and build log analysis tools to catch repeated failed logins.",
+      "business": "Integrate production-style backend APIs, tuned ML pipelines, and automated Linux monitoring into an entrepreneurial venture pitch."
+    },
+    "lessons": [
+      {
+        "week": "Week 1",
+        "track": "PROG",
+        "title": "Speak to My Database (DML, DCL)",
+        "classWork": "Compare relational DBMS models and write structured DML and DCL MySQL queries.",
+        "skills": ["Database Logic", "SQL Foundations"]
+      },
+      {
+        "week": "Week 2",
+        "track": "PROG",
+        "title": "Setting Up Node.js / TypeScript",
+        "classWork": "Initialize a typed Node.js Express service with clean routing and health endpoints.",
+        "skills": ["Backend Setup", "TypeScript API"]
+      },
+      {
+        "week": "Week 3",
+        "track": "PROG",
+        "title": "Connecting to MySQL with Prisma",
+        "classWork": "Author clean Prisma schemas, run migrations, and model structured Student tables.",
+        "skills": ["Prisma ORM", "Data Modeling"]
+      },
+      {
+        "week": "Week 4",
+        "track": "PROG",
+        "title": "CRUD Operations (Full Flow)",
+        "classWork": "Implement Create, Read, Update, and Delete REST endpoints wired to live MySQL storage.",
+        "skills": ["RESTful CRUD", "Full-Stack Flow"]
+      },
+      {
+        "week": "Week 5",
+        "track": "AI",
+        "title": "Bigger Data, Better Features",
+        "classWork": "Explore larger multi-column datasets in Pandas and select high-signal model features.",
+        "skills": ["Feature Engineering", "Pandas Exploration"]
+      },
+      {
+        "week": "Week 6",
+        "track": "AI",
+        "title": "Algorithm Face-Off: Tree vs. k-NN",
+        "classWork": "Train both a Decision Tree and k-NN on the same split and benchmark accuracy fairly.",
+        "skills": ["Model Comparison", "Classification"]
+      },
+      {
+        "week": "Week 7",
+        "track": "AI",
+        "title": "Beyond Accuracy (Confusion Matrix)",
+        "classWork": "Compute confusion matrices, false positives, false negatives, precision, and recall.",
+        "skills": ["Precision & Recall", "Error Analysis"]
+      },
+      {
+        "week": "Week 8",
+        "track": "AI",
+        "title": "Tune It Right (Hyperparameters)",
+        "classWork": "Optimize max_depth and n_neighbors while graphing generalization lift before and after.",
+        "skills": ["Hyperparameter Tuning", "Generalization"]
+      },
+      {
+        "week": "Week 9",
+        "track": "CS",
+        "title": "Linux Scripting Basics",
+        "classWork": "Write safe Bash scripts to automate routine OS inspections and system tasks.",
+        "skills": ["Bash Automation", "Linux Control"]
+      },
+      {
+        "week": "Week 10",
+        "track": "CS",
+        "title": "Log Management Scripts",
+        "classWork": "Parse authentication logs automatically to detect suspicious repeated login failures.",
+        "skills": ["Log Auditing", "Threat Detection"]
+      }
+    ],
+    "finalProject": {
+      "week": "Week 11",
+      "title": "Full-Stack AI & Security Pitch",
+      "classWork": "Present an integrated MySQL/Node.js service paired with tuned ML metrics, log safeguards, and a business roadmap.",
+      "skills": ["System Integration", "Startup Pitch"]
+    },
+    "studentGains": [
+      "Production Node.js, Prisma & MySQL",
+      "Deep ML evaluation beyond accuracy",
+      "Linux Bash security automation",
+      "Structured API & schema architecture",
+      "Data-backed executive pitching",
+      "Entrepreneurial technical leadership"
+    ],
+    "parentsCorner": "Grade 8 mirrors real industry engineering workflows: typed backend APIs, Prisma databases, quantitative ML tuning, and Linux log defense."
+  },
+  {
+    "grade": 9,
+    "stage": "Middle School (Grades 7–9)",
+    "subtitle": "Coding • Artificial Intelligence • Cybersecurity • Business",
+    "tagline": "Explore. Create. Protect. Succeed.",
+    "overview": "Engineer clean Object-Oriented applications from UML blueprints, build leak-free scikit-learn ML pipelines evaluated via ROC/PR curves, quantify cyber risks and threats, and deliver a strategic capstone.",
+    "tracks": {
+      "coding": "Master Object-Oriented Programming from UML design through classes, constructors, methods, encapsulation, and CLI I/O.",
+      "ai": "Prevent data leakage with scikit-learn Pipelines, benchmark models via cross-validation and ROC/PR curves, and tune ensembles.",
+      "cybersecurity": "Analyze how asset exposure, threat actors, and system vulnerabilities combine to form quantifiable organizational cyber risk.",
+      "business": "Synthesize OOP architecture, validated ensemble ML, and formal cyber risk governance into a strategic business capstone."
+    },
+    "lessons": [
+      {
+        "week": "Week 1",
+        "track": "PROG",
+        "title": "Thinking in Objects (OOP)",
+        "classWork": "Model real-world entities as structured software objects with clear state and behavior.",
+        "skills": ["Object Modeling", "OOP Design"]
+      },
+      {
+        "week": "Week 2",
+        "track": "PROG",
+        "title": "Classes, Constructors & Methods",
+        "classWork": "Turn blueprints into reusable classes, parameterized constructors, and modular methods.",
+        "skills": ["Class Architecture", "Reusable Logic"]
+      },
+      {
+        "week": "Week 3",
+        "track": "PROG",
+        "title": "Encapsulation (Getters & Setters)",
+        "classWork": "Protect internal object data against invalid mutations using validation gates.",
+        "skills": ["Data Protection", "Encapsulation"]
+      },
+      {
+        "week": "Week 4",
+        "track": "PROG",
+        "title": "UML to Code + CLI I/O",
+        "classWork": "Translate UML class diagrams cleanly into working interactive command-line apps.",
+        "skills": ["UML Blueprinting", "System Design"]
+      },
+      {
+        "week": "Week 5",
+        "track": "AI",
+        "title": "Pipelines & Smart Inputs",
+        "classWork": "Combine encoding and feature scaling cleanly inside scikit-learn Pipelines without leakage.",
+        "skills": ["ML Pipelines", "Data Preprocessing"]
+      },
+      {
+        "week": "Week 6",
+        "track": "AI",
+        "title": "Cross-Validation Benchmarks",
+        "classWork": "Compare Logistic Regression, Trees, and Random Forests with cross_val_score reliability.",
+        "skills": ["Cross-Validation", "Statistical Rigor"]
+      },
+      {
+        "week": "Week 7",
+        "track": "AI",
+        "title": "ROC vs. PR Curves & Thresholds",
+        "classWork": "Select ROC–AUC or PR–AUC properly for imbalanced datasets and tune decision thresholds.",
+        "skills": ["Curve Selection", "Threshold Tuning"]
+      },
+      {
+        "week": "Week 8",
+        "track": "AI",
+        "title": "Tuning & Ensembles",
+        "classWork": "Search hyperparameters safely via RandomizedSearchCV and compare ensemble performance.",
+        "skills": ["Ensemble ML", "Search Optimization"]
+      },
+      {
+        "week": "Week 9",
+        "track": "CS",
+        "title": "Cyber Risk Foundations",
+        "classWork": "Model how asset value, likelihood, and business impact interact in cybersecurity risk.",
+        "skills": ["Risk Modeling", "Impact Analysis"]
+      },
+      {
+        "week": "Week 10",
+        "track": "CS",
+        "title": "Threats vs. Vulnerabilities",
+        "classWork": "Separate external threat actors from internal weaknesses inviting exploitation.",
+        "skills": ["Threat Analysis", "Weakness Mapping"]
+      }
+    ],
+    "finalProject": {
+      "week": "Week 11",
+      "title": "Enterprise Architecture & Risk Capstone",
+      "classWork": "Present a UML-designed OOP platform backed by validated ensemble ML and formal cyber risk mitigation strategy.",
+      "skills": ["Strategic Thinking", "Executive Pitch"]
+    },
+    "studentGains": [
+      "UML-to-code OOP architecture",
+      "Leak-free Pipelines & Ensemble ML",
+      "Formal cyber risk & threat analysis",
+      "Statistical ROC/PR validation rigor",
+      "High-stakes technical presentation",
+      "Strategic entrepreneurial leadership"
+    ],
+    "parentsCorner": "Completing Grade 9, students graduate ready for high-school engineering with OOP blueprints, rigorous ML pipelines, and enterprise risk thinking."
+  }
+]

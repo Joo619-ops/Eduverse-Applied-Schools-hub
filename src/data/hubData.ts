@@ -1,6 +1,7 @@
 // ─── Eduverse Applied Schools – Sales Hub Data ───────────────────────────────
 // Single source of truth. Swap placeholder URLs with real assets when ready.
 import rawTrainingLevels from './trainingModelLevels.json';
+import rawBookGrades from './bookModelGrades.json';
 
 export interface BookVariant {
   label: string;
@@ -538,5 +539,121 @@ export const trainingLevels: TrainingLevel[] = [...rawTrainingLevels]
       p1Image: `/images/training-model/Level_${pad}_p1.webp`,
       p2Image: `/images/training-model/Level_${pad}_p2.webp`,
       pdfUrl: `/docs/training-model/Eduverse_Training_Level_${pad}_Study_Plan.pdf`,
+    };
+  });
+
+// ─── Book Model Study Plans (Grades 1–9 across 3 Stages) ─────────────────────
+export interface BookWeekLesson {
+  week: string;
+  track: string;
+  title: string;
+  classWork: string;
+  skills: string[];
+}
+
+export interface BookGrade {
+  grade: number;
+  stageId: string;
+  stage: string;
+  subtitle: string;
+  tagline: string;
+  overview: string;
+  tracks: {
+    coding: string;
+    ai: string;
+    cybersecurity: string;
+    business: string;
+  };
+  lessons: BookWeekLesson[];
+  finalProject: {
+    week: string;
+    title: string;
+    classWork: string;
+    skills: string[];
+  };
+  studentGains: string[];
+  parentsCorner: string;
+  p1Image: string;
+  p2Image: string;
+  pdfUrl: string;
+}
+
+export interface BookStage {
+  id: string;
+  label: string;
+  shortLabel: string;
+  gradeRange: string;
+  minGrade: number;
+  maxGrade: number;
+  pdfUrl: string;
+  description: string;
+}
+
+export const BOOK_MODEL_FULL_PDF =
+  '/docs/book-model/Eduverse_Book_Model_All_Grades_01_to_09.pdf';
+
+export const bookStages: BookStage[] = [
+  {
+    id: 'book-stage-1',
+    label: 'Stage 1: Lower Primary',
+    shortLabel: 'Stage 1 · Lower Primary',
+    gradeRange: 'Grades 1–3',
+    minGrade: 1,
+    maxGrade: 3,
+    pdfUrl: '/docs/book-model/Stage_1_Lower_Primary_Grades_01_to_03.pdf',
+    description:
+      'Foundational computing, smart-machine helpers, online safety habits, and first capstone showcase over an 11-week school term.',
+  },
+  {
+    id: 'book-stage-2',
+    label: 'Stage 2: Upper Primary',
+    shortLabel: 'Stage 2 · Upper Primary',
+    gradeRange: 'Grades 4–6',
+    minGrade: 4,
+    maxGrade: 6,
+    pdfUrl: '/docs/book-model/Stage_2_Upper_Primary_Grades_04_to_06.pdf',
+    description:
+      'Scratch & visual coding, AI classification, digital citizenship & privacy protection, plus applied mini-venture capstones.',
+  },
+  {
+    id: 'book-stage-3',
+    label: 'Stage 3: Middle School',
+    shortLabel: 'Stage 3 · Middle School',
+    gradeRange: 'Grades 7–9',
+    minGrade: 7,
+    maxGrade: 9,
+    pdfUrl: '/docs/book-model/Stage_3_Middle_School_Grades_07_to_09.pdf',
+    description:
+      'Python & software architecture, practical machine learning & NLP, network defense, and business capstone pitching.',
+  },
+];
+
+function getBookStageForGrade(gradeNum: number): BookStage {
+  return (
+    bookStages.find((s) => gradeNum >= s.minGrade && gradeNum <= s.maxGrade) ||
+    bookStages[0]
+  );
+}
+
+export const bookGrades: BookGrade[] = [...rawBookGrades]
+  .sort((a, b) => a.grade - b.grade)
+  .map((item) => {
+    const pad = String(item.grade).padStart(2, '0');
+    const stage = getBookStageForGrade(item.grade);
+    return {
+      grade: item.grade,
+      stageId: stage.id,
+      stage: item.stage,
+      subtitle: item.subtitle,
+      tagline: item.tagline,
+      overview: item.overview,
+      tracks: item.tracks,
+      lessons: item.lessons,
+      finalProject: item.finalProject,
+      studentGains: item.studentGains,
+      parentsCorner: item.parentsCorner,
+      p1Image: `/images/book-model/Grade_${pad}_p1.webp`,
+      p2Image: `/images/book-model/Grade_${pad}_p2.webp`,
+      pdfUrl: `/docs/book-model/Eduverse_Book_Grade_${pad}_Study_Plan.pdf`,
     };
   });
