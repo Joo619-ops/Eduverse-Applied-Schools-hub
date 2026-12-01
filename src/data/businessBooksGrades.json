@@ -1,0 +1,773 @@
+{
+  "program": "Eduverse Business Books Study Plans",
+  "track": "Business & Entrepreneurship",
+  "totalGrades": 14,
+  "grades": [
+    {
+      "id": "kg3",
+      "gradeLabel": "KG3",
+      "title": "KG3 Business & Financial Literacy",
+      "subtitle": "Introducing money, saving, and smart daily choices through stories and play.",
+      "stageKey": "kg3_g3",
+      "stageLabel": "KG3 & Lower Primary (KG3–G3)",
+      "weeksCount": 24,
+      "sourceImage": "KG3_Curriculum_Roadmap.png",
+      "units": [
+        {
+          "number": "01",
+          "title": "Money & Exchange",
+          "projectDay": "Week 08 · Project & Business Day",
+          "lessons": [
+            { "num": "01", "title": "Story: Before Money", "desc": "Understand exchange without money (AI visuals)." },
+            { "num": "02", "title": "Barter Problems", "desc": "Identify problems with barter using AI scenarios." },
+            { "num": "03", "title": "What Is Money?", "desc": "Explain money helps buy things." },
+            { "num": "04", "title": "What Can We Buy?", "desc": "Match items with money use." },
+            { "num": "05", "title": "Coins Around Us", "desc": "Recognize coins." },
+            { "num": "06", "title": "Paper Money", "desc": "Recognize notes." },
+            { "num": "07", "title": "Buying Game", "desc": "Simulate simple transaction." }
+          ]
+        },
+        {
+          "number": "02",
+          "title": "Banks & Money Safety",
+          "projectDay": "Week 16 · Project & Business Day",
+          "lessons": [
+            { "num": "09", "title": "Visit to the Bank", "desc": "Explain bank purpose." },
+            { "num": "10", "title": "Piggy Bank vs Bank", "desc": "Understand saving." },
+            { "num": "11", "title": "Saving Money", "desc": "Recognize saving habit." },
+            { "num": "12", "title": "ATM Basics", "desc": "Understand ATM." },
+            { "num": "13", "title": "Types of Banks", "desc": "Classify banks." },
+            { "num": "14", "title": "Big Bank Story", "desc": "Understand central bank." },
+            { "num": "15", "title": "Bank Role-play", "desc": "Demonstrate deposit." }
+          ]
+        },
+        {
+          "number": "03",
+          "title": "Using Money & Smart Habits",
+          "projectDay": "Week 24 · Project & Business Day",
+          "lessons": [
+            { "num": "17", "title": "Earning Money", "desc": "Identify earning." },
+            { "num": "18", "title": "Spending Money", "desc": "Recognize spending." },
+            { "num": "19", "title": "Saving Goals", "desc": "Explain saving." },
+            { "num": "20", "title": "Money Cycle", "desc": "Explain flow." },
+            { "num": "21", "title": "Save First", "desc": "Understand saving priority." },
+            { "num": "22", "title": "Smart Spending", "desc": "Explain good choices." },
+            { "num": "23", "title": "Money Celebration", "desc": "Summarize concepts." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grade_01",
+      "gradeLabel": "Grade 1",
+      "title": "Grade 1 Business & Financial Foundations",
+      "subtitle": "From barter to digital payments, banks, and smart money habits.",
+      "stageKey": "kg3_g3",
+      "stageLabel": "KG3 & Lower Primary (KG3–G3)",
+      "weeksCount": 24,
+      "sourceImage": "Grade_01_Curriculum_Roadmap.png",
+      "units": [
+        {
+          "number": "01",
+          "title": "Money Origins & Types",
+          "projectDay": "Week 08 · Project & Business Day",
+          "lessons": [
+            { "num": "01", "title": "Trading Without Money", "desc": "Identify trading without money." },
+            { "num": "02", "title": "Problems of Barter", "desc": "Explain why trading can be hard." },
+            { "num": "03", "title": "Why Coins Were Created", "desc": "Explain why people needed coins." },
+            { "num": "04", "title": "Barter-to-Money Timeline", "desc": "Put barter, coins and notes in order." },
+            { "num": "05", "title": "Coins & Values", "desc": "Match coins to their values." },
+            { "num": "06", "title": "Paper Money", "desc": "Identify the value of paper notes." },
+            { "num": "07", "title": "Digital Payments", "desc": "Explain how to pay with a card." }
+          ]
+        },
+        {
+          "number": "02",
+          "title": "Banks & Money Systems",
+          "projectDay": "Week 16 · Project & Business Day",
+          "lessons": [
+            { "num": "09", "title": "Visit to the Bank", "desc": "Explain why people use banks." },
+            { "num": "10", "title": "Saving Money", "desc": "Explain what it means to save." },
+            { "num": "11", "title": "ATMs", "desc": "Explain what an ATM does." },
+            { "num": "12", "title": "Bank Role-Play", "desc": "Show how to deposit money." },
+            { "num": "13", "title": "Types of Banks", "desc": "Sort banks by type." },
+            { "num": "14", "title": "The Central Bank", "desc": "Describe what a central bank does." },
+            { "num": "15", "title": "Bank System Review", "desc": "Summarize what banks do." }
+          ]
+        },
+        {
+          "number": "03",
+          "title": "Money Use & Smart Habits",
+          "projectDay": "Week 24 · Project & Business Day",
+          "lessons": [
+            { "num": "17", "title": "Earning Money", "desc": "Identify ways to earn money." },
+            { "num": "18", "title": "Spending Money", "desc": "Recognize examples of spending." },
+            { "num": "19", "title": "Saving for Goals", "desc": "Explain why we save for a goal." },
+            { "num": "20", "title": "Money Cycle", "desc": "Explain how money moves." },
+            { "num": "21", "title": "Save First Rule", "desc": "Explain why to save first." },
+            { "num": "22", "title": "Smart Spending", "desc": "Explain how to limit spending." },
+            { "num": "23", "title": "Money Explorer Celebration", "desc": "Review what we learned about money." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grade_02",
+      "gradeLabel": "Grade 2",
+      "title": "Grade 2 Introduction to Business & Marketing",
+      "subtitle": "Understanding goods, services, branding, customer trust, and safe digital behavior.",
+      "stageKey": "kg3_g3",
+      "stageLabel": "KG3 & Lower Primary (KG3–G3)",
+      "weeksCount": 24,
+      "sourceImage": "Grade_02_Curriculum_Roadmap.png",
+      "units": [
+        {
+          "number": "01",
+          "title": "Introduction to Business & Exchange",
+          "projectDay": "Week 08 · Project & Business Day",
+          "lessons": [
+            { "num": "01", "title": "What Is a Business?", "desc": "Understand that businesses sell goods or services using examples generated with an AI prompt." },
+            { "num": "02", "title": "Goods vs Services", "desc": "Differentiate goods and services using an AI comparison prompt." },
+            { "num": "03", "title": "Buyer and Seller Roles", "desc": "Explain the roles of buyers and sellers and explore examples using AI." },
+            { "num": "04", "title": "Simple Transactions", "desc": "Explain how buying and selling occur using simple exchange scenarios and AI prompts." },
+            { "num": "05", "title": "Local Businesses", "desc": "Identify businesses in the community using AI exploration prompts." },
+            { "num": "06", "title": "Global Businesses", "desc": "Recognize businesses operating worldwide and explore examples using AI." },
+            { "num": "07", "title": "Comparing Local and Global", "desc": "Explain differences between local and global businesses using AI comparison prompts." }
+          ]
+        },
+        {
+          "number": "02",
+          "title": "Customers, Branding & Marketing",
+          "projectDay": "Week 16 · Project & Business Day",
+          "lessons": [
+            { "num": "09", "title": "Customer Needs", "desc": "Identify customer needs and generate examples using AI prompts." },
+            { "num": "10", "title": "Customer Preferences", "desc": "Explore why customers prefer certain products using AI examples." },
+            { "num": "11", "title": "Market Research", "desc": "Understand simple surveys and generate questions using AI." },
+            { "num": "12", "title": "Using Research Results", "desc": "Explain how survey results guide business decisions using AI summaries." },
+            { "num": "13", "title": "Branding Basics", "desc": "Recognize logos, colors, and names using AI brand exploration prompts." },
+            { "num": "14", "title": "Advertising Messages", "desc": "Understand marketing messages and test examples with AI prompts." },
+            { "num": "15", "title": "Create a Brand", "desc": "Design a simple brand and improve ideas using AI feedback." }
+          ]
+        },
+        {
+          "number": "03",
+          "title": "Customer Trust & Business Safety",
+          "projectDay": "Week 24 · Project & Business Day",
+          "lessons": [
+            { "num": "17", "title": "Customer Care", "desc": "Explain how good service builds trust and explore examples with AI." },
+            { "num": "18", "title": "Keeping Promises", "desc": "Explain why honesty builds customer trust and explore examples using AI." },
+            { "num": "19", "title": "Happy Customers", "desc": "Identify actions that increase customer satisfaction using AI prompts." },
+            { "num": "20", "title": "Safe Information Sharing", "desc": "Recognize personal information and safe sharing practices using AI prompts." },
+            { "num": "21", "title": "Safe Online Behavior", "desc": "Identify safe online actions and analyze examples using AI." },
+            { "num": "22", "title": "Recognizing Online Risks", "desc": "Identify potential online risks and test situations using AI prompts." },
+            { "num": "23", "title": "Responsible Digital Behavior", "desc": "Explain why responsible digital behavior matters and review examples with AI." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grade_03",
+      "gradeLabel": "Grade 3",
+      "title": "Grade 3 Sales, Promotion & E-Commerce",
+      "subtitle": "Exploring sales strategy, social media promotion, online stores, and budgeting.",
+      "stageKey": "kg3_g3",
+      "stageLabel": "KG3 & Lower Primary (KG3–G3)",
+      "weeksCount": 24,
+      "sourceImage": "Grade_03_Curriculum_Roadmap.png",
+      "units": [
+        {
+          "number": "01",
+          "title": "Sales Strategy & Customer Relationships",
+          "projectDay": "Week 08 · Project & Business Day",
+          "lessons": [
+            { "num": "01", "title": "What Is a Sales Strategy", "desc": "Understand sales planning using AI examples." },
+            { "num": "02", "title": "Understanding Customers", "desc": "Identify customer needs with AI scenarios." },
+            { "num": "03", "title": "Sales Techniques", "desc": "Learn upselling and bundle methods." },
+            { "num": "04", "title": "Customer Relationship Basics", "desc": "Understand repeat customer value." },
+            { "num": "05", "title": "Handling Customer Questions", "desc": "Learn to respond to customer questions." },
+            { "num": "06", "title": "Improving Sales Messages", "desc": "Analyze persuasive messaging." },
+            { "num": "07", "title": "Sales Role-Play Simulation", "desc": "Apply sales strategy in role play." }
+          ]
+        },
+        {
+          "number": "02",
+          "title": "Social Media Marketing & Promotion",
+          "projectDay": "Week 16 · Project & Business Day",
+          "lessons": [
+            { "num": "09", "title": "Why Businesses Use Social Media", "desc": "Understand digital visibility." },
+            { "num": "10", "title": "Choosing Platforms", "desc": "Compare marketing platforms." },
+            { "num": "11", "title": "Marketing Messages", "desc": "Understand persuasive communication." },
+            { "num": "12", "title": "Creating Promotional Content", "desc": "Design simple promotional post." },
+            { "num": "13", "title": "Visual Branding", "desc": "Recognize logo and color identity." },
+            { "num": "14", "title": "Responsible Digital Marketing", "desc": "Understand ethical marketing." },
+            { "num": "15", "title": "Marketing Campaign Simulation", "desc": "Apply marketing concepts." }
+          ]
+        },
+        {
+          "number": "03",
+          "title": "E-Commerce & Financial Awareness",
+          "projectDay": "Week 24 · Project & Business Day",
+          "lessons": [
+            { "num": "17", "title": "What Is E-Commerce", "desc": "Define online selling." },
+            { "num": "18", "title": "Online Shopping Journey", "desc": "Understand checkout steps." },
+            { "num": "19", "title": "Online Safety Basics", "desc": "Recognize online risks." },
+            { "num": "20", "title": "Store Layout Design", "desc": "Design simple product page." },
+            { "num": "21", "title": "Income, Expenses & Profit", "desc": "Understand money flow." },
+            { "num": "22", "title": "Needs vs Wants", "desc": "Identify smart spending." },
+            { "num": "23", "title": "Building a Simple Budget", "desc": "Create mini business budget." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grade_04",
+      "gradeLabel": "Grade 4",
+      "title": "Grade 4 Business Planning & Strategy",
+      "subtitle": "Structuring business plans, strategic identity, and SWOT competitive analysis.",
+      "stageKey": "g4_g6",
+      "stageLabel": "Upper Primary (G4–G6)",
+      "weeksCount": 24,
+      "sourceImage": "Grade_04_Curriculum_Roadmap.png",
+      "units": [
+        {
+          "number": "01",
+          "title": "Business Planning Foundations",
+          "projectDay": "Week 08 · Project & Business Day",
+          "lessons": [
+            { "num": "01", "title": "Why Businesses Plan", "desc": "Understand importance of planning using AI examples." },
+            { "num": "02", "title": "Planning Reduces Risk", "desc": "Identify common business risks." },
+            { "num": "03", "title": "Business Plan Sections", "desc": "Identify key business plan components." },
+            { "num": "04", "title": "Structuring Ideas", "desc": "Organize business ideas logically." },
+            { "num": "05", "title": "Writing a Plan Outline", "desc": "Draft a structured plan outline." },
+            { "num": "06", "title": "Reviewing Business Plans", "desc": "Evaluate strengths and weaknesses in a plan." },
+            { "num": "07", "title": "Planning Simulation", "desc": "Apply planning concepts to a new idea." }
+          ]
+        },
+        {
+          "number": "02",
+          "title": "Mission, Vision & Strategic Identity",
+          "projectDay": "Week 16 · Project & Business Day",
+          "lessons": [
+            { "num": "09", "title": "Mission vs Vision", "desc": "Differentiate mission and vision using AI examples." },
+            { "num": "10", "title": "Writing a Mission Statement", "desc": "Draft a clear mission statement." },
+            { "num": "11", "title": "Vision Statements", "desc": "Understand long-term direction." },
+            { "num": "12", "title": "Core Values", "desc": "Define business values." },
+            { "num": "13", "title": "Identity and Strategy", "desc": "Connect mission with actions." },
+            { "num": "14", "title": "Revising Business Identity", "desc": "Improve mission and vision logically." },
+            { "num": "15", "title": "Strategic Identity Presentation", "desc": "Present mission, vision and values." }
+          ]
+        },
+        {
+          "number": "03",
+          "title": "SWOT & Competitive Thinking",
+          "projectDay": "Week 24 · Project & Business Day",
+          "lessons": [
+            { "num": "17", "title": "Understanding SWOT", "desc": "Define strengths, weaknesses, opportunities, threats." },
+            { "num": "18", "title": "Internal vs External Factors", "desc": "Distinguish controllable vs external risks." },
+            { "num": "19", "title": "Applying SWOT", "desc": "Analyze a business idea using SWOT." },
+            { "num": "20", "title": "Identifying Competitors", "desc": "Recognize direct and indirect competitors." },
+            { "num": "21", "title": "Competitive Comparison", "desc": "Compare businesses logically." },
+            { "num": "22", "title": "Positioning Strategy", "desc": "Understand differentiation." },
+            { "num": "23", "title": "Competitive Strategy Simulation", "desc": "Apply competition analysis to scenario." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grade_05",
+      "gradeLabel": "Grade 5",
+      "title": "Grade 5 Product Design, Web Presence & Freelancing",
+      "subtitle": "Designing customer-centric products, digital storefronts, and global freelancing skills.",
+      "stageKey": "g4_g6",
+      "stageLabel": "Upper Primary (G4–G6)",
+      "weeksCount": 24,
+      "sourceImage": "Grade_05_Curriculum_Roadmap.png",
+      "units": [
+        {
+          "number": "01",
+          "title": "Target Market & Product Design",
+          "projectDay": "Week 08 · Project & Business Day",
+          "lessons": [
+            { "num": "01", "title": "Defining Target Market", "desc": "Understand market focus using AI examples." },
+            { "num": "02", "title": "Customer Persona", "desc": "Build a detailed persona profile." },
+            { "num": "03", "title": "Needs vs Features", "desc": "Match product features with customer needs." },
+            { "num": "04", "title": "Features vs Benefits", "desc": "Understand difference between features and benefits." },
+            { "num": "05", "title": "Product Prototype Design", "desc": "Create a product concept sketch." },
+            { "num": "06", "title": "Product Feedback", "desc": "Understand the role of feedback in development." },
+            { "num": "07", "title": "Product Iteration", "desc": "Improve product concept based on feedback." }
+          ]
+        },
+        {
+          "number": "02",
+          "title": "Digital Business & Online Presence",
+          "projectDay": "Week 16 · Project & Business Day",
+          "lessons": [
+            { "num": "09", "title": "Why Businesses Need Websites", "desc": "Understand the importance of digital presence." },
+            { "num": "10", "title": "Website Structure", "desc": "Identify key website sections." },
+            { "num": "11", "title": "Homepage Wireframe", "desc": "Design a simple website layout." },
+            { "num": "12", "title": "Writing Website Content", "desc": "Understand persuasive online messaging." },
+            { "num": "13", "title": "Digital Branding", "desc": "Recognize visual identity online." },
+            { "num": "14", "title": "Promotional Content", "desc": "Create marketing message for product." },
+            { "num": "15", "title": "Digital Campaign Simulation", "desc": "Apply digital promotion strategy." }
+          ]
+        },
+        {
+          "number": "03",
+          "title": "Freelancing & Global Work Awareness",
+          "projectDay": "Week 24 · Project & Business Day",
+          "lessons": [
+            { "num": "17", "title": "What Is Freelancing", "desc": "Define freelance work model." },
+            { "num": "18", "title": "Freelance Fields", "desc": "Explore AI, programming, cyber, and business services." },
+            { "num": "19", "title": "Freelance vs Job", "desc": "Compare traditional job and freelance work." },
+            { "num": "20", "title": "Global Freelance Platforms", "desc": "Understand platforms like Upwork and Fiverr." },
+            { "num": "21", "title": "Regional Platforms", "desc": "Identify platforms like Khamsat and Mostaql." },
+            { "num": "22", "title": "Platform Fees & Rules", "desc": "Understand commissions and policies." },
+            { "num": "23", "title": "Skill Profile Builder", "desc": "Identify personal strengths for freelancing." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grade_06",
+      "gradeLabel": "Grade 6",
+      "title": "Grade 6 Pricing, Accounting & Freelance Mastery",
+      "subtitle": "Mastering unit economics, balance sheets, safe freelance payments, and proposals.",
+      "stageKey": "g4_g6",
+      "stageLabel": "Upper Primary (G4–G6)",
+      "weeksCount": 24,
+      "sourceImage": "Grade_06_Curriculum_Roadmap.png",
+      "units": [
+        {
+          "number": "01",
+          "title": "Costs, Profit & Pricing Strategy",
+          "projectDay": "Week 08 · Project & Business Day",
+          "lessons": [
+            { "num": "01", "title": "Fixed vs Variable Costs", "desc": "Understand cost types using AI examples." },
+            { "num": "02", "title": "Understanding Profit", "desc": "Explain profit calculation using AI-generated scenarios." },
+            { "num": "03", "title": "Break-even Concept", "desc": "Understand break-even point using guided AI examples." },
+            { "num": "04", "title": "Pricing Methods", "desc": "Compare cost-plus, value-based and competition pricing." },
+            { "num": "05", "title": "Pricing Decision Logic", "desc": "Understand how businesses choose pricing methods." },
+            { "num": "06", "title": "Pricing Case Practice", "desc": "Apply pricing logic to a sample business case." },
+            { "num": "07", "title": "Pricing Strategy Simulation", "desc": "Develop pricing strategy for a product." }
+          ]
+        },
+        {
+          "number": "02",
+          "title": "Accounting & Financial Thinking",
+          "projectDay": "Week 16 · Project & Business Day",
+          "lessons": [
+            { "num": "09", "title": "Why Businesses Track Money", "desc": "Understand purpose of accounting using AI examples." },
+            { "num": "10", "title": "Accounting Equation", "desc": "Learn A = L + E using AI-generated explanations." },
+            { "num": "11", "title": "Assets, Liabilities & Equity", "desc": "Classify financial items correctly." },
+            { "num": "12", "title": "Mini Balance Sheet", "desc": "Structure a simple financial snapshot." },
+            { "num": "13", "title": "Financial Interpretation", "desc": "Explain what financial statements show." },
+            { "num": "14", "title": "Improving Financial Accuracy", "desc": "Identify mistakes in accounting scenarios." },
+            { "num": "15", "title": "Financial Snapshot Simulation", "desc": "Create full financial overview for a scenario." }
+          ]
+        },
+        {
+          "number": "03",
+          "title": "Freelance Risk & Professional Communication",
+          "projectDay": "Week 24 · Project & Business Day",
+          "lessons": [
+            { "num": "17", "title": "Common Freelance Scams", "desc": "Understand fake client and payment scams." },
+            { "num": "18", "title": "Red Flags in Online Work", "desc": "Recognize suspicious behaviour." },
+            { "num": "19", "title": "Safe Payment Systems", "desc": "Understand escrow and secure platforms." },
+            { "num": "20", "title": "Proposal Writing Basics", "desc": "Structure freelance proposal." },
+            { "num": "21", "title": "Defining Scope & Deliverables", "desc": "Explain project scope and revisions." },
+            { "num": "22", "title": "Professional Client Communication", "desc": "Respond professionally to clients." },
+            { "num": "23", "title": "Freelance Proposal Simulation", "desc": "Create full freelance proposal." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grade_07",
+      "gradeLabel": "Grade 7",
+      "title": "Grade 7 Freelance Career, Negotiation & Cyber Safety",
+      "subtitle": "Building winning freelance portfolios, managing client scope, and protecting digital work.",
+      "stageKey": "g7_g9",
+      "stageLabel": "Middle School (G7–G9)",
+      "weeksCount": 24,
+      "sourceImage": "Grade_07_Curriculum_Roadmap.png",
+      "units": [
+        {
+          "number": "01",
+          "title": "Freelance Profile & Client Acquisition",
+          "projectDay": "Week 08 · Project & Business Day",
+          "lessons": [
+            { "num": "01", "title": "Freelance Profile Structure", "desc": "Understand key sections of a professional profile using AI examples." },
+            { "num": "02", "title": "Portfolio Case Writing", "desc": "Learn how to structure portfolio case studies." },
+            { "num": "03", "title": "Service Packaging", "desc": "Define service tiers and offers." },
+            { "num": "04", "title": "Finding Clients", "desc": "Explore strategies to search for clients." },
+            { "num": "05", "title": "Cold Outreach Messages", "desc": "Structure persuasive outreach communication." },
+            { "num": "06", "title": "Building Trust with Clients", "desc": "Understand credibility signals such as testimonials." },
+            { "num": "07", "title": "Freelance Profile Optimization", "desc": "Improve freelance profile and positioning." }
+          ]
+        },
+        {
+          "number": "02",
+          "title": "Negotiation, Scope & Professional Delivery",
+          "projectDay": "Week 16 · Project & Business Day",
+          "lessons": [
+            { "num": "09", "title": "Scope Definition", "desc": "Define project boundaries and deliverables." },
+            { "num": "10", "title": "Negotiation Techniques", "desc": "Apply win-win negotiation strategies." },
+            { "num": "11", "title": "Managing Revisions", "desc": "Understand revision policies and limits." },
+            { "num": "12", "title": "Delivery Workflow", "desc": "Understand project execution stages." },
+            { "num": "13", "title": "Professional Handoff", "desc": "Structure final file delivery to clients." },
+            { "num": "14", "title": "Reputation Strategy", "desc": "Understand the role of reviews and reputation." },
+            { "num": "15", "title": "Project Execution Simulation", "desc": "Apply delivery and communication skills." }
+          ]
+        },
+        {
+          "number": "03",
+          "title": "Risk Protection & Cybersecurity for Freelancers",
+          "projectDay": "Week 24 · Project & Business Day",
+          "lessons": [
+            { "num": "17", "title": "Common Freelance Scams", "desc": "Understand fake client and payment scams." },
+            { "num": "18", "title": "Scam Red Flags", "desc": "Recognize warning signs in suspicious messages." },
+            { "num": "19", "title": "Safe Payment Systems", "desc": "Understand escrow and secure payment platforms." },
+            { "num": "20", "title": "Stop-Verify-Protect-Report Protocol", "desc": "Learn structured scam response framework." },
+            { "num": "21", "title": "Digital Identity Protection", "desc": "Understand passwords, 2FA, and data privacy." },
+            { "num": "22", "title": "Cyber Hygiene Practices", "desc": "Practice safe online professional behavior." },
+            { "num": "23", "title": "Cybersecurity Simulation Lab", "desc": "Apply scam detection and incident response." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grade_08",
+      "gradeLabel": "Grade 8",
+      "title": "Grade 8 Industry Strategy & Business Model Innovation",
+      "subtitle": "Applying Porter's Five Forces, market positioning, and AI-driven business models.",
+      "stageKey": "g7_g9",
+      "stageLabel": "Middle School (G7–G9)",
+      "weeksCount": 24,
+      "sourceImage": "Grade_08_Curriculum_Roadmap.png",
+      "units": [
+        {
+          "number": "01",
+          "title": "Industry Strategy & Competitive Forces",
+          "projectDay": "Week 08 · Project & Business Day",
+          "lessons": [
+            { "num": "01", "title": "Understanding Industry Structure", "desc": "Understand industry competitiveness using real market examples and AI summaries." },
+            { "num": "02", "title": "Porter’s Five Forces Framework", "desc": "Explain each competitive force and its strategic implications." },
+            { "num": "03", "title": "Rivalry & Substitutes", "desc": "Analyze competitive rivalry and substitute threats." },
+            { "num": "04", "title": "Supplier & Buyer Power", "desc": "Evaluate bargaining dynamics within supply chains." },
+            { "num": "05", "title": "Network Effects & Platform Power", "desc": "Understand how platforms create competitive advantage." },
+            { "num": "06", "title": "Industry Trend Analysis", "desc": "Identify emerging market trends using AI-supported research." },
+            { "num": "07", "title": "Strategic Industry Simulation", "desc": "Apply Five Forces and trend insights to a simulated industry case." }
+          ]
+        },
+        {
+          "number": "02",
+          "title": "Market Entry & Competitive Positioning",
+          "projectDay": "Week 16 · Project & Business Day",
+          "lessons": [
+            { "num": "09", "title": "Market Entry Strategies", "desc": "Explore organic growth, partnerships, acquisitions, and startups." },
+            { "num": "10", "title": "Startup vs Corporate Expansion", "desc": "Understand how new ventures enter markets differently." },
+            { "num": "11", "title": "Competitive Positioning", "desc": "Explain differentiation vs cost leadership strategies." },
+            { "num": "12", "title": "Unique Value Proposition", "desc": "Develop a clear value proposition statement." },
+            { "num": "13", "title": "Creator Economy & Personal Brands", "desc": "Analyze how creators monetize online platforms." },
+            { "num": "14", "title": "Growth Strategy Mapping", "desc": "Map customer acquisition and growth strategies." },
+            { "num": "15", "title": "Strategic Positioning Simulation", "desc": "Apply entry and positioning strategy to a new product." }
+          ]
+        },
+        {
+          "number": "03",
+          "title": "Business Model Innovation & Strategic Risk",
+          "projectDay": "Week 24 · Project & Business Day",
+          "lessons": [
+            { "num": "17", "title": "Business Model Components", "desc": "Break down revenue streams, cost drivers, and value creation." },
+            { "num": "18", "title": "Subscription & Platform Models", "desc": "Analyze SaaS, subscription, and platform-based businesses." },
+            { "num": "19", "title": "AI-Driven Business Models", "desc": "Explore businesses powered by AI and automation." },
+            { "num": "20", "title": "Value Chain Analysis", "desc": "Identify primary and support activities in value creation." },
+            { "num": "21", "title": "Strategic Risk Mapping", "desc": "Identify operational, strategic, and financial risks." },
+            { "num": "22", "title": "Digital Disruption & Innovation", "desc": "Understand how technology disrupts industries." },
+            { "num": "23", "title": "Strategic Innovation Lab", "desc": "Design a modern business model integrating AI, platforms, or subscription logic." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grade_09",
+      "gradeLabel": "Grade 9",
+      "title": "Grade 9 Behavioral Marketing, Pricing & Growth Strategy",
+      "subtitle": "Connecting consumer psychology, CLV/CAC unit economics, and scalable competitive moats.",
+      "stageKey": "g7_g9",
+      "stageLabel": "Middle School (G7–G9)",
+      "weeksCount": 24,
+      "sourceImage": "Grade_09_Curriculum_Roadmap.png",
+      "units": [
+        {
+          "number": "01",
+          "title": "Behavioral Marketing & Customer Economics",
+          "projectDay": "Week 08 · Project & Business Day",
+          "lessons": [
+            { "num": "01", "title": "Consumer Decision Biases", "desc": "Understand psychological drivers of purchasing decisions using AI case examples." },
+            { "num": "02", "title": "Psychological Pricing", "desc": "Understand anchoring, framing, and scarcity effects." },
+            { "num": "03", "title": "Behavioral Marketing Case Study", "desc": "Analyze real marketing campaigns using behavioral insights." },
+            { "num": "04", "title": "Customer Lifetime Value Fundamentals", "desc": "Understand the CLV concept and revenue forecasting." },
+            { "num": "05", "title": "Retention & Churn Strategy", "desc": "Understand customer retention economics." },
+            { "num": "06", "title": "Customer Experience Strategy", "desc": "Analyze how user experience drives customer loyalty." },
+            { "num": "07", "title": "AI Behavioral Marketing Lab", "desc": "Apply behavioral principles to optimize marketing strategy." }
+          ]
+        },
+        {
+          "number": "02",
+          "title": "Pricing Strategy & Revenue Optimization",
+          "projectDay": "Week 16 · Project & Business Day",
+          "lessons": [
+            { "num": "09", "title": "Price Elasticity & Demand", "desc": "Understand price sensitivity using market examples." },
+            { "num": "10", "title": "Advanced Pricing Psychology", "desc": "Analyze premium, decoy, and reference pricing strategies." },
+            { "num": "11", "title": "Revenue Model Design", "desc": "Understand different monetization models (subscription, freemium)." },
+            { "num": "12", "title": "Customer Acquisition Cost (CAC)", "desc": "Understand CAC and acquisition economics." },
+            { "num": "13", "title": "Funnel Optimization", "desc": "Analyze customer journey stages and conversion points." },
+            { "num": "14", "title": "Growth Experimentation", "desc": "Understand A/B testing and growth experimentation." },
+            { "num": "15", "title": "Revenue Optimization Simulation", "desc": "Design an optimized revenue strategy." }
+          ]
+        },
+        {
+          "number": "03",
+          "title": "Scaling Strategy & Competitive Advantage",
+          "projectDay": "Week 24 · Project & Business Day",
+          "lessons": [
+            { "num": "17", "title": "Growth Strategy Models", "desc": "Understand organic growth, partnerships, and acquisitions." },
+            { "num": "18", "title": "Network Effects & Platform Growth", "desc": "Analyze how platforms scale using network effects." },
+            { "num": "19", "title": "Brand Equity Development", "desc": "Understand brand value and long-term customer loyalty." },
+            { "num": "20", "title": "Competitive Moats", "desc": "Identify defensibility mechanisms like switching costs and scale." },
+            { "num": "21", "title": "Data-Driven Marketing", "desc": "Understand how data and analytics drive marketing decisions." },
+            { "num": "22", "title": "Creator Economy & Influencer Marketing", "desc": "Explore modern marketing through influencers and creators." },
+            { "num": "23", "title": "Growth Strategy Simulation", "desc": "Develop a complete growth and positioning strategy." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grade_10",
+      "gradeLabel": "Grade 10",
+      "title": "Grade 10 Financial Analysis, Capital Markets & Investing",
+      "subtitle": "Evaluating income statements, cash flows, capital markets, and disciplined portfolio strategy.",
+      "stageKey": "g10_g12",
+      "stageLabel": "High School (G10–G12)",
+      "weeksCount": 24,
+      "sourceImage": "Grade_10_Curriculum_Roadmap.png",
+      "units": [
+        {
+          "number": "01",
+          "title": "Financial Analysis & Cash Flow",
+          "projectDay": "Week 08 · Project & Business Day",
+          "lessons": [
+            { "num": "01", "title": "Income Statement Analysis", "desc": "Understand revenue, cost, and profit using AI examples." },
+            { "num": "02", "title": "Financial Ratios Overview", "desc": "Learn profitability, liquidity, leverage ratios." },
+            { "num": "03", "title": "Efficiency & Profitability", "desc": "Apply ROA and ROE analysis." },
+            { "num": "04", "title": "Cash Flow vs Profit", "desc": "Understand difference between cash and accounting profit." },
+            { "num": "05", "title": "Cash Flow Statement", "desc": "Analyze operating, investing, financing flows." },
+            { "num": "06", "title": "Liquidity Risk", "desc": "Identify risks from low cash flow." },
+            { "num": "07", "title": "Financial Analysis Simulation", "desc": "Apply ratio and cash flow analysis together." }
+          ]
+        },
+        {
+          "number": "02",
+          "title": "Investment & Capital Markets",
+          "projectDay": "Week 16 · Project & Business Day",
+          "lessons": [
+            { "num": "09", "title": "Investment Evaluation", "desc": "Understand payback and NPV concepts." },
+            { "num": "10", "title": "Cost Behavior & CVP", "desc": "Understand fixed/variable costs and contribution margin." },
+            { "num": "11", "title": "Project Selection", "desc": "Evaluate multiple investment projects." },
+            { "num": "12", "title": "Stock Market Basics", "desc": "Understand IPO, shares, and exchanges." },
+            { "num": "13", "title": "Equity vs Debt", "desc": "Compare financing methods." },
+            { "num": "14", "title": "Market Cycles", "desc": "Understand volatility and cycles." },
+            { "num": "15", "title": "Investment Simulation", "desc": "Apply investment decision logic." }
+          ]
+        },
+        {
+          "number": "03",
+          "title": "Portfolio Strategy & Behavioral Finance",
+          "projectDay": "Week 24 · Project & Business Day",
+          "lessons": [
+            { "num": "17", "title": "Risk-Return Tradeoff", "desc": "Understand relationship between risk and return." },
+            { "num": "18", "title": "Diversification", "desc": "Design balanced portfolio." },
+            { "num": "19", "title": "Compound Growth", "desc": "Understand long-term investment growth." },
+            { "num": "20", "title": "Portfolio Optimization", "desc": "Improve allocation strategies." },
+            { "num": "21", "title": "Behavioral Biases", "desc": "Identify emotional investing mistakes." },
+            { "num": "22", "title": "Market Psychology", "desc": "Understand bubbles and crashes." },
+            { "num": "23", "title": "Disciplined Investment Strategy", "desc": "Build rational investment framework." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grade_11",
+      "gradeLabel": "Grade 11",
+      "title": "Grade 11 Operations, Enterprise Risk & ESG Governance",
+      "subtitle": "Optimizing supply chains, building risk matrices, and designing responsible corporate governance.",
+      "stageKey": "g10_g12",
+      "stageLabel": "High School (G10–G12)",
+      "weeksCount": 24,
+      "sourceImage": "Grade_11_Curriculum_Roadmap.png",
+      "units": [
+        {
+          "number": "01",
+          "title": "Operations & Supply Chain Excellence",
+          "projectDay": "Week 08 · Project & Business Day",
+          "lessons": [
+            { "num": "01", "title": "Process Mapping", "desc": "Understand workflow stages using AI examples." },
+            { "num": "02", "title": "Efficiency Metrics", "desc": "Apply productivity indicators." },
+            { "num": "03", "title": "Bottleneck Analysis", "desc": "Identify operational constraints." },
+            { "num": "04", "title": "Operational Optimization", "desc": "Improve workflow efficiency." },
+            { "num": "05", "title": "Supply Chain Structure", "desc": "Map supply chain stages." },
+            { "num": "06", "title": "Disruption Scenarios", "desc": "Analyze supply chain risks." },
+            { "num": "07", "title": "Resilience Strategy", "desc": "Design contingency plan." }
+          ]
+        },
+        {
+          "number": "02",
+          "title": "Enterprise Risk & Organizational Design",
+          "projectDay": "Week 16 · Project & Business Day",
+          "lessons": [
+            { "num": "09", "title": "Risk Categories", "desc": "Identify enterprise risks." },
+            { "num": "10", "title": "Risk Matrix", "desc": "Apply probability-impact logic." },
+            { "num": "11", "title": "Mitigation Strategy", "desc": "Design risk controls." },
+            { "num": "12", "title": "Organizational Structures", "desc": "Compare structure models." },
+            { "num": "13", "title": "Incentive Systems", "desc": "Align performance and rewards." },
+            { "num": "14", "title": "Principal-Agent Problem", "desc": "Identify governance conflicts." },
+            { "num": "15", "title": "Org Design Simulation", "desc": "Build full org structure." }
+          ]
+        },
+        {
+          "number": "03",
+          "title": "Governance, ESG & Enterprise Strategy",
+          "projectDay": "Week 24 · Project & Business Day",
+          "lessons": [
+            { "num": "17", "title": "Governance Framework", "desc": "Understand board structure." },
+            { "num": "18", "title": "Compliance & Regulation", "desc": "Evaluate regulatory impact." },
+            { "num": "19", "title": "Governance Failure", "desc": "Analyze corporate scandals." },
+            { "num": "20", "title": "ESG Fundamentals", "desc": "Understand ESG pillars." },
+            { "num": "21", "title": "Sustainability Reporting", "desc": "Analyze ESG reports." },
+            { "num": "22", "title": "Stakeholder Strategy", "desc": "Balance stakeholder needs." },
+            { "num": "23", "title": "ESG Strategy Simulation", "desc": "Design sustainability plan." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grade_12_independent",
+      "gradeLabel": "Grade 12 · Independent",
+      "title": "Grade 12 Independent Entrepreneurship & Executive Strategy",
+      "subtitle": "Comprehensive 28-week standalone capstone covering startups, finance, governance, and boardroom strategy.",
+      "stageKey": "g10_g12",
+      "stageLabel": "High School (G10–G12)",
+      "weeksCount": 28,
+      "sourceImage": "Grade_12_indpendent Curriculum_Roadmap.png",
+      "units": [
+        {
+          "number": "01",
+          "title": "Business Foundations & Entrepreneurial Mindset",
+          "projectDay": "Week 07 · Project & Business Day",
+          "lessons": [
+            { "num": "01", "title": "Business, Value Creation & Entrepreneurial Mindset", "desc": "Explain how businesses create value and identify what makes an entrepreneur different from a traditional worker." },
+            { "num": "02", "title": "Customer Discovery and Value Proposition", "desc": "Create a customer profile and write a focused value proposition." },
+            { "num": "03", "title": "Business Model and Revenue Logic", "desc": "Design a simple business model with revenue streams and cost logic." },
+            { "num": "04", "title": "Mission, Vision, Values, and Strategic Goals", "desc": "Write a mission, vision, and 3 strategic goals for a business idea." },
+            { "num": "05", "title": "Competitive Advantage and Positioning", "desc": "Explain a company's competitive advantage and recommend a positioning strategy." },
+            { "num": "06", "title": "Startup Opportunity Brief", "desc": "Present a business idea with customer, problem, solution, business model, and advantage." }
+          ]
+        },
+        {
+          "number": "02",
+          "title": "Financial Strategy & Capital Allocation",
+          "projectDay": "Week 14 · Project & Business Day",
+          "lessons": [
+            { "num": "08", "title": "Financial Statements for Decision Making", "desc": "Explain how executives use financial statements to understand business health." },
+            { "num": "09", "title": "Cost, Price, Margin, and Profit", "desc": "Calculate gross margin and explain how pricing decisions affect profit." },
+            { "num": "10", "title": "Break-Even and CVP Analysis", "desc": "Calculate break-even point and recommend a cost or sales decision." },
+            { "num": "11", "title": "ROIC and Investment Prioritization", "desc": "Compare investment options using ROIC and strategic fit." },
+            { "num": "12", "title": "Portfolio Thinking and Risk-Return Tradeoff", "desc": "Design a simple diversified investment or project portfolio." },
+            { "num": "13", "title": "Startup Funding and Investor Logic", "desc": "Prepare a basic funding strategy and explain why the business deserves investment." }
+          ]
+        },
+        {
+          "number": "03",
+          "title": "Operations, Governance, Risk & AI-Enabled Business",
+          "projectDay": "Week 21 · Project & Business Day",
+          "lessons": [
+            { "num": "15", "title": "Operations Blueprint and Process Flow", "desc": "Map a business process and identify improvement opportunities." },
+            { "num": "16", "title": "Supply Chain, Capacity, and Quality", "desc": "Recommend an operational improvement for a business scenario." },
+            { "num": "17", "title": "Enterprise Risk Management", "desc": "Build a risk matrix with mitigation actions." },
+            { "num": "18", "title": "Governance, ESG, and Responsible Business", "desc": "Recommend governance or ESG improvements for a company scenario." },
+            { "num": "19", "title": "Crisis Strategy and Executive Response", "desc": "Create an executive response plan for a crisis case." },
+            { "num": "20", "title": "AI as a Strategic Decision Tool", "desc": "Identify where AI can improve a business decision and explain its risks." }
+          ]
+        },
+        {
+          "number": "04",
+          "title": "Executive Strategy, Growth & Capstone",
+          "projectDay": "Week 28 · Project & Business Day",
+          "lessons": [
+            { "num": "22", "title": "KPI Dashboards and Performance Systems", "desc": "Design a KPI dashboard for a business model." },
+            { "num": "23", "title": "Marketing Funnel, CLV, CAC, and Revenue Growth", "desc": "Evaluate a growth strategy using CLV and CAC logic." },
+            { "num": "24", "title": "Market Entry and Global Expansion", "desc": "Recommend a market entry strategy for a selected country or region." },
+            { "num": "25", "title": "Scenario Planning, Decision Trees, and Sensitivity Analysis", "desc": "Use scenario planning or decision trees to defend a strategic choice." },
+            { "num": "26", "title": "Executive Strategy Report", "desc": "Write an integrated executive strategy recommendation." },
+            { "num": "27", "title": "Boardroom Strategy Pitch", "desc": "Defend a full executive-level strategy using evidence, AI-supported analysis, and decision frameworks." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grade_12_mini_mba",
+      "gradeLabel": "Grade 12 · Mini MBA",
+      "title": "Grade 12 Executive Mini MBA Pathway",
+      "subtitle": "Alternative Mini MBA track focused on executive leadership, capital allocation, and decision frameworks.",
+      "stageKey": "g10_g12",
+      "stageLabel": "High School (G10–G12)",
+      "weeksCount": 24,
+      "sourceImage": "Grade_12_mini MBA Curriculum_Roadmap.png",
+      "units": [
+        {
+          "number": "01",
+          "title": "Executive Leadership & Performance Analytics",
+          "projectDay": "Week 08 · Project & Business Day",
+          "lessons": [
+            { "num": "01", "title": "Leadership Frameworks", "desc": "Compare leadership models using AI case examples." },
+            { "num": "02", "title": "Executive Accountability", "desc": "Understand executive responsibility." },
+            { "num": "03", "title": "Strategic Leadership Case", "desc": "Apply leadership logic to a crisis." },
+            { "num": "04", "title": "Understanding KPIs", "desc": "Define strategic metrics." },
+            { "num": "05", "title": "Dashboard Design", "desc": "Structure executive dashboard." },
+            { "num": "06", "title": "Performance Interpretation", "desc": "Analyze trends and anomalies." },
+            { "num": "07", "title": "Value Creation Metrics", "desc": "Understand ROIC and performance metrics." }
+          ]
+        },
+        {
+          "number": "02",
+          "title": "Crisis, Capital & Global Strategy",
+          "projectDay": "Week 16 · Project & Business Day",
+          "lessons": [
+            { "num": "09", "title": "Crisis Identification", "desc": "Identify crisis types and severity." },
+            { "num": "10", "title": "Stakeholder Communication", "desc": "Develop crisis communication plans." },
+            { "num": "11", "title": "Contingency Planning", "desc": "Design recovery strategies." },
+            { "num": "12", "title": "Capital Allocation Logic", "desc": "Understand ROI and opportunity cost." },
+            { "num": "13", "title": "Corporate Portfolio Strategy", "desc": "Evaluate diversification models." },
+            { "num": "14", "title": "Global Expansion Strategy", "desc": "Analyze international market entry." },
+            { "num": "15", "title": "Geopolitical Risk & Markets", "desc": "Understand global risks and macro trends." }
+          ]
+        },
+        {
+          "number": "03",
+          "title": "Advanced Decision Frameworks & Innovation",
+          "projectDay": "Week 24 · Project & Business Day",
+          "lessons": [
+            { "num": "17", "title": "Scenario Planning", "desc": "Develop multiple future scenarios." },
+            { "num": "18", "title": "Decision Trees", "desc": "Apply structured decision modeling." },
+            { "num": "19", "title": "Sensitivity Analysis", "desc": "Evaluate impact of changing variables." },
+            { "num": "20", "title": "Strategic Trade-Offs", "desc": "Compare competing priorities." },
+            { "num": "21", "title": "AI Strategy & Automation", "desc": "Understand role of AI in corporate strategy." },
+            { "num": "22", "title": "Innovation & Disruption", "desc": "Analyze emerging technologies and disruption." },
+            { "num": "23", "title": "Executive Decision Simulation", "desc": "Apply full decision-making framework." }
+          ]
+        }
+      ]
+    }
+  ]
+}
