@@ -1,6 +1,7 @@
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import CurriculumHub from './components/CurriculumHub';
+import TrainingModelStudyPlans from './components/TrainingModelStudyPlans';
 import StudentProjects from './components/StudentProjects';
 import Certifications from './components/Certifications';
 import TrustAccreditation from './components/TrustAccreditation';
@@ -19,6 +20,7 @@ export default function App() {
       <main>
         <Hero />
         <CurriculumHub />
+        <TrainingModelStudyPlans />
         <StudentProjects />
         <Certifications />
         <TrustAccreditation />

@@ -5,6 +5,7 @@ import RoyalButton from './ui/RoyalButton';
 
 const links = [
   { label: 'Tracks', href: '#tracks' },
+  { label: 'Study Plans', href: '#study-plans' },
   { label: 'Projects', href: '#projects' },
   { label: 'Certificates', href: '#certificates' },
   { label: 'LMS Tour', href: '#lms-walkthrough' },

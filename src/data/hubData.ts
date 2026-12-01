@@ -1,5 +1,6 @@
 // ─── Eduverse Applied Schools – Sales Hub Data ───────────────────────────────
 // Single source of truth. Swap placeholder URLs with real assets when ready.
+import rawTrainingLevels from './trainingModelLevels.json';
 
 export interface BookVariant {
   label: string;
@@ -427,3 +428,115 @@ export const operationalCards: OpCard[] = [
     body: 'Real-world graduation projects and internationally accredited student certificates (Array – USA).',
   },
 ];
+
+// ─── Training Model Study Plans (24 Levels across 4 Stages) ─────────────────
+export interface TrainingLesson {
+  number: number;
+  title: string;
+  source: string;
+  domain: string;
+  gain: string;
+}
+
+export interface TrainingLevel {
+  level: number;
+  stageId: string;
+  stageLabel: string;
+  subtitle: string;
+  sequencePosition: string;
+  sourceBasis: string;
+  domainBalance: string;
+  targetCapability: string;
+  curriculum: {
+    ai: string;
+    programming: string;
+    cybersecurity: string;
+  };
+  lessons: TrainingLesson[];
+  p1Image: string;
+  p2Image: string;
+  pdfUrl: string;
+}
+
+export interface TrainingStage {
+  id: string;
+  label: string;
+  shortLabel: string;
+  levelRange: string;
+  minLevel: number;
+  maxLevel: number;
+  pdfUrl: string;
+  description: string;
+}
+
+export const trainingStages: TrainingStage[] = [
+  {
+    id: 'stage-1',
+    label: 'Stage 1: Lower Primary',
+    shortLabel: 'Stage 1 · Lower Primary',
+    levelRange: 'Levels 1–4',
+    minLevel: 1,
+    maxLevel: 4,
+    pdfUrl: '/docs/training-model/Stage_1_Lower_Primary_Levels_01_to_04.pdf',
+    description: 'Foundational visual programming, early AI logic, and digital safety habits for young learners.',
+  },
+  {
+    id: 'stage-2',
+    label: 'Stage 2: Upper Primary',
+    shortLabel: 'Stage 2 · Upper Primary',
+    levelRange: 'Levels 5–11',
+    minLevel: 5,
+    maxLevel: 11,
+    pdfUrl: '/docs/training-model/Stage_2_Upper_Primary_Levels_05_to_11.pdf',
+    description: 'Interactive game logic, structured AI classification, and practical cyber hygiene.',
+  },
+  {
+    id: 'stage-3',
+    label: 'Stage 3: Middle School',
+    shortLabel: 'Stage 3 · Middle School',
+    levelRange: 'Levels 12–17',
+    minLevel: 12,
+    maxLevel: 17,
+    pdfUrl: '/docs/training-model/Stage_3_Middle_School_Levels_12_to_17.pdf',
+    description: 'Transition to text-based Python coding, applied machine learning models, and network defense.',
+  },
+  {
+    id: 'stage-4',
+    label: 'Stage 4: High School & Advanced',
+    shortLabel: 'Stage 4 · High School',
+    levelRange: 'Levels 18–24',
+    minLevel: 18,
+    maxLevel: 24,
+    pdfUrl: '/docs/training-model/Stage_4_High_School_Levels_18_to_24.pdf',
+    description: 'Full-stack software engineering, neural/generative AI pipelines, and security auditing.',
+  },
+];
+
+function getStageForLevel(levelNum: number): TrainingStage {
+  return (
+    trainingStages.find((s) => levelNum >= s.minLevel && levelNum <= s.maxLevel) ||
+    trainingStages[0]
+  );
+}
+
+export const trainingLevels: TrainingLevel[] = [...rawTrainingLevels]
+  .sort((a, b) => a.level - b.level)
+  .map((item) => {
+    const pad = String(item.level).padStart(2, '0');
+    const stage = getStageForLevel(item.level);
+    return {
+      level: item.level,
+      stageId: stage.id,
+      stageLabel: stage.shortLabel,
+      subtitle: item.subtitle,
+      sequencePosition: item.sequencePosition,
+      sourceBasis: item.sourceBasis,
+      domainBalance: item.domainBalance,
+      targetCapability: item.targetCapability,
+      curriculum: item.curriculum,
+      lessons: item.lessons,
+      p1Image: `/images/training-model/Level_${pad}_p1.webp`,
+      p2Image: `/images/training-model/Level_${pad}_p2.webp`,
+      pdfUrl: `/docs/training-model/Eduverse_Training_Level_${pad}_Study_Plan.pdf`,
+    };
+  });

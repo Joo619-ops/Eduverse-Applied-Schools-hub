@@ -1,0 +1,2402 @@
+﻿[
+    {
+        "level":  1,
+        "file":  "Eduverse_Applied_Schools_Level_01_Learning_Book.docx",
+        "subtitle":  "Programming  •  Artificial Intelligence  •  Cybersecurity",
+        "sequencePosition":  "Level 1 of 24",
+        "sourceBasis":  "Digital Minds source lessons from Grade 1, 2",
+        "domainBalance":  "Programming 4 • Artificial Intelligence 4 • Cybersecurity 4",
+        "targetCapability":  "Build strong visual-computing, AI-thinking, and digital-safety foundations through practical projects.",
+        "curriculum":  {
+                           "ai":  "Recognize AI sensing, labeled examples, rule-based decisions, and common mistakes.",
+                           "programming":  "Build basic ScratchJr interactions with start, speech, movement, input signals, and simple debugging.",
+                           "cybersecurity":  "Protect private information, use stronger passwords, share safely, and ask for help when an online request feels unsafe."
+                       },
+        "lessons":  [
+                        {
+                            "number":  1,
+                            "title":  "ScratchJr Studio: Smart Helper Interaction",
+                            "source":  "Grade 1 • Unit 3 • Lesson 1",
+                            "domain":  "Programming",
+                            "gain":  "Use ScratchJr start and speech blocks to make a robot introduce itself and follow a simple block sequence."
+                        },
+                        {
+                            "number":  2,
+                            "title":  "ScratchJr Studio: Smart Machine Actions",
+                            "source":  "Grade 1 • Unit 3 • Lesson 2",
+                            "domain":  "Programming",
+                            "gain":  "Use ScratchJr movement and speech blocks to create a simple helpful robot interaction."
+                        },
+                        {
+                            "number":  3,
+                            "title":  "ScratchJr Studio: Robot Inputs and Commands",
+                            "source":  "Grade 1 • Unit 3 • Lesson 3",
+                            "domain":  "Programming",
+                            "gain":  "Connect simple inputs or triggers to ScratchJr actions and explain input-output behavior."
+                        },
+                        {
+                            "number":  4,
+                            "title":  "ScratchJr Studio: Robot Debugging and Error Checks",
+                            "source":  "Grade 1 • Unit 3 • Lesson 4",
+                            "domain":  "Programming",
+                            "gain":  "Debug a ScratchJr sequence by identifying a wrong path and correcting the block order or movement."
+                        },
+                        {
+                            "number":  5,
+                            "title":  "AI Logic Lab: AI Inputs and Sensing",
+                            "source":  "Grade 2 • Unit 3 • Lesson 1",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Understand that AI can “see” and “hear” using cameras and microphones."
+                        },
+                        {
+                            "number":  6,
+                            "title":  "AI Logic Lab: Learning from Labeled Examples",
+                            "source":  "Grade 2 • Unit 3 • Lesson 2",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Understand that AI learns from labeled examples."
+                        },
+                        {
+                            "number":  7,
+                            "title":  "AI Logic Lab: Rule-Based AI Decisions",
+                            "source":  "Grade 2 • Unit 3 • Lesson 3",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Understand that AI uses rules to sort and group things."
+                        },
+                        {
+                            "number":  8,
+                            "title":  "AI Logic Lab: Robot Debugging and Error Checks",
+                            "source":  "Grade 2 • Unit 3 • Lesson 4",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Understand that AI can make mistakes if it uses the wrong clues."
+                        },
+                        {
+                            "number":  9,
+                            "title":  "Digital Safety \u0026 Identity Lab: My Private Info",
+                            "source":  "Grade 1 • Unit 5 • Lesson 1",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Identify private information, distinguish it from safe-to-share information, and explain why personal details need…"
+                        },
+                        {
+                            "number":  10,
+                            "title":  "Digital Safety \u0026 Identity Lab: Ask for Help!",
+                            "source":  "Grade 1 • Unit 5 • Lesson 2",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Recognize unsafe online requests and decide when to involve a trusted adult."
+                        },
+                        {
+                            "number":  11,
+                            "title":  "Digital Safety \u0026 Identity Lab: Super Passwords",
+                            "source":  "Grade 1 • Unit 5 • Lesson 3",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Distinguish strong and weak passwords and build a safer password using multiple character types."
+                        },
+                        {
+                            "number":  12,
+                            "title":  "Digital Safety \u0026 Identity Lab: Safe Sharing Online",
+                            "source":  "Grade 1 • Unit 5 • Lesson 4",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Distinguish safe and unsafe sharing choices in chats, games, and images."
+                        }
+                    ]
+    },
+    {
+        "level":  2,
+        "file":  "Eduverse_Applied_Schools_Level_02_Learning_Book.docx",
+        "subtitle":  "Programming  •  Artificial Intelligence  •  Cybersecurity",
+        "sequencePosition":  "Level 2 of 24",
+        "sourceBasis":  "Digital Minds source lessons from Grade 1, 2",
+        "domainBalance":  "Programming 4 • Artificial Intelligence 4 • Cybersecurity 4",
+        "targetCapability":  "Build strong visual-computing, AI-thinking, and digital-safety foundations through practical projects.",
+        "curriculum":  {
+                           "ai":  "Apply step-by-step and if-then logic, check fairness, and improve decisions using multiple clues.",
+                           "programming":  "Use data clues, sorting, ordered commands, and message-driven actions in ScratchJr.",
+                           "cybersecurity":  "Explain safe internet use, avoid unsafe links, balance technology time, and apply safe choices across online scenarios."
+                       },
+        "lessons":  [
+                        {
+                            "number":  1,
+                            "title":  "ScratchJr Studio: Data Clues for Smart Behavior",
+                            "source":  "Grade 1 • Unit 4 • Lesson 1",
+                            "domain":  "Programming",
+                            "gain":  "Use visual clues such as colors, numbers, or words as data that guides a ScratchJr action."
+                        },
+                        {
+                            "number":  2,
+                            "title":  "ScratchJr Studio: Sorting Rules for Robot Learning",
+                            "source":  "Grade 1 • Unit 4 • Lesson 2",
+                            "domain":  "Programming",
+                            "gain":  "Organize objects into groups and use a ScratchJr sequence to demonstrate a simple sorting rule."
+                        },
+                        {
+                            "number":  3,
+                            "title":  "ScratchJr Studio: Sequencing Commands",
+                            "source":  "Grade 1 • Unit 4 • Lesson 3",
+                            "domain":  "Programming",
+                            "gain":  "Build a clear ordered ScratchJr sequence using movement, turn, and speech blocks."
+                        },
+                        {
+                            "number":  4,
+                            "title":  "ScratchJr Studio: Message-Driven Robot Actions",
+                            "source":  "Grade 1 • Unit 4 • Lesson 4",
+                            "domain":  "Programming",
+                            "gain":  "Use ScratchJr messages or triggers so one character can start an action in another character."
+                        },
+                        {
+                            "number":  5,
+                            "title":  "AI Logic Lab: Ordered Logic for Smart Systems",
+                            "source":  "Grade 2 • Unit 4 • Lesson 1",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Understand that robots need clear, ordered steps to follow instructions."
+                        },
+                        {
+                            "number":  6,
+                            "title":  "AI Logic Lab: If-Then Decision Logic",
+                            "source":  "Grade 2 • Unit 4 • Lesson 2",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Understand the concept of “if–then” rules in AI and robotics."
+                        },
+                        {
+                            "number":  7,
+                            "title":  "AI Logic Lab: Fair Rule Design",
+                            "source":  "Grade 2 • Unit 4 • Lesson 3",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Understand what makes a rule fair or unfair."
+                        },
+                        {
+                            "number":  8,
+                            "title":  "AI Logic Lab: Multi-Clue Decision Rules",
+                            "source":  "Grade 2 • Unit 4 • Lesson 4",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Understand that using more clues makes AI decisions smarter."
+                        },
+                        {
+                            "number":  9,
+                            "title":  "Digital Safety \u0026 Identity Lab: Internet Safety Foundations",
+                            "source":  "Grade 1 • Unit 6 • Lesson 5",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain the internet as a connected system and distinguish safer from unsafe online activities."
+                        },
+                        {
+                            "number":  10,
+                            "title":  "Digital Safety \u0026 Identity Lab: Don’t Click That!",
+                            "source":  "Grade 1 • Unit 6 • Lesson 6",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Recognize pop-ups and unsafe links and explain why unknown messages should not be clicked."
+                        },
+                        {
+                            "number":  11,
+                            "title":  "Digital Safety \u0026 Identity Lab: Tech Time = Healthy Time",
+                            "source":  "Grade 1 • Unit 6 • Lesson 7",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Plan a balanced day that combines technology use with healthy offline activities."
+                        },
+                        {
+                            "number":  12,
+                            "title":  "Digital Safety \u0026 Identity Lab: My Internet Adventure",
+                            "source":  "Grade 1 • Unit 6 • Lesson 8",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Apply safe sharing, safe clicking, and balanced-use decisions across a multi-step online scenario."
+                        }
+                    ]
+    },
+    {
+        "level":  3,
+        "file":  "Eduverse_Applied_Schools_Level_03_Learning_Book.docx",
+        "subtitle":  "Programming  •  Artificial Intelligence  •  Cybersecurity",
+        "sequencePosition":  "Level 3 of 24",
+        "sourceBasis":  "Digital Minds source lessons from Grade 2, 3",
+        "domainBalance":  "Programming 4 • Artificial Intelligence 4 • Cybersecurity 4",
+        "targetCapability":  "Build strong visual-computing, AI-thinking, and digital-safety foundations through practical projects.",
+        "curriculum":  {
+                           "ai":  "Explain machine sensing, learning from examples, sorting/classification, and conditional decision logic.",
+                           "programming":  "Navigate Scratch confidently, manage sprites, costumes, and sounds, and plan a complete Scratch project.",
+                           "cybersecurity":  "Create safer usernames and passwords, protect personal information, and explain core cybersecurity habits."
+                       },
+        "lessons":  [
+                        {
+                            "number":  1,
+                            "title":  "Scratch Development Studio: Scratch",
+                            "source":  "Grade 2 • Unit 2 • Lesson 1",
+                            "domain":  "Programming",
+                            "gain":  "Explain programming as giving instructions and build a first Scratch block sequence using events, motion, and looks."
+                        },
+                        {
+                            "number":  2,
+                            "title":  "Scratch Development Studio: Exploring the Scratch Screen",
+                            "source":  "Grade 2 • Unit 2 • Lesson 2",
+                            "domain":  "Programming",
+                            "gain":  "Identify the Stage, Sprite List, Blocks Palette, Code Area, and Backpack and use them to prepare a coding workspace."
+                        },
+                        {
+                            "number":  3,
+                            "title":  "Scratch Development Studio: Sprites, Sounds, and Costumes in Scratch",
+                            "source":  "Grade 2 • Unit 2 • Lesson 3",
+                            "domain":  "Programming",
+                            "gain":  "Use sprites, costumes, and sounds to create an interactive visual response in Scratch."
+                        },
+                        {
+                            "number":  4,
+                            "title":  "Scratch Development Studio: Project Design Blueprint - Foundations",
+                            "source":  "Grade 2 • Unit 2 • Lesson 4",
+                            "domain":  "Programming",
+                            "gain":  "Plan a Scratch story, animation, or game by defining sprites, actions, events, and the expected sequence before…"
+                        },
+                        {
+                            "number":  5,
+                            "title":  "AI Logic Lab: Machine Sensing with Sound and Vision",
+                            "source":  "Grade 3 • Unit 3 • Lesson 1",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Identify AI tools that recognize pictures, words, or sounds."
+                        },
+                        {
+                            "number":  6,
+                            "title":  "AI Logic Lab: Learning from Examples",
+                            "source":  "Grade 3 • Unit 3 • Lesson 2",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Show how labeled data helps AI recognize things."
+                        },
+                        {
+                            "number":  7,
+                            "title":  "AI Logic Lab: AI Sorting and Classification",
+                            "source":  "Grade 3 • Unit 3 • Lesson 3",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Use features (color, shape, type) to sort items."
+                        },
+                        {
+                            "number":  8,
+                            "title":  "AI Logic Lab: Conditional AI Logic",
+                            "source":  "Grade 3 • Unit 3 • Lesson 4",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Use if–then blocks to control what the AI does.; Predict AI behavior from simple logic rules."
+                        },
+                        {
+                            "number":  9,
+                            "title":  "Digital Safety \u0026 Identity Lab: Create a Safe Username",
+                            "source":  "Grade 2 • Unit 5 • Lesson 1",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain what a username is.; Identify unsafe usernames that reveal private info."
+                        },
+                        {
+                            "number":  10,
+                            "title":  "Digital Safety \u0026 Identity Lab: Protect Your Password",
+                            "source":  "Grade 2 • Unit 5 • Lesson 2",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain why passwords must stay secret.; Follow DOs and DON’Ts for safe password use."
+                        },
+                        {
+                            "number":  11,
+                            "title":  "Digital Safety \u0026 Identity Lab: Why People Want Our Info",
+                            "source":  "Grade 2 • Unit 5 • Lesson 3",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Understand why some people try to get private info.; Spot tricks like fake links or questions."
+                        },
+                        {
+                            "number":  12,
+                            "title":  "Digital Safety \u0026 Identity Lab: Cybersecurity Foundations",
+                            "source":  "Grade 2 • Unit 5 • Lesson 4",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain what cybersecurity means.; Identify everyday safe actions."
+                        }
+                    ]
+    },
+    {
+        "level":  4,
+        "file":  "Eduverse_Applied_Schools_Level_04_Learning_Book.docx",
+        "subtitle":  "Programming  •  Artificial Intelligence  •  Cybersecurity",
+        "sequencePosition":  "Level 4 of 24",
+        "sourceBasis":  "Digital Minds source lessons from Grade 3, 2",
+        "domainBalance":  "Programming 4 • Artificial Intelligence 4 • Cybersecurity 4",
+        "targetCapability":  "Build strong visual-computing, AI-thinking, and digital-safety foundations through practical projects.",
+        "curriculum":  {
+                           "ai":  "Create smart choices, conversational interactions, fairness checks, and emotion-aware responses.",
+                           "programming":  "Build event-driven Scratch projects using actions, loops, and a multi-part game.",
+                           "cybersecurity":  "Control oversharing and apply confidentiality, integrity, and availability principles to digital information."
+                       },
+        "lessons":  [
+                        {
+                            "number":  1,
+                            "title":  "Scratch Development Studio: Events and Actions in Scratch",
+                            "source":  "Grade 3 • Unit 1 • Lesson 1",
+                            "domain":  "Programming",
+                            "gain":  "Create an animation where the sprite moves or talks when something happens!"
+                        },
+                        {
+                            "number":  2,
+                            "title":  "Scratch Development Studio: Build a Scratch Project",
+                            "source":  "Grade 3 • Unit 1 • Lesson 2",
+                            "domain":  "Programming",
+                            "gain":  "Create a fun animation or game using: Blocks Costumes Sounds Events"
+                        },
+                        {
+                            "number":  3,
+                            "title":  "Scratch Development Studio: Loops and Repeats",
+                            "source":  "Grade 3 • Unit 1 • Lesson 3",
+                            "domain":  "Programming",
+                            "gain":  "Use a repeat block to make your sprite move and dance again and again!"
+                        },
+                        {
+                            "number":  4,
+                            "title":  "Scratch Development Studio: Make a Pac-Man Game (Part 1)",
+                            "source":  "Grade 3 • Unit 1 • Lesson 4",
+                            "domain":  "Programming",
+                            "gain":  "Create your player sprite and make it move with arrow keys!"
+                        },
+                        {
+                            "number":  5,
+                            "title":  "AI Logic Lab: Choice Logic for Smart Agents",
+                            "source":  "Grade 3 • Unit 4 • Lesson 1",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Use if–else or nested logic to make a decision.; Simulate a multi-step choice using Scratch."
+                        },
+                        {
+                            "number":  6,
+                            "title":  "AI Logic Lab: Conversational AI Interaction",
+                            "source":  "Grade 3 • Unit 4 • Lesson 2",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Design a Scratch chatbot or quiz bot that responds to input.; Add helpful messages, sounds, and visuals."
+                        },
+                        {
+                            "number":  7,
+                            "title":  "AI Logic Lab: Fairness Checks for AI Decisions",
+                            "source":  "Grade 3 • Unit 4 • Lesson 3",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Show when AI makes an unfair choice and explain why.; Fix a biased AI by changing its rules or data."
+                        },
+                        {
+                            "number":  8,
+                            "title":  "AI Logic Lab: Emotion-Aware Responses",
+                            "source":  "Grade 3 • Unit 4 • Lesson 4",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Understand how AIs can respond to emotions.; Use “if–then” logic to make a sprite show empathy."
+                        },
+                        {
+                            "number":  9,
+                            "title":  "Digital Safety \u0026 Identity Lab: Oversharing Online",
+                            "source":  "Grade 2 • Unit 6 • Lesson 5",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain what oversharing means.; Identify what is safe or unsafe to share online."
+                        },
+                        {
+                            "number":  10,
+                            "title":  "Digital Safety \u0026 Identity Lab: The CIA Rule",
+                            "source":  "Grade 2 • Unit 6 • Lesson 6",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain what the CIA Rule means.; Identify the three parts – Confidentiality, Integrity, and Availability."
+                        },
+                        {
+                            "number":  11,
+                            "title":  "Digital Safety \u0026 Identity Lab: C is for Confidentiality",
+                            "source":  "Grade 2 • Unit 6 • Lesson 7",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain what Confidentiality means.; Identify information that should stay private."
+                        },
+                        {
+                            "number":  12,
+                            "title":  "Digital Safety \u0026 Identity Lab: True and Ready (Integrity \u0026 Availability)",
+                            "source":  "Grade 2 • Unit 6 • Lesson 8",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain what Integrity and Availability mean.; Identify why keeping info true and ready matters."
+                        }
+                    ]
+    },
+    {
+        "level":  5,
+        "file":  "Eduverse_Applied_Schools_Level_05_Learning_Book.docx",
+        "subtitle":  "Programming  •  Artificial Intelligence  •  Cybersecurity",
+        "sequencePosition":  "Level 5 of 24",
+        "sourceBasis":  "Digital Minds source lessons from Grade 3, 4",
+        "domainBalance":  "Programming 4 • Artificial Intelligence 4 • Cybersecurity 4",
+        "targetCapability":  "Build strong visual-computing, AI-thinking, and digital-safety foundations through practical projects.",
+        "curriculum":  {
+                           "ai":  "Use sensing and decision rules while testing how data quality affects AI performance.",
+                           "programming":  "Extend a Scratch game with conditions, operators, and structured project planning.",
+                           "cybersecurity":  "Recognize phishing, malware, privacy risks, and responsible online behavior."
+                       },
+        "lessons":  [
+                        {
+                            "number":  1,
+                            "title":  "Scratch Development Studio: Make a Pac-Man Game (Part 2)",
+                            "source":  "Grade 3 • Unit 2 • Lesson 1",
+                            "domain":  "Programming",
+                            "gain":  "Add collectibles and make a score that counts!"
+                        },
+                        {
+                            "number":  2,
+                            "title":  "Scratch Development Studio: Conditional Statements in Scratch",
+                            "source":  "Grade 3 • Unit 2 • Lesson 2",
+                            "domain":  "Programming",
+                            "gain":  "Use conditional statements to make sprites respond to different situations."
+                        },
+                        {
+                            "number":  3,
+                            "title":  "Scratch Development Studio: Types of Operator Blocks in Scratch",
+                            "source":  "Grade 3 • Unit 2 • Lesson 3",
+                            "domain":  "Programming",
+                            "gain":  "Use operator blocks to build smarter code in Scratch!"
+                        },
+                        {
+                            "number":  4,
+                            "title":  "Scratch Development Studio: Project Design Blueprint - Applied",
+                            "source":  "Grade 3 • Unit 2 • Lesson 4",
+                            "domain":  "Programming",
+                            "gain":  "Think about your project’s story, characters, and actions."
+                        },
+                        {
+                            "number":  5,
+                            "title":  "AI Logic Lab: Multi-Input AI Sensing",
+                            "source":  "Grade 4 • Unit 3 • Lesson 1",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Identify types of input AI can use (e.g., sound, color, key press)."
+                        },
+                        {
+                            "number":  6,
+                            "title":  "AI Logic Lab: Decision Logic for AI",
+                            "source":  "Grade 4 • Unit 3 • Lesson 2",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Explain how AI uses “if this, then that” rules to make decisions.; Use if–then and if–else blocks in Scratch to…"
+                        },
+                        {
+                            "number":  7,
+                            "title":  "AI Logic Lab: Data Quality for Better AI",
+                            "source":  "Grade 4 • Unit 3 • Lesson 3",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Show that more and better data help AI do better."
+                        },
+                        {
+                            "number":  8,
+                            "title":  "AI Logic Lab: Detecting Bad Data",
+                            "source":  "Grade 4 • Unit 3 • Lesson 4",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Unit: How Smart Helpers Learn; Identify AI tools that recognize pictures, words, or sounds."
+                        },
+                        {
+                            "number":  9,
+                            "title":  "Digital Safety \u0026 Identity Lab: Don’t Get Tricked",
+                            "source":  "Grade 3 • Unit 5 • Lesson 1",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain what a phishing message is.; Identify tricks used to steal personal information."
+                        },
+                        {
+                            "number":  10,
+                            "title":  "Digital Safety \u0026 Identity Lab: Watch Out for Malware",
+                            "source":  "Grade 3 • Unit 5 • Lesson 2",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain what malware is (bad software that can harm devices or steal info).; Identify common warning signs (pop-ups,…"
+                        },
+                        {
+                            "number":  11,
+                            "title":  "Digital Safety \u0026 Identity Lab: Privacy Settings Patrol",
+                            "source":  "Grade 3 • Unit 5 • Lesson 3",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Understand what privacy settings are.; Learn how privacy tools protect accounts."
+                        },
+                        {
+                            "number":  12,
+                            "title":  "Digital Safety \u0026 Identity Lab: Be Kind Online",
+                            "source":  "Grade 3 • Unit 5 • Lesson 4",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain what online kindness means.; Recognize unkind or hurtful messages."
+                        }
+                    ]
+    },
+    {
+        "level":  6,
+        "file":  "Eduverse_Applied_Schools_Level_06_Learning_Book.docx",
+        "subtitle":  "Programming  •  Artificial Intelligence  •  Cybersecurity",
+        "sequencePosition":  "Level 6 of 24",
+        "sourceBasis":  "Digital Minds source lessons from Grade 4, 3",
+        "domainBalance":  "Programming 4 • Artificial Intelligence 4 • Cybersecurity 4",
+        "targetCapability":  "Use Python and increasingly structured AI/cyber concepts to build, test, and explain practical systems.",
+        "curriculum":  {
+                           "ai":  "Build creative AI projects in Scratch for stories, art, mazes, and helpful recommendations.",
+                           "programming":  "Write first Python programs using output, variables, and conditional statements.",
+                           "cybersecurity":  "Apply encryption and the AAA concepts of authentication, authorization, and accounting."
+                       },
+        "lessons":  [
+                        {
+                            "number":  1,
+                            "title":  "Python Coding Lab: Programming Logic with Python",
+                            "source":  "Grade 4 • Unit 1 • Lesson 1",
+                            "domain":  "Programming",
+                            "gain":  "Discover what programming means and meet PyBot, your coding buddy!"
+                        },
+                        {
+                            "number":  2,
+                            "title":  "Python Coding Lab: Writing Your First Python Code",
+                            "source":  "Grade 4 • Unit 1 • Lesson 2",
+                            "domain":  "Programming",
+                            "gain":  "Write simple messages in Python and see them come alive on your screen!"
+                        },
+                        {
+                            "number":  3,
+                            "title":  "Python Coding Lab: Using Variables in Python",
+                            "source":  "Grade 4 • Unit 1 • Lesson 3",
+                            "domain":  "Programming",
+                            "gain":  "Discover how to create and use variables to store data."
+                        },
+                        {
+                            "number":  4,
+                            "title":  "Python Coding Lab: Conditional Statements in Python",
+                            "source":  "Grade 4 • Unit 1 • Lesson 4",
+                            "domain":  "Programming",
+                            "gain":  "Learn to write if-else statements and use them to make your programs smarter."
+                        },
+                        {
+                            "number":  5,
+                            "title":  "Creative AI Studio: My AI Tells Stories!",
+                            "source":  "Grade 4 • Unit 4 • Lesson 1",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Discover how AI can create stories from user ideas and inputs; combine input values in Scratch to generate a new…"
+                        },
+                        {
+                            "number":  6,
+                            "title":  "Creative AI Studio: My AI Can Make Art!",
+                            "source":  "Grade 4 • Unit 4 • Lesson 2",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Explain how patterns and randomness can support creative AI; use Scratch blocks to generate changing visual designs."
+                        },
+                        {
+                            "number":  7,
+                            "title":  "Creative AI Studio: My AI Builds Mazes!",
+                            "source":  "Grade 4 • Unit 4 • Lesson 3",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Explain how AI-style logic can generate puzzles; use movement, pen, patterns, and randomness to create changing maze…"
+                        },
+                        {
+                            "number":  8,
+                            "title":  "Creative AI Studio: My Creative AI Helper",
+                            "source":  "Grade 4 • Unit 4 • Lesson 4",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Combine user input, random choices, and decision logic in Scratch to build a useful or creative AI helper."
+                        },
+                        {
+                            "number":  9,
+                            "title":  "Digital Safety \u0026 Identity Lab: Secrets with Encryption",
+                            "source":  "Grade 3 • Unit 6 • Lesson 5",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Lesson 5: Secrets with Encryption; Explain in simple words what encryption is (a secret code that hides information)."
+                        },
+                        {
+                            "number":  10,
+                            "title":  "Digital Safety \u0026 Identity Lab: A is for Authentication",
+                            "source":  "Grade 3 • Unit 6 • Lesson 6",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Lesson 6: A is for Authentication; Explain what authentication means — proving who you are before logging in."
+                        },
+                        {
+                            "number":  11,
+                            "title":  "Digital Safety \u0026 Identity Lab: A is for Authorization",
+                            "source":  "Grade 3 • Unit 6 • Lesson 7",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain that authorization means deciding what you are allowed to do after login.; Identify examples of allowed vs…"
+                        },
+                        {
+                            "number":  12,
+                            "title":  "Digital Safety \u0026 Identity Lab: A is for Accounting",
+                            "source":  "Grade 3 • Unit 6 • Lesson 8",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain that accounting in cybersecurity means keeping track of what users do for safety.; Identify how activity…"
+                        }
+                    ]
+    },
+    {
+        "level":  7,
+        "file":  "Eduverse_Applied_Schools_Level_07_Learning_Book.docx",
+        "subtitle":  "Programming  •  Artificial Intelligence  •  Cybersecurity",
+        "sequencePosition":  "Level 7 of 24",
+        "sourceBasis":  "Digital Minds source lessons from Grade 4, 5",
+        "domainBalance":  "Programming 4 • Artificial Intelligence 4 • Cybersecurity 4",
+        "targetCapability":  "Use Python and increasingly structured AI/cyber concepts to build, test, and explain practical systems.",
+        "curriculum":  {
+                           "ai":  "Analyze scams, fake profiles, deepfakes, and misinformation as AI trust and media-literacy challenges.",
+                           "programming":  "Use Python loops, data types, functions, and a small integration project.",
+                           "cybersecurity":  "Maintain device health, understand password-cracking risk, choose secure Wi-Fi, and use firewalls and updates."
+                       },
+        "lessons":  [
+                        {
+                            "number":  1,
+                            "title":  "Python Coding Lab: Using Loops in Python - Foundations",
+                            "source":  "Grade 4 • Unit 2 • Lesson 1",
+                            "domain":  "Programming",
+                            "gain":  "Discover how to make your programs repeat actions easily and smartly!"
+                        },
+                        {
+                            "number":  2,
+                            "title":  "Python Coding Lab: Working with Data Types",
+                            "source":  "Grade 4 • Unit 2 • Lesson 2",
+                            "domain":  "Programming",
+                            "gain":  "Discover numbers, text, and boolean data types and use them in your code!"
+                        },
+                        {
+                            "number":  3,
+                            "title":  "Python Coding Lab: Creating Functions in Python",
+                            "source":  "Grade 4 • Unit 2 • Lesson 3",
+                            "domain":  "Programming",
+                            "gain":  "Discover how to create and use functions to make your code neat and easy."
+                        },
+                        {
+                            "number":  4,
+                            "title":  "Python Coding Lab: Python Integration Mini Build",
+                            "source":  "Grade 4 • Unit 2 • Lesson 4",
+                            "domain":  "Programming",
+                            "gain":  "Plan, code, and test your mini project using your Python skills."
+                        },
+                        {
+                            "number":  5,
+                            "title":  "Trustworthy AI \u0026 Media Lab: Scams \u0026 Social Engineering",
+                            "source":  "Grade 5 • Unit 5 • Lesson 1",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Describe how scammers use emotions like fear or curiosity to trick people.; Identify examples of phishing (links),…"
+                        },
+                        {
+                            "number":  6,
+                            "title":  "Trustworthy AI \u0026 Media Lab: Fake Profiles \u0026 Identity Traps",
+                            "source":  "Grade 5 • Unit 5 • Lesson 2",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Recognize fake accounts and online imposters.; Explain how profile photos and personal details can be misused."
+                        },
+                        {
+                            "number":  7,
+                            "title":  "Trustworthy AI \u0026 Media Lab: Deepfakes \u0026 AI Hoaxes",
+                            "source":  "Grade 5 • Unit 5 • Lesson 3",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Define deepfake and AI-generated content.; List signs of edited or manipulated media (images, audio, video)."
+                        },
+                        {
+                            "number":  8,
+                            "title":  "Trustworthy AI \u0026 Media Lab: Fake News \u0026 Digital Truth",
+                            "source":  "Grade 5 • Unit 5 • Lesson 4",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Differentiate between information, misinformation, and disinformation.; Use three fact-check questions — Who made…"
+                        },
+                        {
+                            "number":  9,
+                            "title":  "Cyber Defense Lab: My Device Health Check",
+                            "source":  "Grade 4 • Unit 5 • Lesson 1",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain what “device health” means (storage, battery, security).; Recognize risks of ignoring updates or clutter."
+                        },
+                        {
+                            "number":  10,
+                            "title":  "Cyber Defense Lab: How Computers Crack Passwords!",
+                            "source":  "Grade 4 • Unit 5 • Lesson 2",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Understand what a password cracker does and how guessing works.; Simulate how computers test multiple passwords."
+                        },
+                        {
+                            "number":  11,
+                            "title":  "Cyber Defense Lab: Secure Wi-Fi Choices",
+                            "source":  "Grade 4 • Unit 5 • Lesson 3",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Find safe and unsafe Wi-Fi networks.; Know that WPA2/3 means strong Wi-Fi security."
+                        },
+                        {
+                            "number":  12,
+                            "title":  "Cyber Defense Lab: Firewalls \u0026 Updates",
+                            "source":  "Grade 4 • Unit 5 • Lesson 4",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain what a firewall is and how it protects networks.; Understand how updates close security holes."
+                        }
+                    ]
+    },
+    {
+        "level":  8,
+        "file":  "Eduverse_Applied_Schools_Level_08_Learning_Book.docx",
+        "subtitle":  "Programming  •  Artificial Intelligence  •  Cybersecurity",
+        "sequencePosition":  "Level 8 of 24",
+        "sourceBasis":  "Digital Minds source lessons from Grade 5, 4",
+        "domainBalance":  "Programming 4 • Artificial Intelligence 4 • Cybersecurity 4",
+        "targetCapability":  "Use Python and increasingly structured AI/cyber concepts to build, test, and explain practical systems.",
+        "curriculum":  {
+                           "ai":  "Create AI rules that sense, decide, predict, and improve through repeated feedback.",
+                           "programming":  "Use Python lists, list updates, functions, and functions that process collections.",
+                           "cybersecurity":  "Explain app/network data flow, backups, IoT safety, and the roles of cybersecurity defenders."
+                       },
+        "lessons":  [
+                        {
+                            "number":  1,
+                            "title":  "Python Coding Lab: Working with Lists",
+                            "source":  "Grade 5 • Unit 1 • Lesson 1",
+                            "domain":  "Programming",
+                            "gain":  "Discover how to keep many values organized in lists!"
+                        },
+                        {
+                            "number":  2,
+                            "title":  "Python Coding Lab: Accessing and Changing Lists",
+                            "source":  "Grade 5 • Unit 1 • Lesson 2",
+                            "domain":  "Programming",
+                            "gain":  "Practice updating and managing lists in Python!"
+                        },
+                        {
+                            "number":  3,
+                            "title":  "Python Coding Lab: Creating Functions",
+                            "source":  "Grade 5 • Unit 1 • Lesson 3",
+                            "domain":  "Programming",
+                            "gain":  "Make your programs neater and smarter with functions!"
+                        },
+                        {
+                            "number":  4,
+                            "title":  "Python Coding Lab: Using Functions with Lists",
+                            "source":  "Grade 5 • Unit 1 • Lesson 4",
+                            "domain":  "Programming",
+                            "gain":  "Write functions that manage lists!"
+                        },
+                        {
+                            "number":  5,
+                            "title":  "AI Data \u0026 Decision Lab: Multi-Input AI Sensing",
+                            "source":  "Grade 5 • Unit 3 • Lesson 1",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Identify text-based inputs used in AI."
+                        },
+                        {
+                            "number":  6,
+                            "title":  "AI Data \u0026 Decision Lab: Decision Logic for AI",
+                            "source":  "Grade 5 • Unit 3 • Lesson 2",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Use if, elif, and else to make rule-based decisions."
+                        },
+                        {
+                            "number":  7,
+                            "title":  "AI Data \u0026 Decision Lab: AI Guess",
+                            "source":  "Grade 5 • Unit 3 • Lesson 3",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Create yes/no quizzes with 3–5 questions."
+                        },
+                        {
+                            "number":  8,
+                            "title":  "AI Data \u0026 Decision Lab: AI Get Smarter",
+                            "source":  "Grade 5 • Unit 3 • Lesson 4",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Use a while loop to simulate AI learning with feedback."
+                        },
+                        {
+                            "number":  9,
+                            "title":  "Cyber Defense Lab: Inside the Internet – How Apps Travel!",
+                            "source":  "Grade 4 • Unit 6 • Lesson 5",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Describe how apps move from developers → stores → devices.; Identify app permissions (camera, mic, location)."
+                        },
+                        {
+                            "number":  10,
+                            "title":  "Cyber Defense Lab: Backups Save the Day!",
+                            "source":  "Grade 4 • Unit 6 • Lesson 6",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain what a backup is and why it protects data.; Identify different backup methods (cloud vs external drive)."
+                        },
+                        {
+                            "number":  11,
+                            "title":  "Cyber Defense Lab: Cybersecurity in Everyday Devices (IoT Awareness)",
+                            "source":  "Grade 4 • Unit 6 • Lesson 7",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Identify examples of everyday smart devices (IoT).; Explain how connected devices share data through networks."
+                        },
+                        {
+                            "number":  12,
+                            "title":  "Cyber Defense Lab: Cyber Defenders at Work",
+                            "source":  "Grade 4 • Unit 6 • Lesson 8",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Identify key cybersecurity jobs and their responsibilities.; Explain how defenders protect networks, apps, and data."
+                        }
+                    ]
+    },
+    {
+        "level":  9,
+        "file":  "Eduverse_Applied_Schools_Level_09_Learning_Book.docx",
+        "subtitle":  "Programming  •  Artificial Intelligence  •  Cybersecurity",
+        "sequencePosition":  "Level 9 of 24",
+        "sourceBasis":  "Digital Minds source lessons from Grade 5",
+        "domainBalance":  "Programming 4 • Artificial Intelligence 4 • Cybersecurity 4",
+        "targetCapability":  "Use Python and increasingly structured AI/cyber concepts to build, test, and explain practical systems.",
+        "curriculum":  {
+                           "ai":  "Collect and clean data, test fairness, and explain how AI reaches a decision.",
+                           "programming":  "Strengthen Python logic through loops, conditionals, debugging, and project planning.",
+                           "cybersecurity":  "Use encryption, control digital footprints, respect digital ownership, and combine practical defense tools."
+                       },
+        "lessons":  [
+                        {
+                            "number":  1,
+                            "title":  "Python Coding Lab: Using Loops in Python - Applied",
+                            "source":  "Grade 5 • Unit 2 • Lesson 1",
+                            "domain":  "Programming",
+                            "gain":  "Discover how to make your programs repeat actions easily and smartly!"
+                        },
+                        {
+                            "number":  2,
+                            "title":  "Python Coding Lab: Conditional Logic Review",
+                            "source":  "Grade 5 • Unit 2 • Lesson 2",
+                            "domain":  "Programming",
+                            "gain":  "Practice writing conditions that make decisions in your code."
+                        },
+                        {
+                            "number":  3,
+                            "title":  "Python Coding Lab: Debugging and Error Handling",
+                            "source":  "Grade 5 • Unit 2 • Lesson 3",
+                            "domain":  "Programming",
+                            "gain":  "Practice debugging simple programs to make them work correctly."
+                        },
+                        {
+                            "number":  4,
+                            "title":  "Python Coding Lab: Project Build Cycle",
+                            "source":  "Grade 5 • Unit 2 • Lesson 4",
+                            "domain":  "Programming",
+                            "gain":  "Create a fun, interactive program using loops, conditions, and debugging skills!"
+                        },
+                        {
+                            "number":  5,
+                            "title":  "AI Data \u0026 Decision Lab: Selecting Useful AI Data",
+                            "source":  "Grade 5 • Unit 4 • Lesson 1",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Collect and store inputs in Python using lists."
+                        },
+                        {
+                            "number":  6,
+                            "title":  "AI Data \u0026 Decision Lab: Data Cleaning Decisions",
+                            "source":  "Grade 5 • Unit 4 • Lesson 2",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Identify errors in input data (blank, extra spaces, letter case)."
+                        },
+                        {
+                            "number":  7,
+                            "title":  "AI Data \u0026 Decision Lab: Testing AI Fairness",
+                            "source":  "Grade 5 • Unit 4 • Lesson 3",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Write a Python classifier and test for unfair outputs."
+                        },
+                        {
+                            "number":  8,
+                            "title":  "AI Data \u0026 Decision Lab: Explaining AI Decisions",
+                            "source":  "Grade 5 • Unit 4 • Lesson 4",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Add print statements that explain classifier results."
+                        },
+                        {
+                            "number":  9,
+                            "title":  "Cyber Defense Lab: Secret Messages – Let’s Encrypt!",
+                            "source":  "Grade 5 • Unit 6 • Lesson 5",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain how encryption hides information using secret codes.; Identify where encryption is used (websites, apps,…"
+                        },
+                        {
+                            "number":  10,
+                            "title":  "Cyber Defense Lab: Track Me Not!",
+                            "source":  "Grade 5 • Unit 6 • Lesson 6",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain what a digital footprint is.; Identify what trackers collect (cookies, location, clicks)."
+                        },
+                        {
+                            "number":  11,
+                            "title":  "Cyber Defense Lab: Who Owns That? Respecting Digital Creators",
+                            "source":  "Grade 5 • Unit 6 • Lesson 7",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain copyright, fair use, and Creative Commons symbols.; Credit authors and artists in digital projects."
+                        },
+                        {
+                            "number":  12,
+                            "title":  "Cyber Defense Lab: Cyber Defense in Action",
+                            "source":  "Grade 5 • Unit 6 • Lesson 8",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Identify cyber tools (antivirus, firewall, 2FA, VPN).; Explain how each tool protects against specific threats."
+                        }
+                    ]
+    },
+    {
+        "level":  10,
+        "file":  "Eduverse_Applied_Schools_Level_10_Learning_Book.docx",
+        "subtitle":  "Programming  •  Artificial Intelligence  •  Cybersecurity",
+        "sequencePosition":  "Level 10 of 24",
+        "sourceBasis":  "Digital Minds source lessons from Grade 6",
+        "domainBalance":  "Programming 4 • Artificial Intelligence 4 • Cybersecurity 4",
+        "targetCapability":  "Use Python and increasingly structured AI/cyber concepts to build, test, and explain practical systems.",
+        "curriculum":  {
+                           "ai":  "Distinguish training data, features, performance, and confidence in an AI workflow.",
+                           "programming":  "Use dictionaries, parameters, nested decisions, and mixed data structures in Python.",
+                           "cybersecurity":  "Identify cyber risk, strengthen digital-safety rules, respond to cyberbullying, and protect digital identity."
+                       },
+        "lessons":  [
+                        {
+                            "number":  1,
+                            "title":  "Python Coding Lab: Dictionaries",
+                            "source":  "Grade 6 • Unit 1 • Lesson 1",
+                            "domain":  "Programming",
+                            "gain":  "Discover how to organize data efficiently with dictionaries!"
+                        },
+                        {
+                            "number":  2,
+                            "title":  "Python Coding Lab: Writing Functions with Inputs (Parameters)",
+                            "source":  "Grade 6 • Unit 1 • Lesson 2",
+                            "domain":  "Programming",
+                            "gain":  "Write smart functions that save time and reduce repetition!"
+                        },
+                        {
+                            "number":  3,
+                            "title":  "Python Coding Lab: Applying Nested if Statements",
+                            "source":  "Grade 6 • Unit 1 • Lesson 3",
+                            "domain":  "Programming",
+                            "gain":  "Create programs that can check multiple conditions!"
+                        },
+                        {
+                            "number":  4,
+                            "title":  "Python Coding Lab: Combining Data Types in Programs",
+                            "source":  "Grade 6 • Unit 1 • Lesson 4",
+                            "domain":  "Programming",
+                            "gain":  "Build programs using multiple data types and logic!"
+                        },
+                        {
+                            "number":  5,
+                            "title":  "AI Data \u0026 Decision Lab: Training Data Foundations",
+                            "source":  "Grade 6 • Unit 3 • Lesson 1",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Explain what training and testing data mean."
+                        },
+                        {
+                            "number":  6,
+                            "title":  "AI Data \u0026 Decision Lab: Feature-Based Learning",
+                            "source":  "Grade 6 • Unit 3 • Lesson 2",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Unit: How Smart Machines Learn; Create a feature matrix using a table or Python dictionary."
+                        },
+                        {
+                            "number":  7,
+                            "title":  "AI Data \u0026 Decision Lab: Measuring AI Performance",
+                            "source":  "Grade 6 • Unit 3 • Lesson 3",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Measure AI accuracy using counters and test results."
+                        },
+                        {
+                            "number":  8,
+                            "title":  "AI Data \u0026 Decision Lab: AI Confidence and Uncertainty",
+                            "source":  "Grade 6 • Unit 3 • Lesson 4",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Unit: How Smart Helpers Learn; Apply confidence levels in decision-making (e.g., 70% sure)."
+                        },
+                        {
+                            "number":  9,
+                            "title":  "Identity \u0026 IoT Security Lab: What’s the Risk?",
+                            "source":  "Grade 6 • Unit 5 • Lesson 1",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain what a risk means in the cyber world.; Identify examples of threats, vulnerabilities, and risky choices."
+                        },
+                        {
+                            "number":  10,
+                            "title":  "Identity \u0026 IoT Security Lab: I Stay Safe? – Rule Upgrade",
+                            "source":  "Grade 6 • Unit 5 • Lesson 2",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain the meaning of safe digital behavior in daily online life.; Upgrade earlier safety rules (Grade 1–5) to…"
+                        },
+                        {
+                            "number":  11,
+                            "title":  "Identity \u0026 IoT Security Lab: Cyberbullying \u0026 Digital Empathy",
+                            "source":  "Grade 6 • Unit 5 • Lesson 3",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain what cyberbullying means and how it can hurt others.; Show empathy in online conversations and group chats."
+                        },
+                        {
+                            "number":  12,
+                            "title":  "Identity \u0026 IoT Security Lab: Who Am I Online? My Digital Identity",
+                            "source":  "Grade 6 • Unit 5 • Lesson 4",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain what “digital identity” means.; Identify what builds a person’s online image (posts, photos, likes, comments)."
+                        }
+                    ]
+    },
+    {
+        "level":  11,
+        "file":  "Eduverse_Applied_Schools_Level_11_Learning_Book.docx",
+        "subtitle":  "Programming  •  Artificial Intelligence  •  Cybersecurity",
+        "sequencePosition":  "Level 11 of 24",
+        "sourceBasis":  "Digital Minds source lessons from Grade 6",
+        "domainBalance":  "Programming 4 • Artificial Intelligence 4 • Cybersecurity 4",
+        "targetCapability":  "Use Python and increasingly structured AI/cyber concepts to build, test, and explain practical systems.",
+        "curriculum":  {
+                           "ai":  "Improve AI systems by analyzing mistakes, fairness, and useful real-world applications.",
+                           "programming":  "Design, test, and build multi-function Python applications using planning and debugging workflows.",
+                           "cybersecurity":  "Connect cybersecurity to real organizations, roles, authentication tools, and secure smart-device connections."
+                       },
+        "lessons":  [
+                        {
+                            "number":  1,
+                            "title":  "Python Coding Lab: Writing Multi-Function Programs",
+                            "source":  "Grade 6 • Unit 2 • Lesson 5",
+                            "domain":  "Programming",
+                            "gain":  "Create programs with multiple functions working together!"
+                        },
+                        {
+                            "number":  2,
+                            "title":  "Python Coding Lab: Debugging and Testing Skills",
+                            "source":  "Grade 6 • Unit 2 • Lesson 6",
+                            "domain":  "Programming",
+                            "gain":  "Practice debugging and testing Python programs!"
+                        },
+                        {
+                            "number":  3,
+                            "title":  "Python Coding Lab: Planning Python Applications",
+                            "source":  "Grade 6 • Unit 2 • Lesson 7",
+                            "domain":  "Programming",
+                            "gain":  "Learn to plan Python programs using flowcharts and pseudocode."
+                        },
+                        {
+                            "number":  4,
+                            "title":  "Python Coding Lab: Python Application Build",
+                            "source":  "Grade 6 • Unit 2 • Lesson 8",
+                            "domain":  "Programming",
+                            "gain":  "Design, code, test, and present a Python program that you planned."
+                        },
+                        {
+                            "number":  5,
+                            "title":  "AI Data \u0026 Decision Lab: Model Improvement Strategies",
+                            "source":  "Grade 6 • Unit 4 • Lesson 1",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Unit: Smarter, Fairer AI; Test an AI classifier and analyze errors."
+                        },
+                        {
+                            "number":  6,
+                            "title":  "AI Data \u0026 Decision Lab: Error Analysis for AI",
+                            "source":  "Grade 6 • Unit 4 • Lesson 2",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Unit: Smarter, Fairer AI; Identify real-world AI bias or unfair behavior."
+                        },
+                        {
+                            "number":  7,
+                            "title":  "AI Data \u0026 Decision Lab: Fairness Improvement Strategies",
+                            "source":  "Grade 6 • Unit 4 • Lesson 3",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Unit: Smarter, Fairer AI; Redesign an AI model to be more inclusive."
+                        },
+                        {
+                            "number":  8,
+                            "title":  "AI Data \u0026 Decision Lab: AI for Real-World Impact",
+                            "source":  "Grade 6 • Unit 4 • Lesson 4",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Unit: Smarter, Fairer AI; Brainstorm ideas for an AI that helps solve a real problem."
+                        },
+                        {
+                            "number":  9,
+                            "title":  "Identity \u0026 IoT Security Lab: Cybersecurity in My World",
+                            "source":  "Grade 6 • Unit 6 • Lesson 5",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Describe how banks, schools, and hospitals use cybersecurity every day.; Identify common digital risks in real-life…"
+                        },
+                        {
+                            "number":  10,
+                            "title":  "Identity \u0026 IoT Security Lab: the Cyber Team",
+                            "source":  "Grade 6 • Unit 6 • Lesson 6",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Identify real-world cybersecurity jobs and what each one does.; Explain how teamwork keeps networks safe."
+                        },
+                        {
+                            "number":  11,
+                            "title":  "Identity \u0026 IoT Security Lab: Access Denied! – Authentication Tools",
+                            "source":  "Grade 6 • Unit 6 • Lesson 7",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain what authentication means and why it matters.; Identify common authentication tools — passwords, 2FA, and…"
+                        },
+                        {
+                            "number":  12,
+                            "title":  "Identity \u0026 IoT Security Lab: Smart Devices \u0026 Secure Connections",
+                            "source":  "Grade 6 • Unit 6 • Lesson 8",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain how smart devices connect through networks (IoT).; Identify risks of unprotected smart devices."
+                        }
+                    ]
+    },
+    {
+        "level":  12,
+        "file":  "Eduverse_Applied_Schools_Level_12_Learning_Book.docx",
+        "subtitle":  "Programming  •  Artificial Intelligence  •  Cybersecurity",
+        "sequencePosition":  "Level 12 of 24",
+        "sourceBasis":  "Digital Minds source lessons from Grade 7",
+        "domainBalance":  "Programming 4 • Artificial Intelligence 4 • Cybersecurity 4",
+        "targetCapability":  "Apply web, data, machine-learning, Linux, backend, OOP, and security skills in connected technical projects.",
+        "curriculum":  {
+                           "ai":  "Explain machine learning, supervised learning, unsupervised learning, and the role of features.",
+                           "programming":  "Read and write text/CSV files and build a practical Python data-tracking application.",
+                           "cybersecurity":  "Secure wireless and public-network use through physical controls, hotspot safety, and protected connections."
+                       },
+        "lessons":  [
+                        {
+                            "number":  1,
+                            "title":  "Python Data Lab: Python for Web Projects",
+                            "source":  "Grade 7 • Unit 1 • Lesson 1",
+                            "domain":  "Programming",
+                            "gain":  "Understand how Python works behind websites by checking answers and saving scores."
+                        },
+                        {
+                            "number":  2,
+                            "title":  "Python Data Lab: Reading \u0026 Writing Text Files",
+                            "source":  "Grade 7 • Unit 1 • Lesson 2",
+                            "domain":  "Programming",
+                            "gain":  "Learn to write into a text file and then read it back."
+                        },
+                        {
+                            "number":  3,
+                            "title":  "Python Data Lab: Working with CSV Files",
+                            "source":  "Grade 7 • Unit 1 • Lesson 3",
+                            "domain":  "Programming",
+                            "gain":  "Learn to create, write, and read CSV tables with Python."
+                        },
+                        {
+                            "number":  4,
+                            "title":  "Python Data Lab: Student Grade Tracker Build",
+                            "source":  "Grade 7 • Unit 1 • Lesson 4",
+                            "domain":  "Programming",
+                            "gain":  "Record student grades, store them, and calculate results automatically."
+                        },
+                        {
+                            "number":  5,
+                            "title":  "Machine Learning Lab: Machine Learning Foundations",
+                            "source":  "Grade 7 • Unit 3 • Lesson 1",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Explain AI and ML in clear, simple terms.; Name supervised, unsupervised, and reinforcement learning."
+                        },
+                        {
+                            "number":  6,
+                            "title":  "Machine Learning Lab: Learning with Labels: Supervised Learning",
+                            "source":  "Grade 7 • Unit 3 • Lesson 2",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Use Pandas to load a labeled dataset in Python.; Split data into training and testing sets."
+                        },
+                        {
+                            "number":  7,
+                            "title":  "Machine Learning Lab: Learning without Labels — Unsupervised Learning",
+                            "source":  "Grade 7 • Unit 3 • Lesson 3",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Explain clustering in clear, simple terms.; Explain and apply K-Means clustering in Python."
+                        },
+                        {
+                            "number":  8,
+                            "title":  "Machine Learning Lab: Features Matter — Better Predictions",
+                            "source":  "Grade 7 • Unit 3 • Lesson 4",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Build a feature table (for example, color, shape, and size).; Compare accuracy with one versus multiple features…"
+                        },
+                        {
+                            "number":  9,
+                            "title":  "Public Network Safety Lab: Wireless Risks \u0026 Safe Wi-Fi",
+                            "source":  "Grade 7 • Unit 5 • Lesson 1",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Identify safe vs unsafe Wi-Fi networks.; Explain how encryption (WPA2/ WPA3) protects data."
+                        },
+                        {
+                            "number":  10,
+                            "title":  "Public Network Safety Lab: Physical Security Patrol",
+                            "source":  "Grade 7 • Unit 5 • Lesson 2",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain why physical access control is part of cybersecurity.; Identify safe practices for protecting devices in…"
+                        },
+                        {
+                            "number":  11,
+                            "title":  "Public Network Safety Lab: Hotspot Safety Check",
+                            "source":  "Grade 7 • Unit 5 • Lesson 3",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain what a hotspot is and how tethering shares mobile data.; Identify unsafe hotspot behaviors (no password,…"
+                        },
+                        {
+                            "number":  12,
+                            "title":  "Public Network Safety Lab: Defend Your Data in Public",
+                            "source":  "Grade 7 • Unit 5 • Lesson 4",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Identify risks of using public computers, USBs, and networks.; Explain how VPNs and secure browsers protect privacy."
+                        }
+                    ]
+    },
+    {
+        "level":  13,
+        "file":  "Eduverse_Applied_Schools_Level_13_Learning_Book.docx",
+        "subtitle":  "Programming  •  Artificial Intelligence  •  Cybersecurity",
+        "sequencePosition":  "Level 13 of 24",
+        "sourceBasis":  "Digital Minds source lessons from Grade 7",
+        "domainBalance":  "Programming 4 • Artificial Intelligence 4 • Cybersecurity 4",
+        "targetCapability":  "Apply web, data, machine-learning, Linux, backend, OOP, and security skills in connected technical projects.",
+        "curriculum":  {
+                           "ai":  "Clean data, test and improve models, identify bias, and present results clearly.",
+                           "programming":  "Build a small web application using HTML/CSS, JavaScript, Python, and Flask.",
+                           "cybersecurity":  "Use the Linux terminal to manage files, accounts, and permissions with secure command-line practices."
+                       },
+        "lessons":  [
+                        {
+                            "number":  1,
+                            "title":  "Web Development Lab: HTML \u0026 CSS",
+                            "source":  "Grade 7 • Unit 2 • Lesson 5",
+                            "domain":  "Programming",
+                            "gain":  "Build your first webpage with a profile card."
+                        },
+                        {
+                            "number":  2,
+                            "title":  "Web Development Lab: JavaScript",
+                            "source":  "Grade 7 • Unit 2 • Lesson 6",
+                            "domain":  "Programming",
+                            "gain":  "Add a button that changes text and counts clicks."
+                        },
+                        {
+                            "number":  3,
+                            "title":  "Web Development Lab: Serving Web Pages with Flask",
+                            "source":  "Grade 7 • Unit 2 • Lesson 7",
+                            "domain":  "Programming",
+                            "gain":  "Create your first Flask app that serves multiple pages."
+                        },
+                        {
+                            "number":  4,
+                            "title":  "Web Development Lab: Guest Book Web App Capstone",
+                            "source":  "Grade 7 • Unit 2 • Lesson 8",
+                            "domain":  "Programming",
+                            "gain":  "Collect, save, and display visitor messages."
+                        },
+                        {
+                            "number":  5,
+                            "title":  "Machine Learning Lab: Cleaning Data for Better Results",
+                            "source":  "Grade 7 • Unit 4 • Lesson 1",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Find and remove duplicates and errors using Pandas.; Fill missing values in datasets."
+                        },
+                        {
+                            "number":  6,
+                            "title":  "Machine Learning Lab: Testing and Improving Models",
+                            "source":  "Grade 7 • Unit 4 • Lesson 2",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Test a model with different datasets or feature sets.; Adjust features or data to improve accuracy."
+                        },
+                        {
+                            "number":  7,
+                            "title":  "Machine Learning Lab: Spotting and Fixing AI Bias",
+                            "source":  "Grade 7 • Unit 4 • Lesson 3",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Train an unfair model and detect bias clearly by group.; Balance data to improve fairness and overall accuracy."
+                        },
+                        {
+                            "number":  8,
+                            "title":  "Machine Learning Lab: Presenting AI Results Clearly",
+                            "source":  "Grade 7 • Unit 4 • Lesson 4",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Create clear charts that show model accuracy."
+                        },
+                        {
+                            "number":  9,
+                            "title":  "Linux Systems Security Lab: the Terminal",
+                            "source":  "Grade 7 • Unit 6 • Lesson 5",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain what the Linux terminal is and how it helps control computers.; Use simple commands (pwd, ls, cd) to explore…"
+                        },
+                        {
+                            "number":  10,
+                            "title":  "Linux Systems Security Lab: File Explorer with Commands",
+                            "source":  "Grade 7 • Unit 6 • Lesson 6",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Use cd, ls, and mkdir to move, view, and create folders.; Explore how terminal commands mirror GUI actions."
+                        },
+                        {
+                            "number":  11,
+                            "title":  "Linux Systems Security Lab: User Patrol: Accounts \u0026 Permissions",
+                            "source":  "Grade 7 • Unit 6 • Lesson 7",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Understand what user accounts and permissions are.; Explain why each user should have their own login."
+                        },
+                        {
+                            "number":  12,
+                            "title":  "Linux Systems Security Lab: Secure the System: chmod \u0026 Permissions",
+                            "source":  "Grade 7 • Unit 6 • Lesson 8",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain how Linux file permissions protect users and systems.; Use chmod safely to change permissions."
+                        }
+                    ]
+    },
+    {
+        "level":  14,
+        "file":  "Eduverse_Applied_Schools_Level_14_Learning_Book.docx",
+        "subtitle":  "Programming  •  Artificial Intelligence  •  Cybersecurity",
+        "sequencePosition":  "Level 14 of 24",
+        "sourceBasis":  "Digital Minds source lessons from Grade 8",
+        "domainBalance":  "Programming 4 • Artificial Intelligence 4 • Cybersecurity 4",
+        "targetCapability":  "Apply web, data, machine-learning, Linux, backend, OOP, and security skills in connected technical projects.",
+        "curriculum":  {
+                           "ai":  "Compare models, interpret confusion-based metrics, and tune hyperparameters for better generalization.",
+                           "programming":  "Build database-backed Node.js/TypeScript services using MySQL, Prisma, and CRUD operations.",
+                           "cybersecurity":  "Automate Linux security tasks, analyze logs, and apply AppArmor and SELinux hardening concepts."
+                       },
+        "lessons":  [
+                        {
+                            "number":  1,
+                            "title":  "Backend \u0026 Database Lab: Speak to My Database (DML, DCL, DBMS)",
+                            "source":  "Grade 8 • Unit 1 • Lesson 1",
+                            "domain":  "Programming",
+                            "gain":  "Learn how MySQL understands commands using DML and DCL."
+                        },
+                        {
+                            "number":  2,
+                            "title":  "Backend \u0026 Database Lab: Setting Up Node.js/TypeScript Projects",
+                            "source":  "Grade 8 • Unit 1 • Lesson 2",
+                            "domain":  "Programming",
+                            "gain":  "Start an Express app with a working health route."
+                        },
+                        {
+                            "number":  3,
+                            "title":  "Backend \u0026 Database Lab: Connecting to MySQL with Prisma",
+                            "source":  "Grade 8 • Unit 1 • Lesson 3",
+                            "domain":  "Programming",
+                            "gain":  "Connect to MySQL with Prisma and prepare a Student table."
+                        },
+                        {
+                            "number":  4,
+                            "title":  "Backend \u0026 Database Lab: CRUD Operations – Create, Read, Update, Delete",
+                            "source":  "Grade 8 • Unit 1 • Lesson 4",
+                            "domain":  "Programming",
+                            "gain":  "Implement CRUD endpoints using Prisma + MySQL."
+                        },
+                        {
+                            "number":  5,
+                            "title":  "Machine Learning Lab: Bigger Data, Better Features",
+                            "source":  "Grade 8 • Unit 3 • Lesson 1",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Load and explore a larger dataset with Pandas.; Identify three useful features for modeling."
+                        },
+                        {
+                            "number":  6,
+                            "title":  "Machine Learning Lab: Algorithm Face-Off — Decision Tree vs k-NN",
+                            "source":  "Grade 8 • Unit 3 • Lesson 2",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Build a Decision Tree and a k-NN on the same dataset.; Record accuracy for both models on the same test split."
+                        },
+                        {
+                            "number":  7,
+                            "title":  "Machine Learning Lab: Beyond Accuracy — Confusion Matrix + Precision–Recall",
+                            "source":  "Grade 8 • Unit 3 • Lesson 3",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Produce a confusion matrix.; Explain false positives and false negatives in simple words."
+                        },
+                        {
+                            "number":  8,
+                            "title":  "Machine Learning Lab: Tune It Right — Hyperparameters \u0026 Generalization",
+                            "source":  "Grade 8 • Unit 3 • Lesson 4",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Tune max_depth (Decision Tree) and n_neighbors (k-NN).; Show before–after results with a clear, labeled bar chart."
+                        },
+                        {
+                            "number":  9,
+                            "title":  "Linux Systems Security Lab: Linux Scripting Basics",
+                            "source":  "Grade 8 • Unit 5 • Lesson 1",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain how scripts help operating systems automate tasks.; Write a basic Linux Bash script safely."
+                        },
+                        {
+                            "number":  10,
+                            "title":  "Linux Systems Security Lab: Log Management Scripts",
+                            "source":  "Grade 8 • Unit 5 • Lesson 2",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain what system logs are and why they matter.; Write a Linux script to check and count failed logins."
+                        },
+                        {
+                            "number":  11,
+                            "title":  "Linux Systems Security Lab: Hardening with AppArmor",
+                            "source":  "Grade 8 • Unit 5 • Lesson 3",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain how AppArmor protects Linux systems by limiting what applications can do.; Understand the difference between…"
+                        },
+                        {
+                            "number":  12,
+                            "title":  "Linux Systems Security Lab: Monitoring with SELinux",
+                            "source":  "Grade 8 • Unit 5 • Lesson 4",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain how SELinux enforces strict rules inside Linux.; Identify its three modes: Disabled, Permissive, Enforcing."
+                        }
+                    ]
+    },
+    {
+        "level":  15,
+        "file":  "Eduverse_Applied_Schools_Level_15_Learning_Book.docx",
+        "subtitle":  "Programming  •  Artificial Intelligence  •  Cybersecurity",
+        "sequencePosition":  "Level 15 of 24",
+        "sourceBasis":  "Digital Minds source lessons from Grade 8",
+        "domainBalance":  "Programming 4 • Artificial Intelligence 4 • Cybersecurity 4",
+        "targetCapability":  "Apply web, data, machine-learning, Linux, backend, OOP, and security skills in connected technical projects.",
+        "curriculum":  {
+                           "ai":  "Apply K-Means, scaling, outlier handling, group fairness checks, and explainability techniques.",
+                           "programming":  "Implement authentication, protect API routes, structure backend projects, and test services with Postman.",
+                           "cybersecurity":  "Explain TCP/IP, IP/DNS, routers, firewalls, and VPNs as a connected network-defense stack."
+                       },
+        "lessons":  [
+                        {
+                            "number":  1,
+                            "title":  "Secure API Lab: Authentication Basics (JWT vs Sessions)",
+                            "source":  "Grade 8 • Unit 2 • Lesson 5",
+                            "domain":  "Programming",
+                            "gain":  "Assalamu Alaikum, API Guardians! Today’s mission is about teaching your API to recognize people."
+                        },
+                        {
+                            "number":  2,
+                            "title":  "Secure API Lab: Implementing Authentication in the Student API",
+                            "source":  "Grade 8 • Unit 2 • Lesson 6",
+                            "domain":  "Programming",
+                            "gain":  "Assalamu Alaikum, Guardians of APIs!"
+                        },
+                        {
+                            "number":  3,
+                            "title":  "Secure API Lab: Project Structuring",
+                            "source":  "Grade 8 • Unit 2 • Lesson 7",
+                            "domain":  "Programming",
+                            "gain":  "Today’s mission is about tidying up your code."
+                        },
+                        {
+                            "number":  4,
+                            "title":  "Secure API Lab: Testing with Postman",
+                            "source":  "Grade 8 • Unit 2 • Lesson 8",
+                            "domain":  "Programming",
+                            "gain":  "Now your API looks professional — but how do we prove it works?"
+                        },
+                        {
+                            "number":  5,
+                            "title":  "Machine Learning Lab: K-Means with and without Scaling",
+                            "source":  "Grade 8 • Unit 4 • Lesson 1",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Normalize numeric columns using a simple, safe method."
+                        },
+                        {
+                            "number":  6,
+                            "title":  "Machine Learning Lab: Clean First — Outliers \u0026 Better Inputs",
+                            "source":  "Grade 8 • Unit 4 • Lesson 2",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Detect and remove outliers with Pandas filtering.; Normalize selected columns for fair distance comparisons."
+                        },
+                        {
+                            "number":  7,
+                            "title":  "Machine Learning Lab: Check Fairness — Metrics by Group",
+                            "source":  "Grade 8 • Unit 4 • Lesson 3",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Compute accuracy, precision, and recall by group (for example, gender).; Build a fairness table and find the…"
+                        },
+                        {
+                            "number":  8,
+                            "title":  "Machine Learning Lab: Make It Clear — Explainability \u0026 Communication",
+                            "source":  "Grade 8 • Unit 4 • Lesson 4",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Trace a decision path in a small Decision Tree.; List the top two features that influenced one prediction."
+                        },
+                        {
+                            "number":  9,
+                            "title":  "Network Defense Lab: TCP/IP – The Language of Networks",
+                            "source":  "Grade 8 • Unit 6 • Lesson 5",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain what TCP/IP is and how it moves data in packets."
+                        },
+                        {
+                            "number":  10,
+                            "title":  "Network Defense Lab: IP Addressing \u0026 DNS: Finding the Right Path",
+                            "source":  "Grade 8 • Unit 6 • Lesson 6",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain the role of IP addresses and DNS in connecting devices."
+                        },
+                        {
+                            "number":  11,
+                            "title":  "Network Defense Lab: Routers \u0026 Configurations: The Traffic Controllers",
+                            "source":  "Grade 8 • Unit 6 • Lesson 7",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain what a router does and how it manages data traffic."
+                        },
+                        {
+                            "number":  12,
+                            "title":  "Network Defense Lab: Firewalls \u0026 VPNs: Building Strong Defenses",
+                            "source":  "Grade 8 • Unit 6 • Lesson 8",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain what firewalls and VPNs do."
+                        }
+                    ]
+    },
+    {
+        "level":  16,
+        "file":  "Eduverse_Applied_Schools_Level_16_Learning_Book.docx",
+        "subtitle":  "Programming  •  Artificial Intelligence  •  Cybersecurity",
+        "sequencePosition":  "Level 16 of 24",
+        "sourceBasis":  "Digital Minds source lessons from Grade 9",
+        "domainBalance":  "Programming 4 • Artificial Intelligence 4 • Cybersecurity 4",
+        "targetCapability":  "Apply web, data, machine-learning, Linux, backend, OOP, and security skills in connected technical projects.",
+        "curriculum":  {
+                           "ai":  "Use pipelines, cross-validation, ROC/PR evidence, thresholds, tuning, and ensembles for stronger evaluation.",
+                           "programming":  "Model software with objects, classes, constructors, encapsulation, UML, and CLI interaction.",
+                           "cybersecurity":  "Assess risk by separating threats and vulnerabilities and using qualitative, quantitative, and structured risk assessment."
+                       },
+        "lessons":  [
+                        {
+                            "number":  1,
+                            "title":  "OOP Engineering Lab: Thinking in Objects",
+                            "source":  "Grade 9 • Unit 1 • Lesson 1",
+                            "domain":  "Programming",
+                            "gain":  "Learn to describe the world as objects, then turn them into simple JavaScript code."
+                        },
+                        {
+                            "number":  2,
+                            "title":  "OOP Engineering Lab: Classes, Constructors \u0026 Methods",
+                            "source":  "Grade 9 • Unit 1 • Lesson 2",
+                            "domain":  "Programming",
+                            "gain":  "Assalamu Alaikum, Blueprint Builders! ️ Today, we move from simple objects to classes."
+                        },
+                        {
+                            "number":  3,
+                            "title":  "OOP Engineering Lab: Encapsulation with Getters \u0026 Setters",
+                            "source":  "Grade 9 • Unit 1 • Lesson 3",
+                            "domain":  "Programming",
+                            "gain":  "Assalamu Alaikum, Data Protectors! Today, we’ll focus on one of the core principles of OOP: encapsulation."
+                        },
+                        {
+                            "number":  4,
+                            "title":  "OOP Engineering Lab: UML to Code + CLI I/O",
+                            "source":  "Grade 9 • Unit 1 • Lesson 4",
+                            "domain":  "Programming",
+                            "gain":  "Assalamu Alaikum, Design Engineers! Today we’ll learn how to plan objects before coding using UML diagrams and then…"
+                        },
+                        {
+                            "number":  5,
+                            "title":  "Advanced ML Evaluation Lab: Pipelines \u0026 Smart Inputs",
+                            "source":  "Grade 9 • Unit 3 • Lesson 1",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Encode categorical and scale numerical features.; Use scikit-learn Pipeline to prevent data leakage."
+                        },
+                        {
+                            "number":  6,
+                            "title":  "Advanced ML Evaluation Lab: Fair Comparisons with Cross-Validation",
+                            "source":  "Grade 9 • Unit 3 • Lesson 2",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Train Logistic Regression, Random Forest, and Decision Tree.; Use cross_val_score to report accuracy as mean ±…"
+                        },
+                        {
+                            "number":  7,
+                            "title":  "Advanced ML Evaluation Lab: Which Curve When? (ROC vs PR + Thresholds)",
+                            "source":  "Grade 9 • Unit 3 • Lesson 3",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Explain ROC–AUC versus PR–AUC clearly and accurately.; Choose the correct curve for balanced and imbalanced datasets."
+                        },
+                        {
+                            "number":  8,
+                            "title":  "Advanced ML Evaluation Lab: Tuning \u0026 Ensembles",
+                            "source":  "Grade 9 • Unit 3 • Lesson 4",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Use RandomizedSearchCV to tune model hyperparameters safely.; Compare tuned versus untuned results with clear bar…"
+                        },
+                        {
+                            "number":  9,
+                            "title":  "Risk \u0026 Vulnerability Lab: Cyber Risk Foundations",
+                            "source":  "Grade 9 • Unit 5 • Lesson 1",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Define cyber risk and explain its components.; Describe how likelihood and impact combine to create risk."
+                        },
+                        {
+                            "number":  10,
+                            "title":  "Risk \u0026 Vulnerability Lab: Threats \u0026 Vulnerabilities: The Difference",
+                            "source":  "Grade 9 • Unit 5 • Lesson 2",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain the difference between threats and vulnerabilities.; Describe how weaknesses invite cyber threats."
+                        },
+                        {
+                            "number":  11,
+                            "title":  "Risk \u0026 Vulnerability Lab: Qualitative vs Quantitative Risk",
+                            "source":  "Grade 9 • Unit 5 • Lesson 3",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Compare qualitative and quantitative risk assessments.; Use examples to describe how risks are measured with words…"
+                        },
+                        {
+                            "number":  12,
+                            "title":  "Risk \u0026 Vulnerability Lab: Risk Assessment",
+                            "source":  "Grade 9 • Unit 5 • Lesson 4",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Apply risk-assessment steps to identify assets, threats, and vulnerabilities.; Use both qualitative and quantitative…"
+                        }
+                    ]
+    },
+    {
+        "level":  17,
+        "file":  "Eduverse_Applied_Schools_Level_17_Learning_Book.docx",
+        "subtitle":  "Programming  •  Artificial Intelligence  •  Cybersecurity",
+        "sequencePosition":  "Level 17 of 24",
+        "sourceBasis":  "Digital Minds source lessons from Grade 9",
+        "domainBalance":  "Programming 4 • Artificial Intelligence 4 • Cybersecurity 4",
+        "targetCapability":  "Apply web, data, machine-learning, Linux, backend, OOP, and security skills in connected technical projects.",
+        "curriculum":  {
+                           "ai":  "Build reinforcement-learning loops, explain decisions, and plan an AI-for-good project responsibly.",
+                           "programming":  "Apply inheritance, polymorphism, composition, and structured testing in object-oriented applications.",
+                           "cybersecurity":  "Identify, scan, patch, and prioritize vulnerabilities through a complete management cycle."
+                       },
+        "lessons":  [
+                        {
+                            "number":  1,
+                            "title":  "OOP Engineering Lab: Inheritance \u0026 Extending Classes",
+                            "source":  "Grade 9 • Unit 2 • Lesson 1",
+                            "domain":  "Programming",
+                            "gain":  "Assalamu Alaikum, OOP Explorers! Today we’ll unlock Inheritance — one of the most powerful ideas in object-oriented…"
+                        },
+                        {
+                            "number":  2,
+                            "title":  "OOP Engineering Lab: Polymorphism: Same Method, Different Behavior",
+                            "source":  "Grade 9 • Unit 2 • Lesson 2",
+                            "domain":  "Programming",
+                            "gain":  "Assalamu Alaikum, Code Architects!"
+                        },
+                        {
+                            "number":  3,
+                            "title":  "OOP Engineering Lab: Composition: Building Bigger with Smaller",
+                            "source":  "Grade 9 • Unit 2 • Lesson 3",
+                            "domain":  "Programming",
+                            "gain":  "Assalamu Alaikum, Master Builders!"
+                        },
+                        {
+                            "number":  4,
+                            "title":  "OOP Engineering Lab: Testing OOP Apps in Node.js",
+                            "source":  "Grade 9 • Unit 2 • Lesson 4",
+                            "domain":  "Programming",
+                            "gain":  "Test your OOP classes using both manual and automated methods."
+                        },
+                        {
+                            "number":  5,
+                            "title":  "RL \u0026 Explainability Lab: RL Primer—States, Actions, Rewards",
+                            "source":  "Grade 9 • Unit 4 • Lesson 1",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Define state, action, reward, and episode in simple, clear words.; Explain explore versus exploit with…"
+                        },
+                        {
+                            "number":  6,
+                            "title":  "RL \u0026 Explainability Lab: Coding RL Loops — Deeper Version",
+                            "source":  "Grade 9 • Unit 4 • Lesson 2",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Write a Python loop where an agent moves inside a grid.; Add rewards for helpful moves and penalties for risky or…"
+                        },
+                        {
+                            "number":  7,
+                            "title":  "RL \u0026 Explainability Lab: Explainability in Practice",
+                            "source":  "Grade 9 • Unit 4 • Lesson 3",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Use feature importance with Decision Tree and Logistic Regression.; Apply permutation importance."
+                        },
+                        {
+                            "number":  8,
+                            "title":  "RL \u0026 Explainability Lab: AI for Good Design Studio",
+                            "source":  "Grade 9 • Unit 4 • Lesson 4",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Evaluate 2–3 datasets for size, features, and class balance.; Identify fairness and bias risks before building any…"
+                        },
+                        {
+                            "number":  9,
+                            "title":  "Risk \u0026 Vulnerability Lab: Vulnerability Fundamentals",
+                            "source":  "Grade 9 • Unit 6 • Lesson 5",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Lesson 5 – What is a Vulnerability?; Define “vulnerability” and how it enables attacks."
+                        },
+                        {
+                            "number":  10,
+                            "title":  "Risk \u0026 Vulnerability Lab: Vulnerability Scanning",
+                            "source":  "Grade 9 • Unit 6 • Lesson 6",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain how vulnerability scanners work.; Interpret sample scan results to identify weaknesses."
+                        },
+                        {
+                            "number":  11,
+                            "title":  "Risk \u0026 Vulnerability Lab: Patch Management: Fix Before You’re Hit!",
+                            "source":  "Grade 9 • Unit 6 • Lesson 7",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain what a patch is and why patch management matters.; Describe the patch management process (identify → test →…"
+                        },
+                        {
+                            "number":  12,
+                            "title":  "Risk \u0026 Vulnerability Lab: Prioritizing Fixes: The Management Cycle",
+                            "source":  "Grade 9 • Unit 6 • Lesson 8",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain the vulnerability management cycle and its five steps.; Use CVSS scores to rank vulnerabilities by severity."
+                        }
+                    ]
+    },
+    {
+        "level":  18,
+        "file":  "Eduverse_Applied_Schools_Level_18_Learning_Book.docx",
+        "subtitle":  "Programming  •  Artificial Intelligence  •  Cybersecurity",
+        "sequencePosition":  "Level 18 of 24",
+        "sourceBasis":  "Digital Minds source lessons from Grade 10",
+        "domainBalance":  "Programming 4 • Artificial Intelligence 4 • Cybersecurity 4",
+        "targetCapability":  "Operate at advanced school level by designing, evaluating, securing, documenting, and defending integrated technology systems.",
+        "curriculum":  {
+                           "ai":  "Frame an AI task, map the whole system, audit data provenance, and design features, labels, and practical baselines.",
+                           "programming":  "Map full-stack architecture, user roles, API endpoints, and end-to-end client/server/database data flow.",
+                           "cybersecurity":  "Apply data minimization, data classification, privacy controls, and role-based least-privilege access."
+                       },
+        "lessons":  [
+                        {
+                            "number":  1,
+                            "title":  "Full-Stack Engineering Lab: Seeing the Full-Stack Picture",
+                            "source":  "Grade 10 • Unit 1 • Lesson 1",
+                            "domain":  "Programming",
+                            "gain":  "Students learn the main parts of a full-stack application and describe the job of each part in simple language."
+                        },
+                        {
+                            "number":  2,
+                            "title":  "Full-Stack Engineering Lab: Users, Roles, and User Stories",
+                            "source":  "Grade 10 • Unit 1 • Lesson 2",
+                            "domain":  "Programming",
+                            "gain":  "Students plan software from the point of view of real users and define what different roles are allowed to do."
+                        },
+                        {
+                            "number":  3,
+                            "title":  "Full-Stack Engineering Lab: From Screens to API Endpoints",
+                            "source":  "Grade 10 • Unit 1 • Lesson 3",
+                            "domain":  "Programming",
+                            "gain":  "Students connect visible screen elements to invisible backend endpoints and start thinking like system designers."
+                        },
+                        {
+                            "number":  4,
+                            "title":  "Full-Stack Engineering Lab: Data Flow: Client to Server to Database",
+                            "source":  "Grade 10 • Unit 1 • Lesson 4",
+                            "domain":  "Programming",
+                            "gain":  "Students trace the path of data through a full-stack system and identify where validation and feedback should happen."
+                        },
+                        {
+                            "number":  5,
+                            "title":  "AI Systems Design Lab: From Need to AI Task",
+                            "source":  "Grade 10 • Unit 1 • Lesson 1",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Turn a vague goal into a measurable AI task."
+                        },
+                        {
+                            "number":  6,
+                            "title":  "AI Systems Design Lab: Mapping the Whole AI System",
+                            "source":  "Grade 10 • Unit 1 • Lesson 2",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Map the parts of a complete AI system, not just the model."
+                        },
+                        {
+                            "number":  7,
+                            "title":  "AI Systems Design Lab: Data Lifecycle, Sources \u0026 Provenance",
+                            "source":  "Grade 10 • Unit 1 • Lesson 3",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Audit where data comes from and how it moves through the workflow."
+                        },
+                        {
+                            "number":  8,
+                            "title":  "AI Systems Design Lab: Features, Labels \u0026 Practical Baselines",
+                            "source":  "Grade 10 • Unit 1 • Lesson 4",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Choose features and labels that match the real decision window."
+                        },
+                        {
+                            "number":  9,
+                            "title":  "Privacy \u0026 IAM Governance Lab: Data Requests, Permissions \u0026 Minimization",
+                            "source":  "Grade 10 • Unit 1 • Lesson 1",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Evaluate app and service data requests and recommend safer permissions, sharing, and retention choices."
+                        },
+                        {
+                            "number":  10,
+                            "title":  "Privacy \u0026 IAM Governance Lab: Data Classification \u0026 Handling Rules",
+                            "source":  "Grade 10 • Unit 1 • Lesson 2",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Distinguish operational, personal, and sensitive data in a scenario and justify handling rules."
+                        },
+                        {
+                            "number":  11,
+                            "title":  "Privacy \u0026 IAM Governance Lab: Privacy Controls for Accounts, Devices \u0026 Collaboration",
+                            "source":  "Grade 10 • Unit 1 • Lesson 3",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Apply privacy controls for accounts, devices, and collaborative platforms to reduce unnecessary exposure."
+                        },
+                        {
+                            "number":  12,
+                            "title":  "Privacy \u0026 IAM Governance Lab: Least Privilege \u0026 Role-Based Access Design (RBAC)",
+                            "source":  "Grade 10 • Unit 1 • Lesson 4",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Design role-based access rules for a multi-user environment using roles instead of broad direct permissions."
+                        }
+                    ]
+    },
+    {
+        "level":  19,
+        "file":  "Eduverse_Applied_Schools_Level_19_Learning_Book.docx",
+        "subtitle":  "Programming  •  Artificial Intelligence  •  Cybersecurity",
+        "sequencePosition":  "Level 19 of 24",
+        "sourceBasis":  "Digital Minds source lessons from Grade 10",
+        "domainBalance":  "Programming 4 • Artificial Intelligence 4 • Cybersecurity 4",
+        "targetCapability":  "Operate at advanced school level by designing, evaluating, securing, documenting, and defending integrated technology systems.",
+        "curriculum":  {
+                           "ai":  "Define success and risk, create workflow blueprints, build leak-free pipelines, and use regression for numeric prediction.",
+                           "programming":  "Plan a full-stack product, run a design review, and model relational data with one-to-many and many-to-many relationships.",
+                           "cybersecurity":  "Design MFA/recovery, audit privacy/access, analyze phishing safely, and plan containment and reporting."
+                       },
+        "lessons":  [
+                        {
+                            "number":  1,
+                            "title":  "Full-Stack Engineering Lab: Planning the Event Registration App",
+                            "source":  "Grade 10 • Unit 1 • Lesson 5",
+                            "domain":  "Programming",
+                            "gain":  "Students bring together user roles, endpoints, screens, and data flow into one organized project plan."
+                        },
+                        {
+                            "number":  2,
+                            "title":  "Full-Stack Engineering Lab: Design Sprint and Planning Review",
+                            "source":  "Grade 10 • Unit 1 • Lesson 6",
+                            "domain":  "Programming",
+                            "gain":  "Students complete a short design sprint to test whether their planning choices are realistic, connected, and ready…"
+                        },
+                        {
+                            "number":  3,
+                            "title":  "Full-Stack Engineering Lab: Relational Data for Events, Users, and Registrations",
+                            "source":  "Grade 10 • Unit 2 • Lesson 1",
+                            "domain":  "Programming",
+                            "gain":  "Students identify the main data objects in the Grade 10 project and turn them into related tables."
+                        },
+                        {
+                            "number":  4,
+                            "title":  "Full-Stack Engineering Lab: One-to-Many and Many-to-Many Relationships",
+                            "source":  "Grade 10 • Unit 2 • Lesson 2",
+                            "domain":  "Programming",
+                            "gain":  "Students model common relationship patterns and learn when a join table is needed."
+                        },
+                        {
+                            "number":  5,
+                            "title":  "Model Engineering Lab: Success Criteria, Constraints \u0026 Risks",
+                            "source":  "Grade 10 • Unit 1 • Lesson 5",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Define evaluation goals that match the real use case."
+                        },
+                        {
+                            "number":  6,
+                            "title":  "Model Engineering Lab: Workflow Blueprint Studio",
+                            "source":  "Grade 10 • Unit 1 • Lesson 6",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Synthesize problem framing, data planning, feature design, baseline logic, and risk controls."
+                        },
+                        {
+                            "number":  7,
+                            "title":  "Model Engineering Lab: Mixed Features \u0026 Leak-Free Pipelines",
+                            "source":  "Grade 10 • Unit 2 • Lesson 1",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Prepare mixed numerical and categorical features safely."
+                        },
+                        {
+                            "number":  8,
+                            "title":  "Model Engineering Lab: When the Target Is a Number: Regression",
+                            "source":  "Grade 10 • Unit 2 • Lesson 2",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Recognize when the task is regression rather than classification."
+                        },
+                        {
+                            "number":  9,
+                            "title":  "SOC \u0026 Incident Response Lab: MFA, Password Managers \u0026 Secure Recovery Flows",
+                            "source":  "Grade 10 • Unit 1 • Lesson 5",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Design MFA requirements, password manager use, and account recovery steps for a multi-user environment."
+                        },
+                        {
+                            "number":  10,
+                            "title":  "SOC \u0026 Incident Response Lab: Privacy \u0026 Access Audit + Findings Log Basics",
+                            "source":  "Grade 10 • Unit 1 • Lesson 6",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Audit privacy and access controls, capture evidence-based findings, and assign practical next steps."
+                        },
+                        {
+                            "number":  11,
+                            "title":  "SOC \u0026 Incident Response Lab: Phishing \u0026 Spoofing Deep Analysis (Safe Investigation)",
+                            "source":  "Grade 10 • Unit 2 • Lesson 1",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Analyze phishing, spoofing, and social-engineering attempts using sender, domain, URL, attachment, and context clues."
+                        },
+                        {
+                            "number":  12,
+                            "title":  "SOC \u0026 Incident Response Lab: Social Engineering, Containment \u0026 Reporting",
+                            "source":  "Grade 10 • Unit 2 • Lesson 2",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Recommend containment, reporting, and user-protection actions after a suspicious event."
+                        }
+                    ]
+    },
+    {
+        "level":  20,
+        "file":  "Eduverse_Applied_Schools_Level_20_Learning_Book.docx",
+        "subtitle":  "Programming  •  Artificial Intelligence  •  Cybersecurity",
+        "sequencePosition":  "Level 20 of 24",
+        "sourceBasis":  "Digital Minds source lessons from Grade 10",
+        "domainBalance":  "Programming 4 • Artificial Intelligence 4 • Cybersecurity 4",
+        "targetCapability":  "Operate at advanced school level by designing, evaluating, securing, documenting, and defending integrated technology systems.",
+        "curriculum":  {
+                           "ai":  "Compare classification families, choose context-aware metrics, use stable comparison methods, and document model choice.",
+                           "programming":  "Build REST routes, middleware, error handling, and an integrated backend mini project.",
+                           "cybersecurity":  "Trace attack progression, correlate log signals, create triage tickets, and conduct after-action review."
+                       },
+        "lessons":  [
+                        {
+                            "number":  1,
+                            "title":  "Full-Stack Engineering Lab: Building REST API Routes",
+                            "source":  "Grade 10 • Unit 2 • Lesson 3",
+                            "domain":  "Programming",
+                            "gain":  "Students connect relational models to practical API routes that the clients can call."
+                        },
+                        {
+                            "number":  2,
+                            "title":  "Full-Stack Engineering Lab: Middleware for Logging, Validation, and Authentication",
+                            "source":  "Grade 10 • Unit 2 • Lesson 4",
+                            "domain":  "Programming",
+                            "gain":  "Students learn how middleware checks requests before they reach the main route logic."
+                        },
+                        {
+                            "number":  3,
+                            "title":  "Full-Stack Engineering Lab: Error Handling and Secure Request Flow",
+                            "source":  "Grade 10 • Unit 2 • Lesson 5",
+                            "domain":  "Programming",
+                            "gain":  "Students plan how the backend should respond safely and clearly when something goes wrong."
+                        },
+                        {
+                            "number":  4,
+                            "title":  "Full-Stack Engineering Lab: Backend Mini Project",
+                            "source":  "Grade 10 • Unit 2 • Lesson 6",
+                            "domain":  "Programming",
+                            "gain":  "Students assemble the key backend pieces for a mini version of the Event Registration App."
+                        },
+                        {
+                            "number":  5,
+                            "title":  "Model Engineering Lab: When the Target Is a Flag: Classification Families",
+                            "source":  "Grade 10 • Unit 2 • Lesson 3",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Compare baseline rules with interpretable classification models."
+                        },
+                        {
+                            "number":  6,
+                            "title":  "Model Engineering Lab: Evaluation in Context: Residuals, Precision, Recall \u0026 F1",
+                            "source":  "Grade 10 • Unit 2 • Lesson 4",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Choose evaluation measures that match the type of target and the real decision."
+                        },
+                        {
+                            "number":  7,
+                            "title":  "Model Engineering Lab: Stable Comparison: Cross-Validation, Thresholds \u0026 Subgroup Checks",
+                            "source":  "Grade 10 • Unit 2 • Lesson 5",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Use repeated evaluation rather than trusting one lucky split."
+                        },
+                        {
+                            "number":  8,
+                            "title":  "Model Engineering Lab: Model Selection Memo \u0026 Mini Model Card",
+                            "source":  "Grade 10 • Unit 2 • Lesson 6",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Synthesize technical evidence into a final model choice."
+                        },
+                        {
+                            "number":  9,
+                            "title":  "SOC \u0026 Incident Response Lab: How Attacks Progress: Trust, Urgency \u0026 Misconfiguration",
+                            "source":  "Grade 10 • Unit 2 • Lesson 3",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain how common attacks exploit trust, urgency, curiosity, or weak configuration."
+                        },
+                        {
+                            "number":  10,
+                            "title":  "SOC \u0026 Incident Response Lab: Logs 101: Authentication, Endpoint \u0026 Network Signals",
+                            "source":  "Grade 10 • Unit 2 • Lesson 4",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Correlate simple endpoint, authentication, and network logs to identify suspicious patterns."
+                        },
+                        {
+                            "number":  11,
+                            "title":  "SOC \u0026 Incident Response Lab: Triage Notes \u0026 Ticketing Workflow",
+                            "source":  "Grade 10 • Unit 2 • Lesson 5",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Produce a short triage note with priority, evidence, likely cause, and next step."
+                        },
+                        {
+                            "number":  12,
+                            "title":  "SOC \u0026 Incident Response Lab: After-Action Review + Safe Incident Communication",
+                            "source":  "Grade 10 • Unit 2 • Lesson 6",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Document an incident using an After-Action Review (AAR) structure."
+                        }
+                    ]
+    },
+    {
+        "level":  21,
+        "file":  "Eduverse_Applied_Schools_Level_21_Learning_Book.docx",
+        "subtitle":  "Programming  •  Artificial Intelligence  •  Cybersecurity",
+        "sequencePosition":  "Level 21 of 24",
+        "sourceBasis":  "Digital Minds source lessons from Grade 10",
+        "domainBalance":  "Programming 4 • Artificial Intelligence 4 • Cybersecurity 4",
+        "targetCapability":  "Operate at advanced school level by designing, evaluating, securing, documenting, and defending integrated technology systems.",
+        "curriculum":  {
+                           "ai":  "Audit model errors by slice, identify fairness proxies, apply privacy/consent rules, and design human oversight.",
+                           "programming":  "Build Flutter interfaces with forms, API data, navigation, detail screens, and state management.",
+                           "cybersecurity":  "Choose encryption, hashing, backups, data-state controls, segmentation, and firewall rules for resilient systems."
+                       },
+        "lessons":  [
+                        {
+                            "number":  1,
+                            "title":  "Mobile App Engineering Lab: Flutter Widgets, Layout, and Theme",
+                            "source":  "Grade 10 • Unit 3 • Lesson 1",
+                            "domain":  "Programming",
+                            "gain":  "Students build the first visual layer of the mobile client using clear widget structure and consistent styling."
+                        },
+                        {
+                            "number":  2,
+                            "title":  "Mobile App Engineering Lab: Forms, Validation, and Feedback",
+                            "source":  "Grade 10 • Unit 3 • Lesson 2",
+                            "domain":  "Programming",
+                            "gain":  "Students create user-friendly forms that guide input and provide immediate feedback."
+                        },
+                        {
+                            "number":  3,
+                            "title":  "Mobile App Engineering Lab: Fetching API Data and Showing Lists",
+                            "source":  "Grade 10 • Unit 3 • Lesson 3",
+                            "domain":  "Programming",
+                            "gain":  "Students connect Flutter screens to the backend and display live event data from API responses."
+                        },
+                        {
+                            "number":  4,
+                            "title":  "Mobile App Engineering Lab: Navigation, Detail Screens, and State",
+                            "source":  "Grade 10 • Unit 3 • Lesson 4",
+                            "domain":  "Programming",
+                            "gain":  "Students organize multi-screen flows and manage the state that moves between them."
+                        },
+                        {
+                            "number":  5,
+                            "title":  "Responsible AI Audit Lab: Error Analysis by Slice",
+                            "source":  "Grade 10 • Unit 3 • Lesson 1",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Move beyond overall score to inspect where a model fails."
+                        },
+                        {
+                            "number":  6,
+                            "title":  "Responsible AI Audit Lab: Bias, Proxies \u0026 Fairness Risks",
+                            "source":  "Grade 10 • Unit 3 • Lesson 2",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Identify direct and indirect fairness risks in a workflow."
+                        },
+                        {
+                            "number":  7,
+                            "title":  "Responsible AI Audit Lab: Privacy, Consent \u0026 Safe Data Practice",
+                            "source":  "Grade 10 • Unit 3 • Lesson 3",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Identify what data should not be collected or retained for a task."
+                        },
+                        {
+                            "number":  8,
+                            "title":  "Responsible AI Audit Lab: Explainability \u0026 Human Oversight",
+                            "source":  "Grade 10 • Unit 3 • Lesson 4",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Turn model outputs into explanations that users can understand."
+                        },
+                        {
+                            "number":  9,
+                            "title":  "Resilience Architecture Lab: Encryption vs Hashing vs Backups (CIA Goals)",
+                            "source":  "Grade 10 • Unit 3 • Lesson 1",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Compare encryption, hashing, backups, and integrity checks and explain which protection goal each supports."
+                        },
+                        {
+                            "number":  10,
+                            "title":  "Resilience Architecture Lab: Choosing Controls: Data at Rest, In Transit \u0026 In Use",
+                            "source":  "Grade 10 • Unit 3 • Lesson 2",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Choose appropriate controls for data at rest, in transit, and in use within a scenario."
+                        },
+                        {
+                            "number":  11,
+                            "title":  "Resilience Architecture Lab: Backups \u0026 Recovery Checklists (Verification Matters)",
+                            "source":  "Grade 10 • Unit 3 • Lesson 3",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Create a recovery checklist that includes backup location, frequency, verification, and restore responsibility."
+                        },
+                        {
+                            "number":  12,
+                            "title":  "Resilience Architecture Lab: Network Segmentation Design \u0026 Basic Firewall Rules",
+                            "source":  "Grade 10 • Unit 3 • Lesson 4",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Design a segmented small network with user, server, and guest zones plus basic firewall rules."
+                        }
+                    ]
+    },
+    {
+        "level":  22,
+        "file":  "Eduverse_Applied_Schools_Level_22_Learning_Book.docx",
+        "subtitle":  "Programming  •  Artificial Intelligence  •  Cybersecurity",
+        "sequencePosition":  "Level 22 of 24",
+        "sourceBasis":  "Digital Minds source lessons from Grade 10",
+        "domainBalance":  "Programming 4 • Artificial Intelligence 4 • Cybersecurity 4",
+        "targetCapability":  "Operate at advanced school level by designing, evaluating, securing, documenting, and defending integrated technology systems.",
+        "curriculum":  {
+                           "ai":  "Monitor drift, define fallback modes, run a responsible-AI audit, launch an investigation, and document dataset choices.",
+                           "programming":  "Add local storage, offline behavior, mobile integration, role-based web workflows, and cross-client connectivity.",
+                           "cybersecurity":  "Harden remote access, validate resilience, protect repositories/secrets, and apply defensive input handling."
+                       },
+        "lessons":  [
+                        {
+                            "number":  1,
+                            "title":  "Full-Stack Integration Lab: Local Storage, Offline Drafts, and Sync",
+                            "source":  "Grade 10 • Unit 3 • Lesson 5",
+                            "domain":  "Programming",
+                            "gain":  "Students store useful data locally and evaluate the trade-offs between convenience and consistency."
+                        },
+                        {
+                            "number":  2,
+                            "title":  "Full-Stack Integration Lab: Mobile Client Mini Project",
+                            "source":  "Grade 10 • Unit 3 • Lesson 6",
+                            "domain":  "Programming",
+                            "gain":  "Students assemble the main mobile features into a working mini client for the Event Registration App."
+                        },
+                        {
+                            "number":  3,
+                            "title":  "Full-Stack Integration Lab: Admin and Participant Web Workflows",
+                            "source":  "Grade 10 • Unit 4 • Lesson 1",
+                            "domain":  "Programming",
+                            "gain":  "Students design the web side of the project so organizers and participants can complete their key tasks clearly."
+                        },
+                        {
+                            "number":  4,
+                            "title":  "Full-Stack Integration Lab: Connecting Web, API, and Mobile Features",
+                            "source":  "Grade 10 • Unit 4 • Lesson 2",
+                            "domain":  "Programming",
+                            "gain":  "Students integrate the shared backend with both clients and verify that the same core features work consistently."
+                        },
+                        {
+                            "number":  5,
+                            "title":  "Responsible AI Audit Lab: Monitoring, Drift \u0026 Fallback Modes",
+                            "source":  "Grade 10 • Unit 3 • Lesson 5",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Recognize signs that a model is changing behavior over time."
+                        },
+                        {
+                            "number":  6,
+                            "title":  "Responsible AI Audit Lab: Responsible AI Audit Lab",
+                            "source":  "Grade 10 • Unit 3 • Lesson 6",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Audit an existing workflow across metrics, fairness, privacy, explanation, and monitoring."
+                        },
+                        {
+                            "number":  7,
+                            "title":  "Responsible AI Audit Lab: Project Launch \u0026 Scope",
+                            "source":  "Grade 10 • Unit 4 • Lesson 1",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Select a teacher-approved sector theme and investigation question."
+                        },
+                        {
+                            "number":  8,
+                            "title":  "Responsible AI Audit Lab: Dataset Selection \u0026 Documentation",
+                            "source":  "Grade 10 • Unit 4 • Lesson 2",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Choose or prepare a teacher-approved dataset aligned to the project question."
+                        },
+                        {
+                            "number":  9,
+                            "title":  "Secure Development Lab: Hardening \u0026 Secure Remote Access",
+                            "source":  "Grade 10 • Unit 3 • Lesson 5",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain how segmentation, hardening, and secure remote access reduce attack paths."
+                        },
+                        {
+                            "number":  10,
+                            "title":  "Secure Development Lab: Resilience Validation Drill + Improvement Notes",
+                            "source":  "Grade 10 • Unit 3 • Lesson 6",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Test backup/restore readiness and validate network control logic using evidence."
+                        },
+                        {
+                            "number":  11,
+                            "title":  "Secure Development Lab: Secure Repos, Dependencies \u0026 Secrets (No More Leaked Keys)",
+                            "source":  "Grade 10 • Unit 4 • Lesson 1",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Explain secure configuration habits for repositories, dependencies, environment variables, and access keys."
+                        },
+                        {
+                            "number":  12,
+                            "title":  "Secure Development Lab: Input Validation \u0026 Safer Web Forms (Defensive Coding)",
+                            "source":  "Grade 10 • Unit 4 • Lesson 2",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Identify and fix common weaknesses in simple web forms, such as weak defaults and poor input checks."
+                        }
+                    ]
+    },
+    {
+        "level":  23,
+        "file":  "Eduverse_Applied_Schools_Level_23_Learning_Book.docx",
+        "subtitle":  "Programming  •  Artificial Intelligence  •  Cybersecurity",
+        "sequencePosition":  "Level 23 of 24",
+        "sourceBasis":  "Digital Minds source lessons from Grade 10",
+        "domainBalance":  "Programming 4 • Artificial Intelligence 4 • Cybersecurity 4",
+        "targetCapability":  "Operate at advanced school level by designing, evaluating, securing, documenting, and defending integrated technology systems.",
+        "curriculum":  {
+                           "ai":  "Build and revise models, evaluate bias, communicate findings to different audiences, and defend an evidence-based AI investigation.",
+                           "programming":  "Test an integrated system, debug using logs, prepare technical documentation, and deliver a professional product showcase.",
+                           "cybersecurity":  "Test secure behavior, review cloud/IAM baselines, build a risk/incident-readiness register, and prioritize remediation for leaders."
+                       },
+        "lessons":  [
+                        {
+                            "number":  1,
+                            "title":  "Software Delivery Lab: Integrated Testing Across the System",
+                            "source":  "Grade 10 • Unit 4 • Lesson 3",
+                            "domain":  "Programming",
+                            "gain":  "Students test complete user journeys instead of only testing one screen or one route at a time."
+                        },
+                        {
+                            "number":  2,
+                            "title":  "Software Delivery Lab: Debugging, Logging, and Improvement Cycles",
+                            "source":  "Grade 10 • Unit 4 • Lesson 4",
+                            "domain":  "Programming",
+                            "gain":  "Students use evidence from logs and tests to improve reliability across the full system."
+                        },
+                        {
+                            "number":  3,
+                            "title":  "Software Delivery Lab: Technical Documentation and Demo Readiness",
+                            "source":  "Grade 10 • Unit 4 • Lesson 5",
+                            "domain":  "Programming",
+                            "gain":  "Students prepare documentation that explains setup, features, testing evidence, and how to demonstrate the app…"
+                        },
+                        {
+                            "number":  4,
+                            "title":  "Software Delivery Lab: Product Showcase and Technical Reflection",
+                            "source":  "Grade 10 • Unit 4 • Lesson 6",
+                            "domain":  "Programming",
+                            "gain":  "Students present the completed Event Registration App, defend their design choices, and reflect on their growth…"
+                        },
+                        {
+                            "number":  5,
+                            "title":  "AI Investigation Studio: Baseline and Improved Model Build",
+                            "source":  "Grade 10 • Unit 4 • Lesson 3",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Implement at least one baseline and one improved modeling approach."
+                        },
+                        {
+                            "number":  6,
+                            "title":  "AI Investigation Studio: Evaluation, Bias Check \u0026 Revision",
+                            "source":  "Grade 10 • Unit 4 • Lesson 4",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Evaluate the current project using context-appropriate metrics."
+                        },
+                        {
+                            "number":  7,
+                            "title":  "AI Investigation Studio: Communicating to Different Audiences",
+                            "source":  "Grade 10 • Unit 4 • Lesson 5",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Transform technical findings into a clear stakeholder-facing product."
+                        },
+                        {
+                            "number":  8,
+                            "title":  "AI Investigation Studio: Showcase \u0026 Defense",
+                            "source":  "Grade 10 • Unit 4 • Lesson 6",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Present a complete applied investigation to peers or a small panel."
+                        },
+                        {
+                            "number":  9,
+                            "title":  "Cyber Governance Lab: Testing Secure Behavior: Inputs \u0026 Credentials",
+                            "source":  "Grade 10 • Unit 4 • Lesson 3",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Test whether a basic application follows safe handling of inputs and credentials."
+                        },
+                        {
+                            "number":  10,
+                            "title":  "Cyber Governance Lab: Cloud Baselines: Storage \u0026 IAM Misconfiguration Checks",
+                            "source":  "Grade 10 • Unit 4 • Lesson 4",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Identify and fix common weaknesses in cloud setups such as exposed storage and IAM mistakes."
+                        },
+                        {
+                            "number":  11,
+                            "title":  "Cyber Governance Lab: Risk Register \u0026 Incident Response Readiness",
+                            "source":  "Grade 10 • Unit 4 • Lesson 5",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Build a basic risk register with asset, threat, likelihood, impact, owner, and selected controls."
+                        },
+                        {
+                            "number":  12,
+                            "title":  "Cyber Governance Lab: Risk-Based Remediation Roadmap + Executive Summary Draft",
+                            "source":  "Grade 10 • Unit 4 • Lesson 6",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Distinguish between technical severity and business impact when prioritizing remediation."
+                        }
+                    ]
+    },
+    {
+        "level":  24,
+        "file":  "Eduverse_Applied_Schools_Level_24_Learning_Book.docx",
+        "subtitle":  "Programming  •  Artificial Intelligence  •  Cybersecurity",
+        "sequencePosition":  "Level 24 of 24",
+        "sourceBasis":  "Grade 10 advanced integration outcomes",
+        "domainBalance":  "Programming 4 • Artificial Intelligence 4 • Cybersecurity 4",
+        "targetCapability":  "Integrate advanced full-stack engineering, AI operations, and cyber resilience into production-readiness reviews, operational controls, and technical defense.",
+        "curriculum":  {
+                           "ai":  "Design model monitoring, governance, human escalation, and a trustworthy deployment-readiness decision.",
+                           "programming":  "Design a production-ready architecture, define observability and deployment controls, and defend an end-to-end release plan.",
+                           "cybersecurity":  "Threat-model the integrated platform, secure the delivery workflow, rehearse incident response, and prioritize remediation for leadership."
+                       },
+        "lessons":  [
+                        {
+                            "number":  1,
+                            "title":  "Production Architecture Lab: Release-Ready Full-Stack Design",
+                            "source":  "Advanced Integration Extension",
+                            "domain":  "Programming",
+                            "gain":  "Integrate web, API, database, mobile, authentication, storage, and role flows into one release-ready system…"
+                        },
+                        {
+                            "number":  2,
+                            "title":  "Reliability Engineering Lab: Observability, Health Checks \u0026 Error Signals",
+                            "source":  "Advanced Integration Extension",
+                            "domain":  "Programming",
+                            "gain":  "Design an observability approach using structured logs, health checks, error categories, and service-status signals…"
+                        },
+                        {
+                            "number":  3,
+                            "title":  "Deployment Controls Lab: Environments, Configuration \u0026 Secret Boundaries",
+                            "source":  "Advanced Integration Extension",
+                            "domain":  "Programming",
+                            "gain":  "Separate development, testing, and production configuration while defining safe environment-variable, secret, and…"
+                        },
+                        {
+                            "number":  4,
+                            "title":  "Platform Engineering Capstone: End-to-End Release \u0026 Technical Defense",
+                            "source":  "Advanced Integration Extension",
+                            "domain":  "Programming",
+                            "gain":  "Combine architecture, reliability, testing, deployment controls, and documentation into a professional end-to-end…"
+                        },
+                        {
+                            "number":  5,
+                            "title":  "AI Operations Lab: Monitoring Dashboard \u0026 Drift Signals",
+                            "source":  "Advanced Integration Extension",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Define operational model metrics, data-quality checks, drift indicators, alert thresholds, and review triggers for a…"
+                        },
+                        {
+                            "number":  6,
+                            "title":  "AI Governance Lab: Audit Trail, Versioning \u0026 Accountability",
+                            "source":  "Advanced Integration Extension",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Design an audit trail that records model version, data version, evaluation evidence, approvals, owners, and changes…"
+                        },
+                        {
+                            "number":  7,
+                            "title":  "Human Oversight Lab: Escalation, Fallback \u0026 Safe Shutdown Rules",
+                            "source":  "Advanced Integration Extension",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Create human-review, escalation, fallback, and safe-stop rules for uncertain, high-risk, or degraded AI outputs."
+                        },
+                        {
+                            "number":  8,
+                            "title":  "Trustworthy AI Capstone: Deployment Readiness Review \u0026 Defense",
+                            "source":  "Advanced Integration Extension",
+                            "domain":  "Artificial Intelligence",
+                            "gain":  "Synthesize performance, fairness, privacy, explainability, monitoring, and operational constraints into a defendable…"
+                        },
+                        {
+                            "number":  9,
+                            "title":  "Security Architecture Lab: Threat Model the Integrated Platform",
+                            "source":  "Advanced Integration Extension",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Map assets, trust boundaries, threat paths, likely impacts, and control points across the integrated web, API, data,…"
+                        },
+                        {
+                            "number":  10,
+                            "title":  "Secure Delivery Lab: Repository, Dependency \u0026 Secret Controls",
+                            "source":  "Advanced Integration Extension",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Design a secure delivery checklist covering repository access, dependencies, secrets, configuration, testing…"
+                        },
+                        {
+                            "number":  11,
+                            "title":  "Incident Readiness Lab: Tabletop Response, Recovery \u0026 Evidence Preservation",
+                            "source":  "Advanced Integration Extension",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Run a defensive tabletop workflow from detection through containment, communication, recovery, verification, and…"
+                        },
+                        {
+                            "number":  12,
+                            "title":  "Cyber Governance Capstone: Architecture Review \u0026 Executive Remediation Brief",
+                            "source":  "Advanced Integration Extension",
+                            "domain":  "Cybersecurity",
+                            "gain":  "Prioritize system risks using exposure, likelihood, impact, operational importance, ownership, target date, and…"
+                        }
+                    ]
+    }
+]
