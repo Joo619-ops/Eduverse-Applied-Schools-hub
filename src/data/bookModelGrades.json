@@ -2,14 +2,14 @@
   {
     "grade": 1,
     "stage": "Lower Primary (Grades 1–3)",
-    "subtitle": "Coding • Artificial Intelligence • Cybersecurity • Business",
+    "subtitle": "Coding • Artificial Intelligence • Cybersecurity",
     "tagline": "Explore. Create. Protect. Succeed.",
-    "overview": "Introduce young learners to everyday computers, keyboard and touchpad control, smart machine helpers, online privacy habits, and a creative first project pitch.",
+    "overview": "Introduce young learners to everyday computers, keyboard and touchpad control, smart machine helpers, online privacy habits, and a creative final tech showcase.",
     "tracks": {
       "coding": "Identify computers and daily digital tools while building early keyboard typing and touchpad navigation control.",
       "ai": "Explore virtual assistants and smart machines, talk with helpful bots, and test how robots follow ordered commands.",
       "cybersecurity": "Recognize private personal details that stay secret and learn when and how to ask a trusted adult for help online.",
-      "business": "Explore simple real-world ideas, solve everyday problems creatively, and present a final project showing everything learned."
+      "capstone": "Bring together foundational computer skills, smart helper commands, and safe online choices in a guided Week 11 showcase."
     },
     "lessons": [
       {
@@ -85,8 +85,8 @@
     ],
     "finalProject": {
       "week": "Week 11",
-      "title": "First Tech & Business Showcase",
-      "classWork": "Create and present a beginner project combining computer skills, a smart helper idea, and safe digital habits.",
+      "title": "Integrated Tech Final Project",
+      "classWork": "Create and present a beginner tech project combining computer controls, smart helper commands, and safe online habits.",
       "skills": ["Creativity", "Presentation"]
     },
     "studentGains": [
@@ -94,22 +94,22 @@
       "Logical sequencing & problem solving",
       "Safe & responsible online habits",
       "Curiosity about smart machines",
-      "Confidence in presenting ideas",
-      "Early entrepreneurial mindset"
+      "Confidence in presenting projects",
+      "Creative hands-on tech mindset"
     ],
     "parentsCorner": "Together, we build foundational digital confidence, safe online habits, and joyful creative thinking for young innovators."
   },
   {
     "grade": 2,
     "stage": "Lower Primary (Grades 1–3)",
-    "subtitle": "Coding • Artificial Intelligence • Cybersecurity • Business",
+    "subtitle": "Coding • Artificial Intelligence • Cybersecurity",
     "tagline": "Explore. Create. Protect. Succeed.",
-    "overview": "Transition from computer basics to software creation with Word and PowerPoint, explore how AI senses and learns rules, practice username and password safety, and pitch a visual showcase.",
+    "overview": "Transition from computer basics to software creation with Word and PowerPoint, explore how AI senses and learns rules, practice username and password safety, and present a visual tech project.",
     "tracks": {
       "coding": "Understand software tools and create formatted documents and slide presentations using Microsoft Word and PowerPoint.",
       "ai": "Discover how AI senses through cameras and microphones, learns from labeled examples, applies sorting rules, and fixes mistakes.",
       "cybersecurity": "Build safe anonymous usernames and learn practical rules to keep personal passwords secret and protected.",
-      "business": "Turn digital stories and slide presentations into clear creative ideas designed to help others and solve everyday problems."
+      "capstone": "Combine formatted Word/PowerPoint storytelling, AI decision rules, and safe account habits into a Week 11 tech showcase."
     },
     "lessons": [
       {
@@ -185,9 +185,9 @@
     ],
     "finalProject": {
       "week": "Week 11",
-      "title": "Smart Helper Presentation Pitch",
-      "classWork": "Create a PowerPoint showcase presenting a helpful tech idea, safe account habits, and clean document layout.",
-      "skills": ["Creativity", "Slide Pitching"]
+      "title": "Integrated Tech Final Project",
+      "classWork": "Build a PowerPoint showcase presenting smart AI sorting rules, clean document formatting, and safe login habits.",
+      "skills": ["Creativity", "Slide Demo"]
     },
     "studentGains": [
       "Confidence with productivity tools",
@@ -195,21 +195,21 @@
       "Strong username & password habits",
       "Creative slide storytelling skills",
       "Testing & fixing simple mistakes",
-      "Early entrepreneurial mindset"
+      "Hands-on digital creation skills"
     ],
     "parentsCorner": "Together, we guide students from using devices passively to creating real documents, smart rule ideas, and safe digital accounts."
   },
   {
     "grade": 3,
     "stage": "Lower Primary (Grades 1–3)",
-    "subtitle": "Coding • Artificial Intelligence • Cybersecurity • Business",
+    "subtitle": "Coding • Artificial Intelligence • Cybersecurity",
     "tagline": "Explore. Create. Protect. Succeed.",
-    "overview": "Build interactive animations and classic arcade games in Scratch, program conditional AI sorting logic, defend against phishing tricks and malware, and pitch an original game concept.",
+    "overview": "Build interactive animations and classic arcade games in Scratch, program conditional AI sorting logic, defend against phishing tricks and malware, and demo an original Scratch project.",
     "tracks": {
       "coding": "Master Scratch events, sprites, costumes, repeat loops, and movement controls by building a playable Pac-Man arcade game.",
       "ai": "Connect sound and vision sensing with labeled examples, sorting features, and if–then rules inside interactive AI logic activities.",
       "cybersecurity": "Recognize phishing tricks used to steal information and identify warning signs of harmful malware on devices.",
-      "business": "Turn interactive game builds into engaging user experiences with clear goals, scoring value, and confident presentation."
+      "capstone": "Test, debug, and present a playable Scratch game enriched with conditional logic and digital safety awareness."
     },
     "lessons": [
       {
@@ -285,31 +285,31 @@
     ],
     "finalProject": {
       "week": "Week 11",
-      "title": "Arcade Game & Smart Pitch",
-      "classWork": "Complete your interactive Scratch game, test win/score rules with classmates, and present the design value.",
-      "skills": ["Game Design", "Project Pitching"]
+      "title": "Integrated Tech Final Project",
+      "classWork": "Complete your interactive Scratch arcade build, debug score/win logic with classmates, and demonstrate how it works.",
+      "skills": ["Game Design", "Project Demo"]
     },
     "studentGains": [
       "Interactive game coding in Scratch",
       "Feature-based AI logic thinking",
       "Spotting phishing & malware clues",
       "Debugging & testing block scripts",
-      "Creative product presentation skills",
-      "Entrepreneurial problem solving"
+      "Clear technical demo skills",
+      "Creative computational thinking"
     ],
     "parentsCorner": "Students move from playing games to engineering their own playable arcade experiences with real logic, AI rules, and digital defense."
   },
   {
     "grade": 4,
     "stage": "Upper Primary (Grades 4–6)",
-    "subtitle": "Coding • Artificial Intelligence • Cybersecurity • Business",
+    "subtitle": "Coding • Artificial Intelligence • Cybersecurity",
     "tagline": "Explore. Create. Protect. Succeed.",
-    "overview": "Make the exciting leap into text-based Python coding, explore rule-based AI and data quality, protect device health and passwords, and design a practical tech-powered business concept.",
+    "overview": "Make the exciting leap into text-based Python coding, explore rule-based AI and data quality, protect device health and passwords, and build a practical Python & AI mini-system.",
     "tracks": {
       "coding": "Transition into text-based Python programming by writing outputs, storing variables, and making smart conditional branches.",
       "ai": "Investigate multi-input AI sensing, rule-based decision paths, data quality, and how biased or noisy data creates errors.",
       "cybersecurity": "Audit device health across storage and updates and simulate how attackers crack weak passwords so defenses stay strong.",
-      "business": "Combine Python scripts, clean AI logic, and safe digital practices into a simple value-creating tech business proposal."
+      "capstone": "Combine Python scripts, clean AI decision rules, and strong password/device checks into a Week 11 integrated tech build."
     },
     "lessons": [
       {
@@ -385,31 +385,31 @@
     ],
     "finalProject": {
       "week": "Week 11",
-      "title": "Tech-Enabled Business Pitch",
-      "classWork": "Design a simple business idea solving a school or home problem using Python, smart data, and security.",
-      "skills": ["Solution Design", "Idea Pitching"]
+      "title": "Integrated Tech Final Project",
+      "classWork": "Design and test a complete Python interactive helper that checks inputs cleanly and enforces strong password safety.",
+      "skills": ["Python Integration", "Tech Demo"]
     },
     "studentGains": [
       "Real text-based Python foundations",
       "Rule-based AI & clean data mindset",
       "Device health & password defense",
       "Systematic debugging & testing",
-      "Confident idea pitching skills",
-      "Entrepreneurial problem framing"
+      "Confidence presenting code logic",
+      "Structured problem framing"
     ],
     "parentsCorner": "At Grade 4, students write real Python code and learn both how data powers AI and how strong digital hygiene keeps devices safe."
   },
   {
     "grade": 5,
     "stage": "Upper Primary (Grades 4–6)",
-    "subtitle": "Coding • Artificial Intelligence • Cybersecurity • Business",
+    "subtitle": "Coding • Artificial Intelligence • Cybersecurity",
     "tagline": "Explore. Create. Protect. Succeed.",
-    "overview": "Level up Python skills with lists and reusable functions, simulate adaptive AI feedback loops, expose social-engineering traps, and showcase a four-track entrepreneurial build.",
+    "overview": "Level up Python skills with lists and reusable functions, simulate adaptive AI feedback loops, expose social-engineering traps, and build a modular interactive Python & AI capstone.",
     "tracks": {
       "coding": "Organize collections of data in Python lists, update list items dynamically, and build modular reusable functions.",
       "ai": "Combine multi-input text sensing with elif decision chains, interactive guessing quizzes, and loop-based feedback.",
       "cybersecurity": "Analyze how scammers exploit fear and curiosity via phishing and detect fake profiles and impersonation traps.",
-      "business": "Package modular code, intelligent interaction, and user-trust safeguards into an entrepreneurial mini-venture pitch."
+      "capstone": "Assemble modular Python functions, adaptive feedback-driven AI logic, and user safety checks into a unified Week 11 build."
     },
     "lessons": [
       {
@@ -485,31 +485,31 @@
     ],
     "finalProject": {
       "week": "Week 11",
-      "title": "Integrated Python & AI Venture",
-      "classWork": "Showcase a smart Python list app integrating feedback-driven AI logic, user safety checks, and pitch slides.",
-      "skills": ["Problem Solving", "Venture Pitch"]
+      "title": "Integrated Tech Final Project",
+      "classWork": "Showcase a modular Python list-and-function application featuring adaptive AI feedback loops and scam-check logic.",
+      "skills": ["Problem Solving", "Technical Demo"]
     },
     "studentGains": [
       "Modular Python lists & functions",
       "Iterative AI feedback thinking",
       "Defense against social engineering",
       "Structured multi-branch decision code",
-      "Confident demo & pitch storytelling",
-      "Entrepreneurial creation mindset"
+      "Confident live code walk-throughs",
+      "Clean software design habits"
     ],
     "parentsCorner": "Students connect modular coding with adaptive AI logic and learn to think critically against online scams and impersonation."
   },
   {
     "grade": 6,
     "stage": "Upper Primary (Grades 4–6)",
-    "subtitle": "Coding • Artificial Intelligence • Cybersecurity • Business",
+    "subtitle": "Coding • Artificial Intelligence • Cybersecurity",
     "tagline": "Explore. Create. Protect. Succeed.",
-    "overview": "Master structured Python dictionaries, parameterized functions, and nested logic; evaluate AI accuracy and confidence scores; upgrade personal risk rules; and pitch a smart product.",
+    "overview": "Master structured Python dictionaries, parameterized functions, and nested logic; evaluate AI accuracy and confidence scores; upgrade personal risk rules; and build a data-driven app.",
     "tracks": {
       "coding": "Combine Python dictionaries, parameterized functions, and nested conditional checks to build structured applications.",
       "ai": "Separate training vs. testing data, build feature matrices, measure classifier accuracy, and interpret confidence levels.",
       "cybersecurity": "Analyze cyber threats and vulnerabilities, evaluate daily risks, and upgrade personal security rules across devices.",
-      "business": "Transform structured software, measurable AI predictions, and digital risk controls into an executive mini-product pitch."
+      "capstone": "Build a dictionary-powered Python application incorporating measurable AI confidence scoring and personal cyber safeguards."
     },
     "lessons": [
       {
@@ -585,31 +585,31 @@
     ],
     "finalProject": {
       "week": "Week 11",
-      "title": "Smart Product & Risk Pitch",
-      "classWork": "Design and present a dictionary-powered app with measurable confidence scores and built-in user safety.",
-      "skills": ["Product Integration", "Executive Pitch"]
+      "title": "Integrated Tech Final Project",
+      "classWork": "Design and present a dictionary-powered Python app with measurable accuracy/confidence checks and cyber safety rules.",
+      "skills": ["App Integration", "Technical Presentation"]
     },
     "studentGains": [
       "Structured Python data architectures",
       "Quantitative AI accuracy testing",
       "Proactive personal risk assessment",
       "Multi-condition problem solving",
-      "Clear evidence-based presentations",
-      "Entrepreneurial product mindset"
+      "Evidence-based project demos",
+      "End-to-end app integration"
     ],
     "parentsCorner": "Upper Primary finishes strong: students evaluate AI with real metrics, organize complex data, and think responsibly about online risk."
   },
   {
     "grade": 7,
     "stage": "Middle School (Grades 7–9)",
-    "subtitle": "Coding • Artificial Intelligence • Cybersecurity • Business",
+    "subtitle": "Coding • Artificial Intelligence • Cybersecurity",
     "tagline": "Explore. Create. Protect. Succeed.",
-    "overview": "Handle persistent files and CSV tables in Python for web backends, train supervised and unsupervised ML models, secure wireless networks and physical workspaces, and build a file-based solution.",
+    "overview": "Handle persistent files and CSV tables in Python for web backends, train supervised and unsupervised ML models, secure wireless networks and physical workspaces, and build a file-based analyzer.",
     "tracks": {
       "coding": "Master Python web foundations, persistent text file I/O, structured CSV data processing, and build a Student Grade Tracker.",
       "ai": "Compare supervised vs. unsupervised learning in Python using labeled splits, K-Means clustering, and feature refinement.",
       "cybersecurity": "Evaluate wireless encryption (WPA2/WPA3) on public Wi-Fi and implement practical physical access security controls.",
-      "business": "Turn persistent Python data pipelines and machine-learning insights into an entrepreneurial analytical web tool pitch."
+      "capstone": "Build an integrated Python CSV/file data analyzer enriched with Machine Learning clustering or predictions and security hygiene."
     },
     "lessons": [
       {
@@ -685,31 +685,31 @@
     ],
     "finalProject": {
       "week": "Week 11",
-      "title": "Data-Driven Analytics Venture",
-      "classWork": "Architect a Python CSV analyzer enriched with ML insights and pitch its real-world value for schools or teams.",
-      "skills": ["System Integration", "Solution Pitch"]
+      "title": "Integrated Tech Final Project",
+      "classWork": "Architect a Python file-based/CSV web analyzer combining clean data parsing, supervised/K-Means insights, and safe usage checks.",
+      "skills": ["System Integration", "Technical Demo"]
     },
     "studentGains": [
       "Persistent file & CSV engineering",
       "Hands-on Python Machine Learning",
       "Wireless & physical cyber defense",
       "Supervised vs. clustering reasoning",
-      "Professional technical presentations",
-      "Entrepreneurial solution design"
+      "Structured technical presentations",
+      "Real-world problem solving"
     ],
     "parentsCorner": "In Middle School, students transition to authentic data science with Pandas/CSV files and evaluate real-world ML and network defenses."
   },
   {
     "grade": 8,
     "stage": "Middle School (Grades 7–9)",
-    "subtitle": "Coding • Artificial Intelligence • Cybersecurity • Business",
+    "subtitle": "Coding • Artificial Intelligence • Cybersecurity",
     "tagline": "Explore. Create. Protect. Succeed.",
-    "overview": "Architect database-backed Node.js/TypeScript APIs with MySQL and Prisma, compare and tune ML algorithms using confusion matrices and precision–recall, automate Linux security logs, and pitch a full-stack system.",
+    "overview": "Architect database-backed Node.js/TypeScript APIs with MySQL and Prisma, compare and tune ML algorithms using confusion matrices and precision–recall, automate Linux security logs, and build a full-stack capstone.",
     "tracks": {
       "coding": "Design MySQL database schemas with Prisma and build working Node.js/TypeScript Express backends supporting full CRUD APIs.",
       "ai": "Compare Decision Tree vs. k-NN classifiers, analyze confusion matrices and precision–recall, and tune hyperparameters.",
       "cybersecurity": "Automate Linux operating-system checks with Bash scripts and build log analysis tools to catch repeated failed logins.",
-      "business": "Integrate production-style backend APIs, tuned ML pipelines, and automated Linux monitoring into an entrepreneurial venture pitch."
+      "capstone": "Integrate a MySQL/Node.js CRUD backend, tuned ML evaluation pipeline, and automated Linux log checks into one Week 11 system."
     },
     "lessons": [
       {
@@ -785,31 +785,31 @@
     ],
     "finalProject": {
       "week": "Week 11",
-      "title": "Full-Stack AI & Security Pitch",
-      "classWork": "Present an integrated MySQL/Node.js service paired with tuned ML metrics, log safeguards, and a business roadmap.",
-      "skills": ["System Integration", "Startup Pitch"]
+      "title": "Integrated Tech Final Project",
+      "classWork": "Demonstrate an integrated MySQL/Node.js CRUD service paired with tuned ML evaluation metrics and automated Linux log monitoring.",
+      "skills": ["System Integration", "Architecture Demo"]
     },
     "studentGains": [
       "Production Node.js, Prisma & MySQL",
       "Deep ML evaluation beyond accuracy",
       "Linux Bash security automation",
       "Structured API & schema architecture",
-      "Data-backed executive pitching",
-      "Entrepreneurial technical leadership"
+      "Metric-backed technical defense",
+      "Full-stack engineering discipline"
     ],
     "parentsCorner": "Grade 8 mirrors real industry engineering workflows: typed backend APIs, Prisma databases, quantitative ML tuning, and Linux log defense."
   },
   {
     "grade": 9,
     "stage": "Middle School (Grades 7–9)",
-    "subtitle": "Coding • Artificial Intelligence • Cybersecurity • Business",
+    "subtitle": "Coding • Artificial Intelligence • Cybersecurity",
     "tagline": "Explore. Create. Protect. Succeed.",
-    "overview": "Engineer clean Object-Oriented applications from UML blueprints, build leak-free scikit-learn ML pipelines evaluated via ROC/PR curves, quantify cyber risks and threats, and deliver a strategic capstone.",
+    "overview": "Engineer clean Object-Oriented applications from UML blueprints, build leak-free scikit-learn ML pipelines evaluated via ROC/PR curves, quantify cyber risks and threats, and deliver a comprehensive technical capstone.",
     "tracks": {
       "coding": "Master Object-Oriented Programming from UML design through classes, constructors, methods, encapsulation, and CLI I/O.",
       "ai": "Prevent data leakage with scikit-learn Pipelines, benchmark models via cross-validation and ROC/PR curves, and tune ensembles.",
-      "cybersecurity": "Analyze how asset exposure, threat actors, and system vulnerabilities combine to form quantifiable organizational cyber risk.",
-      "business": "Synthesize OOP architecture, validated ensemble ML, and formal cyber risk governance into a strategic business capstone."
+      "cybersecurity": "Analyze how asset exposure, threat actors, and system vulnerabilities combine to form quantifiable cyber risk.",
+      "capstone": "Synthesize OOP system architecture, validated ensemble ML pipelines, and formal cyber risk assessment into a unified capstone."
     },
     "lessons": [
       {
@@ -872,7 +872,7 @@
         "week": "Week 9",
         "track": "CS",
         "title": "Cyber Risk Foundations",
-        "classWork": "Model how asset value, likelihood, and business impact interact in cybersecurity risk.",
+        "classWork": "Model how asset value, likelihood, and operational impact interact in cybersecurity risk.",
         "skills": ["Risk Modeling", "Impact Analysis"]
       },
       {
@@ -885,17 +885,17 @@
     ],
     "finalProject": {
       "week": "Week 11",
-      "title": "Enterprise Architecture & Risk Capstone",
-      "classWork": "Present a UML-designed OOP platform backed by validated ensemble ML and formal cyber risk mitigation strategy.",
-      "skills": ["Strategic Thinking", "Executive Pitch"]
+      "title": "Integrated Tech Final Project",
+      "classWork": "Present a UML-designed OOP platform backed by validated ensemble ML pipelines and formal cyber risk mitigation controls.",
+      "skills": ["System Architecture", "Capstone Defense"]
     },
     "studentGains": [
       "UML-to-code OOP architecture",
       "Leak-free Pipelines & Ensemble ML",
       "Formal cyber risk & threat analysis",
       "Statistical ROC/PR validation rigor",
-      "High-stakes technical presentation",
-      "Strategic entrepreneurial leadership"
+      "High-stakes technical defense",
+      "Systems-level engineering readiness"
     ],
     "parentsCorner": "Completing Grade 9, students graduate ready for high-school engineering with OOP blueprints, rigorous ML pipelines, and enterprise risk thinking."
   }

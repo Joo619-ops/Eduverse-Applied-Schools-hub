@@ -562,7 +562,7 @@ export interface BookGrade {
     coding: string;
     ai: string;
     cybersecurity: string;
-    business: string;
+    capstone: string;
   };
   lessons: BookWeekLesson[];
   finalProject: {
@@ -613,7 +613,7 @@ export const bookStages: BookStage[] = [
     maxGrade: 6,
     pdfUrl: '/docs/book-model/Stage_2_Upper_Primary_Grades_04_to_06.pdf',
     description:
-      'Scratch & visual coding, AI classification, digital citizenship & privacy protection, plus applied mini-venture capstones.',
+      'Scratch & visual coding, AI classification, digital citizenship & privacy protection, plus applied tech capstones.',
   },
   {
     id: 'book-stage-3',
@@ -624,7 +624,7 @@ export const bookStages: BookStage[] = [
     maxGrade: 9,
     pdfUrl: '/docs/book-model/Stage_3_Middle_School_Grades_07_to_09.pdf',
     description:
-      'Python & software architecture, practical machine learning & NLP, network defense, and business capstone pitching.',
+      'Python & software architecture, practical machine learning & NLP, network defense, and integrated tech capstones.',
   },
 ];
 

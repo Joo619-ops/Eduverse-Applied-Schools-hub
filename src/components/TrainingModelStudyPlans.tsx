@@ -7,7 +7,7 @@ import {
   Code2,
   Brain,
   ShieldCheck,
-  Briefcase,
+  Rocket,
   X,
   FileText,
   ListChecks,
@@ -69,8 +69,8 @@ export default function TrainingModelStudyPlans() {
       .filter((g) => g.stageId === stage.id)
       .sort((a, b) => a.grade - b.grade);
     const pages: FlipbookPage[] = grades.flatMap((g) => [
-      { image: g.p1Image, label: `Grade ${g.grade} · Overview & 4 Tracks` },
-      { image: g.p2Image, label: `Grade ${g.grade} · 11-Week Plan & Parents' Corner` },
+      { image: g.p1Image, label: `Grade ${g.grade} · Overview & 3 Tech Tracks` },
+      { image: g.p2Image, label: `Grade ${g.grade} · 11-Week Term & Parents' Corner` },
     ]);
     setModalState({ kind: 'book-stage', stage, pages });
     setModalView('flipbook');
@@ -110,13 +110,13 @@ export default function TrainingModelStudyPlans() {
           >
             <div className="inline-flex items-center gap-2 rounded-full border border-[#6843E6]/20 bg-[#6843E6]/5 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-[#6843E6]">
               <Layers size={14} />
-              Academic Study Plans · Book &amp; Training Models
+              Academic Study Plans · Tech Book &amp; Training Models
             </div>
             <h2 className="mt-4 font-heading text-3xl font-bold tracking-tight text-[#0F172A] sm:text-4xl">
               Complete Term &amp; Intensive Study Plans
             </h2>
             <p className="mt-3 text-base leading-relaxed text-[#64748B]">
-              Switch between our 11-Week Schoolbook Curriculum (Grades 1–9) and our 24-Level
+              Switch between our 11-Week Tech Book Curriculum (Grades 1–9) and our 24-Level
               Applied Intensive Track—complete with interactive 3D flipbooks and downloadable PDFs.
             </p>
           </motion.div>
@@ -166,14 +166,14 @@ export default function TrainingModelStudyPlans() {
                 </span>
                 <div>
                   <div className="font-heading text-base font-bold sm:text-lg">
-                    Book Model
+                    Tech Book Model
                   </div>
                   <div
                     className={`text-xs font-semibold ${
                       activeModel === 'book' ? 'text-[#C29FFA]' : 'text-[#6843E6]'
                     }`}
                   >
-                    Grades 1–9 • School Term 11 Weeks
+                    Grades 1–9 • 11-Week Term
                   </div>
                 </div>
               </div>
@@ -192,8 +192,8 @@ export default function TrainingModelStudyPlans() {
                 activeModel === 'book' ? 'text-slate-200' : 'text-[#64748B]'
               }`}
             >
-              Integrated schoolbook curriculum covering 4 tracks (Coding • AI • Cybersecurity •
-              Business Capstone) with weekly plans and Parents&apos; Corner.
+              Schoolbook curriculum synced with the academic term (11 weeks: 4 Coding + 4 AI + 2
+              Cybersecurity + 1 Final Tech Capstone Project + Parents&apos; Corner).
             </p>
           </button>
 
@@ -245,8 +245,8 @@ export default function TrainingModelStudyPlans() {
                 activeModel === 'training' ? 'text-slate-200' : 'text-[#64748B]'
               }`}
             >
-              Intensive hands-on training across 3 deep technical tracks (Programming • AI •
-              Cybersecurity), extending all the way through High School (Grade 10+).
+              Progressive intensive applied program (12 lessons per level: 4 Programming + 4 AI +
+              4 Cybersecurity) extending through High School (Grade 10+).
             </p>
           </button>
         </div>
@@ -350,11 +350,11 @@ export default function TrainingModelStudyPlans() {
                       </div>
                     </button>
 
-                    {/* Card Body: 4 Integrated Tracks */}
+                    {/* Card Body: 3 Tech Tracks + Week 11 Capstone */}
                     <div className="p-5">
                       <div className="flex items-center justify-between text-[11px] font-semibold text-slate-400">
                         <span>{gradeItem.stage}</span>
-                        <span>4 Integrated Tracks</span>
+                        <span>3 Tech Tracks + Capstone</span>
                       </div>
 
                       <div className="mt-3.5 space-y-2 text-xs leading-relaxed">
@@ -385,12 +385,12 @@ export default function TrainingModelStudyPlans() {
                           </p>
                         </div>
                         <div className="flex items-start gap-2">
-                          <Briefcase size={14} className="mt-0.5 shrink-0 text-amber-600" />
+                          <Rocket size={14} className="mt-0.5 shrink-0 text-[#2C1B54]" />
                           <p className="text-slate-600 line-clamp-2">
                             <span className="font-semibold text-[#0F172A]">
-                              Business Capstone:{' '}
+                              Week 11 Capstone:{' '}
                             </span>
-                            {gradeItem.tracks.business}
+                            {gradeItem.tracks.capstone}
                           </p>
                         </div>
                       </div>
@@ -796,7 +796,7 @@ export default function TrainingModelStudyPlans() {
                     pages={[
                       {
                         image: modalState.grade.p1Image,
-                        label: `Grade ${modalState.grade.grade} · Page 1 (Overview & 4 Tracks)`,
+                        label: `Grade ${modalState.grade.grade} · Page 1 (Overview & 3 Tech Tracks)`,
                       },
                       {
                         image: modalState.grade.p2Image,
@@ -858,7 +858,7 @@ export default function TrainingModelStudyPlans() {
                             {modalState.grade.finalProject.week} · Final Capstone
                           </span>
                           <span className="text-[11px] font-semibold text-[#2C1B54]">
-                            Business &amp; Integration Showcase
+                            Integrated Tech Capstone Showcase
                           </span>
                         </div>
                         <h4 className="mt-2 text-sm font-bold text-[#0F172A]">
