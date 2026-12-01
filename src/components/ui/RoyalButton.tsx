@@ -15,6 +15,7 @@ interface RoyalButtonProps {
   className?: string;
   target?: string;
   rel?: string;
+  download?: boolean | string;
   size?: 'sm' | 'md' | 'lg';
 }
 
@@ -26,6 +27,7 @@ export default function RoyalButton({
   className = '',
   target,
   rel,
+  download,
   size = 'md',
 }: RoyalButtonProps) {
   const ref = useRef<HTMLButtonElement & HTMLAnchorElement>(null);
@@ -103,6 +105,7 @@ export default function RoyalButton({
       href={href}
       target={target}
       rel={rel}
+      download={download}
       onClick={handleClick}
       onMouseMove={handleMouseMove}
       onMouseEnter={handleMouseEnter}

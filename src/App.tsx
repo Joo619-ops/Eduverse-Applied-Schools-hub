@@ -4,6 +4,7 @@ import CurriculumHub from './components/CurriculumHub';
 import StudentProjects from './components/StudentProjects';
 import Certifications from './components/Certifications';
 import TrustAccreditation from './components/TrustAccreditation';
+import LmsWalkthrough from './components/LmsWalkthrough';
 import OperationalModel from './components/OperationalModel';
 import PilotCTA from './components/PilotCTA';
 import Footer from './components/Footer';
@@ -22,6 +23,7 @@ export default function App() {
         <StudentProjects />
         <Certifications />
         <TrustAccreditation />
+        <LmsWalkthrough />
         <OperationalModel />
         <PilotCTA />
       </main>

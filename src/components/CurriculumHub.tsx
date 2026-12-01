@@ -1,10 +1,11 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ChevronDown, ArrowUpRight } from 'lucide-react';
+import { ChevronDown, ArrowUpRight, BookOpen, ExternalLink, FileText } from 'lucide-react';
 import type { Track } from '../data/hubData';
 import { tracks } from '../data/hubData';
-import PhaseModal from './PhaseModal';
+import PhaseModal, { type ModalTab } from './PhaseModal';
 import MagicCard from './ui/MagicCard';
+import RoyalButton from './ui/RoyalButton';
 
 const trackIconMap: Record<string, string> = {
   business: '/images/track-business.webp',
@@ -47,6 +48,7 @@ export default function CurriculumHub() {
   const [modalData, setModalData] = useState<{
     track: Track;
     phaseIdx: number;
+    initialTab?: ModalTab;
   } | null>(null);
 
   const toggleTrack = (id: string) =>
@@ -157,7 +159,7 @@ export default function CurriculumHub() {
                             variants={phaseItemVariants}
                             whileHover={{ y: -2, transition: { duration: 0.15 } }}
                             whileTap={{ scale: 0.98 }}
-                            onClick={() => setModalData({ track, phaseIdx: pi })}
+                            onClick={() => setModalData({ track, phaseIdx: pi, initialTab: 'roadmap' })}
                             className="group flex flex-col items-start rounded-xl border border-slate-200/80 bg-white p-3.5 text-left shadow-sm transition-all hover:border-slate-300 hover:shadow"
                           >
                             <div className="flex w-full items-center justify-between">
@@ -174,6 +176,34 @@ export default function CurriculumHub() {
                             </span>
                           </motion.button>
                         ))}
+
+                        {track.scopeAndSequenceUrl && (
+                          <motion.button
+                            variants={phaseItemVariants}
+                            whileHover={{ y: -2, transition: { duration: 0.15 } }}
+                            whileTap={{ scale: 0.99 }}
+                            onClick={() => setModalData({ track, phaseIdx: 0, initialTab: 'scope' })}
+                            className="group col-span-2 flex items-center justify-between rounded-xl border border-[#2C1B54]/20 bg-white px-4 py-3 text-left shadow-sm transition-all hover:border-[#2C1B54]/45 hover:bg-[#2C1B54]/[0.02] hover:shadow"
+                          >
+                            <div className="flex items-center gap-2.5">
+                              <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-[#2C1B54]/10 text-[#2C1B54]">
+                                <FileText size={14} />
+                              </span>
+                              <div>
+                                <span className="block text-xs font-semibold text-[#0F172A]">
+                                  Official Scope &amp; Sequence ({track.id === 'business' ? 'KG3 – Grade 12' : 'Grade 1 – Grade 9'})
+                                </span>
+                                <span className="block text-[11px] text-[#64748B]">
+                                  Unit-by-unit academic syllabus &amp; progression PDF
+                                </span>
+                              </div>
+                            </div>
+                            <ArrowUpRight
+                              size={14}
+                              className="text-slate-400 transition-colors group-hover:text-[#2C1B54]"
+                            />
+                          </motion.button>
+                        )}
                       </motion.div>
                     </motion.div>
                   )}
@@ -183,6 +213,57 @@ export default function CurriculumHub() {
           })}
         </div>
 
+        {/* ── Digital Minds Publishing: Complete KG3–G12 Schoolbooks Library Banner ── */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.5, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
+          className="mt-10 flex flex-col justify-between gap-6 rounded-2xl border border-slate-200/80 bg-white p-6 shadow-sm sm:flex-row sm:items-center sm:p-7"
+        >
+          <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
+            <div className="flex h-12 shrink-0 items-center justify-center rounded-xl border border-slate-100 bg-[#F7F9FC] px-4">
+              <img
+                src="/images/digital-minds-logo.png"
+                alt="Digital Minds Publishing"
+                className="h-7 w-auto object-contain"
+              />
+            </div>
+            <div>
+              <div className="flex items-center gap-2">
+                <span className="font-mono text-[10px] font-semibold uppercase tracking-widest text-[#2C1B54]">
+                  Official Publishing Arm
+                </span>
+                <span className="h-1 w-1 rounded-full bg-slate-300" />
+                <span className="font-mono text-[10px] text-slate-400">
+                  KG3 – Grade 12
+                </span>
+              </div>
+              <h3 className="mt-0.5 font-heading text-base font-bold tracking-tight text-[#0F172A] sm:text-lg">
+                Explore the Complete Schoolbooks &amp; Literature Library
+              </h3>
+              <p className="mt-1 text-xs leading-relaxed text-[#64748B]">
+                Preview full student textbooks, workbooks, and grade-by-grade editions across all four tracks on Digital Minds Publishing.
+              </p>
+            </div>
+          </div>
+
+          <div className="shrink-0">
+            <RoyalButton
+              href="https://digitalminds-publishing.com/en/schoolbooks/"
+              target="_blank"
+              rel="noopener noreferrer"
+              variant="primary"
+              size="md"
+              className="w-full sm:w-auto"
+            >
+              <BookOpen size={15} />
+              <span>Browse Full Books Catalog</span>
+              <ExternalLink size={13} />
+            </RoyalButton>
+          </div>
+        </motion.div>
+
       </div>
 
       {/* Cinematic Interactive Modal */}
@@ -191,6 +272,7 @@ export default function CurriculumHub() {
           <PhaseModal
             track={modalData.track}
             phaseIdx={modalData.phaseIdx}
+            initialTab={modalData.initialTab}
             onClose={() => setModalData(null)}
           />
         )}

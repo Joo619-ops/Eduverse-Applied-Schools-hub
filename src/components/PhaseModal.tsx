@@ -5,6 +5,8 @@ import {
   MapPin,
   Play,
   BookOpen,
+  FileText,
+  Download,
   ZoomIn,
   ZoomOut,
   ChevronLeft,
@@ -14,19 +16,22 @@ import {
 import type { Track } from '../data/hubData';
 import RoyalButton from './ui/RoyalButton';
 
+export type ModalTab = 'roadmap' | 'video' | 'book' | 'scope';
+
 interface Props {
   track: Track;
   phaseIdx: number;
+  initialTab?: ModalTab;
   onClose: () => void;
 }
 
 type ViewMode = 'academic' | 'parents';
-type Tab = 'roadmap' | 'video' | 'book';
 
-const tabs: { key: Tab; label: string; icon: React.FC<{ size?: number; className?: string }> }[] = [
+const baseTabs: { key: ModalTab; label: string; icon: React.FC<{ size?: number; className?: string }> }[] = [
   { key: 'roadmap', label: 'Curriculum Roadmap', icon: MapPin },
   { key: 'video',   label: 'Intro Video',         icon: Play },
   { key: 'book',    label: 'Book Sample',          icon: BookOpen },
+  { key: 'scope',   label: 'Scope & Sequence',     icon: FileText },
 ];
 
 function formatVideoUrl(url: string) {
@@ -36,11 +41,16 @@ function formatVideoUrl(url: string) {
   return m ? `https://www.youtube.com/embed/${m[1]}` : url;
 }
 
-export default function PhaseModal({ track, phaseIdx, onClose }: Props) {
+export default function PhaseModal({ track, phaseIdx, initialTab = 'roadmap', onClose }: Props) {
   const [view, setView] = useState<ViewMode>('academic');
-  const [tab, setTab] = useState<Tab>('roadmap');
+  const [tab, setTab] = useState<ModalTab>(initialTab);
   const [zoom, setZoom] = useState(1);
+  const [selectedBookIndex, setSelectedBookIndex] = useState(0);
   const [currentPhaseIdx, setCurrentPhaseIdx] = useState(phaseIdx);
+
+  const tabs = track.scopeAndSequenceUrl
+    ? baseTabs
+    : baseTabs.filter((t) => t.key !== 'scope');
 
   const phase = track.phases[currentPhaseIdx];
   const content = phase.content;
@@ -49,11 +59,13 @@ export default function PhaseModal({ track, phaseIdx, onClose }: Props) {
   const prevPhase = useCallback(() => {
     setCurrentPhaseIdx((p) => Math.max(0, p - 1));
     setZoom(1);
+    setSelectedBookIndex(0);
   }, []);
 
   const nextPhase = useCallback(() => {
     setCurrentPhaseIdx((p) => Math.min(track.phases.length - 1, p + 1));
     setZoom(1);
+    setSelectedBookIndex(0);
   }, [track.phases.length]);
 
   return (
@@ -161,7 +173,7 @@ export default function PhaseModal({ track, phaseIdx, onClose }: Props) {
         </div>
 
         {/* Content Tabs with Fluid Shared-Layout Glide (layoutId) */}
-        <div className="flex border-b border-slate-100 px-6">
+        <div className="flex overflow-x-auto border-b border-slate-100 px-4 sm:px-6">
           {tabs.map((t) => {
             const isActive = tab === t.key;
             return (
@@ -171,7 +183,7 @@ export default function PhaseModal({ track, phaseIdx, onClose }: Props) {
                   setTab(t.key);
                   setZoom(1);
                 }}
-                className={`relative flex items-center gap-2 px-4 py-3 text-xs font-semibold tracking-tight transition-colors ${
+                className={`relative flex shrink-0 whitespace-nowrap items-center gap-2 px-3.5 sm:px-4 py-3 text-xs font-semibold tracking-tight transition-colors ${
                   isActive
                     ? 'text-[#2C1B54]'
                     : 'text-slate-400 hover:text-slate-700'
@@ -234,28 +246,124 @@ export default function PhaseModal({ track, phaseIdx, onClose }: Props) {
             </div>
           )}
 
-          {tab === 'book' && (
+          {tab === 'book' && (() => {
+            const currentBook = content.books && content.books[selectedBookIndex]
+              ? content.books[selectedBookIndex]
+              : { label: 'Book Sample', url: content.bookSampleUrl, downloadUrl: content.bookDownloadUrl };
+            const sampleUrl = currentBook.url;
+            const downloadUrl = currentBook.downloadUrl || currentBook.url;
+
+            return (
+              <div className="p-6">
+                {content.books && content.books.length > 1 && (
+                  <div className="mb-4 flex flex-wrap items-center gap-2">
+                    <span className="text-xs font-bold text-slate-500 mr-1">Choose Edition:</span>
+                    {content.books.map((b, idx) => (
+                      <button
+                        key={b.label}
+                        onClick={() => setSelectedBookIndex(idx)}
+                        className={`rounded-xl px-3.5 py-1.5 text-xs font-semibold transition-all ${
+                          idx === selectedBookIndex
+                            ? 'bg-[#2C1B54] text-white shadow-sm'
+                            : 'bg-white text-slate-600 border border-slate-200 hover:border-[#6843E6]/40'
+                        }`}
+                      >
+                        {b.label}
+                      </button>
+                    ))}
+                  </div>
+                )}
+                <div className="mb-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+                  <div className="flex items-center gap-3">
+                    <img
+                      src="/images/digital-minds-logo.png"
+                      alt="Digital Minds Publishing"
+                      className="h-6 w-auto object-contain"
+                    />
+                    <span className="h-3.5 w-px bg-slate-200" />
+                    <span className="text-xs font-medium text-slate-500">
+                      {currentBook.label || 'Interactive Grade Sample'} · KG3–G12 Editions Available
+                    </span>
+                  </div>
+                  <div className="flex flex-wrap items-center gap-2.5">
+                    <RoyalButton
+                      href="https://digitalminds-publishing.com/en/schoolbooks/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      variant="secondary"
+                      size="sm"
+                    >
+                      <BookOpen size={13} />
+                      <span>All Grades &amp; Full Books Catalog</span>
+                      <ExternalLink size={12} />
+                    </RoyalButton>
+                    <RoyalButton
+                      href={downloadUrl !== '#' ? downloadUrl : sampleUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      variant="primary"
+                      size="sm"
+                    >
+                      <ExternalLink size={13} />
+                      <span>Open Full Screen</span>
+                    </RoyalButton>
+                  </div>
+                </div>
+                <div className="aspect-[4/5] overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm sm:aspect-[16/10]">
+                  <iframe
+                    key={sampleUrl}
+                    src={sampleUrl}
+                    title="Book Sample"
+                    allowFullScreen
+                    className="h-full w-full border-0"
+                  />
+                </div>
+              </div>
+            );
+          })()}
+
+          {tab === 'scope' && track.scopeAndSequenceUrl && (
             <div className="p-6">
-              <div className="mb-4 flex items-center justify-between">
-                <span className="text-xs font-medium text-slate-400">
-                  Interactive Literature Sample
-                </span>
-                <RoyalButton
-                  href={content.bookDownloadUrl !== '#' ? content.bookDownloadUrl : content.bookSampleUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  variant="primary"
-                  size="sm"
-                >
-                  <ExternalLink size={13} />
-                  <span>Open Full Screen</span>
-                </RoyalButton>
+              <div className="mb-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+                <div className="flex items-center gap-2.5">
+                  <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-[#2C1B54]/10 text-[#2C1B54]">
+                    <FileText size={14} />
+                  </span>
+                  <div>
+                    <span className="block text-xs font-bold text-[#0F172A]">
+                      {track.title} — Official Scope &amp; Sequence ({track.id === 'business' ? 'KG3 – Grade 12' : 'Grade 1 – Grade 9'})
+                    </span>
+                    <span className="block text-[11px] text-slate-400">
+                      Complete unit-by-unit academic syllabus &amp; progression matrix
+                    </span>
+                  </div>
+                </div>
+                <div className="flex flex-wrap items-center gap-2.5">
+                  <RoyalButton
+                    href={track.scopeAndSequenceUrl}
+                    download
+                    variant="secondary"
+                    size="sm"
+                  >
+                    <Download size={13} />
+                    <span>Download PDF</span>
+                  </RoyalButton>
+                  <RoyalButton
+                    href={track.scopeAndSequenceUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    variant="primary"
+                    size="sm"
+                  >
+                    <ExternalLink size={13} />
+                    <span>Open Full Screen</span>
+                  </RoyalButton>
+                </div>
               </div>
               <div className="aspect-[4/5] overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm sm:aspect-[16/10]">
                 <iframe
-                  src={content.bookSampleUrl}
-                  title="Book Sample"
-                  allowFullScreen
+                  src={track.scopeAndSequenceUrl}
+                  title={`${track.title} Scope & Sequence`}
                   className="h-full w-full border-0"
                 />
               </div>

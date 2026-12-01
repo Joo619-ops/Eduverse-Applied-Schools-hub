@@ -7,6 +7,7 @@ const links = [
   { label: 'Tracks', href: '#tracks' },
   { label: 'Projects', href: '#projects' },
   { label: 'Certificates', href: '#certificates' },
+  { label: 'LMS Tour', href: '#lms-walkthrough' },
   { label: 'Standards', href: '#standards' },
   { label: 'Operations', href: '#how-it-works' },
   { label: 'Pilot', href: '#pilot' },

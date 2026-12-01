@@ -64,7 +64,7 @@ export default function Hero() {
             transition={{ duration: 0.8, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
             className="relative flex items-center justify-center lg:col-span-6 xl:col-span-6"
           >
-            <div className="relative flex h-[440px] w-[440px] sm:h-[520px] sm:w-[520px] lg:h-[580px] lg:w-[580px] items-center justify-center">
+            <div className="relative flex h-[310px] w-[310px] sm:h-[520px] sm:w-[520px] lg:h-[580px] lg:w-[580px] items-center justify-center">
 
               {/* Concentric SVG orbital rings with animated indicator dots */}
               <svg
