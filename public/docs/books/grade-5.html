@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grade 5 () — Outcomes & Study Plan | Digital Minds</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: #F4F3FF;
+      color: #150568;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1.5px solid #DDD6FE;
+      padding: 12px 20px;
+      box-shadow: 0 4px 18px rgba(21, 5, 104, 0.08);
+    }
+    .topbar-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      font-weight: 700;
+      color: #150568;
+      background: #F3EEFF;
+      border: 1px solid #D6C0FC;
+      padding: 8px 14px;
+      border-radius: 999px;
+    }
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: #150568;
+      color: #FFFFFF;
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 11px 22px;
+      border-radius: 999px;
+      border: 2px solid #38BDF8;
+      box-shadow: 0 6px 18px rgba(21, 5, 104, 0.22);
+      cursor: pointer;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .back-btn:hover {
+      background: #230B8E;
+      transform: translateY(-1px);
+    }
+    .back-btn:active {
+      transform: translateY(0);
+    }
+    .arrow-badge {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #6843E6;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+    main {
+      flex: 1;
+      max-width: 1240px;
+      width: 100%;
+      margin: 20px auto;
+      padding: 0 16px;
+    }
+    .sheet-frame {
+      background: #FFFFFF;
+      border: 1.5px solid #DDD6FE;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 12px 34px rgba(21, 5, 104, 0.10);
+    }
+    .sheet-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .bottom-bar {
+      max-width: 1220px;
+      width: 100%;
+      margin: 4px auto 34px;
+      padding: 0 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      text-align: center;
+    }
+    .back-btn-lg {
+      padding: 14px 32px;
+      font-size: 17px;
+    }
+    .helper-note {
+      font-size: 13px;
+      color: #4C457A;
+    }
+    @media (max-width: 640px) {
+      .topbar { padding: 10px 12px; }
+      .brand-tag { font-size: 12px; padding: 6px 11px; }
+      .back-btn { width: 100%; font-size: 14px; padding: 10px 16px; }
+      .back-btn-lg { width: 100%; font-size: 15px; padding: 13px 20px; }
+      main { margin: 12px auto; padding: 0 10px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <span class="brand-tag">Grade 5 • Tech Series • </span>
+      <a href="https://eduverse-schools-hub.vercel.app/docs/digital-minds-egypt-proposal.pdf#page=8" class="back-btn" onclick="return returnToProposal(event);">
+        <span class="arrow-badge">&#8592;</span>
+        <span>Back to Proposal (K&#8211;12 Books Gallery)</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <div class="sheet-frame">
+      <img src="/docs/books/grade-5.png" alt="Digital Minds Grade 5 Learning Outcomes &amp; 11-Week Study Plan" />
+    </div>
+  </main>
+
+  <footer class="bottom-bar">
+    <a href="https://eduverse-schools-hub.vercel.app/docs/digital-minds-egypt-proposal.pdf#page=8" class="back-btn back-btn-lg" onclick="return returnToProposal(event);">
+      <span class="arrow-badge">&#8592;</span>
+      <span>Back to Proposal (K&#8211;12 Books Gallery)</span>
+    </a>
+    <p class="helper-note">Returns directly to Slide 8 of the Digital Minds K&#8211;12 Applied Tech Proposal.</p>
+  </footer>
+
+  <script>
+    function returnToProposal(e) {
+      e.preventDefault();
+      // Try closing tab first if opened inside an app/popup that allows it
+      window.close();
+      // If browser blocks closing an app-launched tab, open Slide 8 of the hosted Proposal PDF directly
+      setTimeout(function () {
+        window.location.href = "https://eduverse-schools-hub.vercel.app/docs/digital-minds-egypt-proposal.pdf#page=8";
+      }, 150);
+      return false;
+    }
+  </script>
+</body>
+</html>
