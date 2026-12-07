@@ -1,8 +1,12 @@
 import { motion } from 'framer-motion';
-import { ArrowDown, ChevronDown } from 'lucide-react';
+import { ArrowDown, ChevronDown, Building2, Users } from 'lucide-react';
+import { useAudience } from '../context/AudienceContext';
 import RoyalButton from './ui/RoyalButton';
 
 export default function Hero() {
+  const { audience, openGateway } = useAudience();
+  const isParent = audience === 'parent';
+
   return (
     <section className="relative flex flex-col justify-between overflow-hidden bg-[#F7F9FC]">
       {/* ── Architectural Hairline Grid with Soft Radial Mask ── */}
@@ -27,20 +31,49 @@ export default function Hero() {
             transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
             className="flex flex-col items-start lg:col-span-6 xl:col-span-6 z-10"
           >
+            <button
+              type="button"
+              onClick={openGateway}
+              className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#D6C0FC] bg-white px-3.5 py-1.5 text-xs font-bold text-[#150568] shadow-sm transition hover:border-[#6843E6]"
+            >
+              {isParent ? (
+                <Users size={13} className="text-[#6843E6]" />
+              ) : (
+                <Building2 size={13} className="text-[#150568]" />
+              )}
+              <span>
+                {isParent
+                  ? 'Parent & Student Portal (B2C) · Switch View'
+                  : 'Schools & Institutions Hub (B2B) · Switch View'}
+              </span>
+            </button>
+
             <h1 className="font-heading text-5xl font-bold tracking-tight text-[#0F172A] sm:text-6xl lg:text-[4.25rem] leading-[1.05]">
-              Applied Tech.
-              <br />
-              Built for Schools.
+              {isParent ? (
+                <>
+                  Future Skills.
+                  <br />
+                  Built for Your Child.
+                </>
+              ) : (
+                <>
+                  Applied Tech.
+                  <br />
+                  Built for Schools.
+                </>
+              )}
             </h1>
 
             <p className="mt-5 max-w-lg text-base leading-relaxed text-[#64748B] sm:text-lg">
-              Applied education for a smarter generation—turnkey KG3–G12 curricula, textbooks, and LMS in AI, Programming, Cybersecurity, and Business.
+              {isParent
+                ? 'Live 24-level applied training led by certified Eduverse instructors—building real skills and graduation projects in AI, Coding, Cybersecurity, and Business.'
+                : 'Applied education for a smarter generation—turnkey KG3–G12 curricula, textbooks, and LMS in AI, Programming, Cybersecurity, and Business.'}
             </p>
 
             <div className="mt-9 flex items-center gap-6">
               {/* Tactile Royal CTA Button */}
               <RoyalButton href="#tracks" variant="primary" size="md">
-                <span>Explore Curricula</span>
+                <span>{isParent ? 'Explore Training & Outcomes' : 'Explore Curricula & Plans'}</span>
                 <ArrowDown size={14} />
               </RoyalButton>
 

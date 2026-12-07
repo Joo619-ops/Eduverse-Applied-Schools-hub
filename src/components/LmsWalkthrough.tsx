@@ -1,5 +1,6 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { useAudience } from '../context/AudienceContext';
 import {
   Sparkles,
   GraduationCap,
@@ -189,12 +190,28 @@ const KNOWLEDGE_LIBRARY_URL =
   'https://script.google.com/macros/s/AKfycbxoGIeGQ9Btf8ehSHPmKIPx4iYwsV60xqGBHvmquu-0BV4LXp6fJifiQP8GmsEPJrY/exec';
 
 export default function LmsWalkthrough() {
-  const [activeRoleId, setActiveRoleId] = useState<string>('teacher');
+  const { audience } = useAudience();
+  const isParent = audience === 'parent';
+
+  const visibleRoles = isParent
+    ? WALKTHROUGH_ROLES.filter((r) => r.id === 'student' || r.id === 'parent')
+    : WALKTHROUGH_ROLES;
+
+  const [activeRoleId, setActiveRoleId] = useState<string>(
+    isParent ? 'parent' : 'teacher'
+  );
   const [activeClipIndex, setActiveClipIndex] = useState<number>(0);
   const [copiedLink, setCopiedLink] = useState<boolean>(false);
 
+  useEffect(() => {
+    if (isParent && activeRoleId === 'teacher') {
+      setActiveRoleId('parent');
+      setActiveClipIndex(0);
+    }
+  }, [isParent, activeRoleId]);
+
   const activeRole =
-    WALKTHROUGH_ROLES.find((r) => r.id === activeRoleId) || WALKTHROUGH_ROLES[0];
+    visibleRoles.find((r) => r.id === activeRoleId) || visibleRoles[0];
   const activeClip = activeRole.clips[activeClipIndex] || activeRole.clips[0];
 
   const handleRoleChange = (roleId: string) => {
@@ -259,22 +276,24 @@ export default function LmsWalkthrough() {
               )}
             </button>
 
-            <a
-              href={KNOWLEDGE_LIBRARY_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-xl bg-[#2C1B54] px-4 py-2.5 text-xs font-semibold text-white shadow-sm transition-all hover:bg-[#3B2570]"
-            >
-              <BookOpen size={14} />
-              <span>Full Training Library</span>
-              <ExternalLink size={12} className="opacity-70" />
-            </a>
+            {!isParent && (
+              <a
+                href={KNOWLEDGE_LIBRARY_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-xl bg-[#2C1B54] px-4 py-2.5 text-xs font-semibold text-white shadow-sm transition-all hover:bg-[#3B2570]"
+              >
+                <BookOpen size={14} />
+                <span>Full Training Library</span>
+                <ExternalLink size={12} className="opacity-70" />
+              </a>
+            )}
           </div>
         </div>
 
         {/* Role Selector Tabs */}
         <div className="mt-10 flex flex-wrap gap-2.5">
-          {WALKTHROUGH_ROLES.map((role) => {
+          {visibleRoles.map((role) => {
             const Icon = role.icon;
             const isActive = role.id === activeRoleId;
             return (

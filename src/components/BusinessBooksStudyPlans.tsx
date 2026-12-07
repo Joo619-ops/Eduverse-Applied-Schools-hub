@@ -70,14 +70,14 @@ export default function BusinessBooksStudyPlans({
           <div className="flex flex-wrap items-center gap-2">
             <span className="inline-flex items-center gap-1.5 rounded-full bg-[#D6C0FC]/45 px-2.5 py-0.5 text-[11px] font-bold text-[#150568]">
               <Briefcase size={11} className="text-[#6843E6]" />
-              Business Books Study Plans · KG3 – Grade 12
+              Business Books Model · KG3 – Grade 12
             </span>
-            <span className="text-xs font-medium text-[#6843E6]">
-              14 Structured Plans
+            <span className="rounded-full bg-[#38BDF8]/15 px-2.5 py-0.5 text-[11px] font-bold text-[#0096D6]">
+              School Teachers + Student Books
             </span>
           </div>
           <p className="mt-1 text-xs text-[#64748B]">
-            24–28 week business &amp; entrepreneurship roadmaps with recurring Project &amp; Business Days (includes Grade 12 Independent &amp; Mini MBA).
+            Student entrepreneurship &amp; Mini MBA textbooks supplied to your school — taught by your school&apos;s teachers (24–28 weeks + Project &amp; Business Days).
           </p>
         </div>
         <a

@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, ArrowUpRight, BookOpen, ExternalLink, FileText } from 'lucide-react';
 import type { Track } from '../data/hubData';
 import { tracks } from '../data/hubData';
+import { useAudience } from '../context/AudienceContext';
 import PhaseModal, { type ModalTab } from './PhaseModal';
 import MagicCard from './ui/MagicCard';
 import RoyalButton from './ui/RoyalButton';
@@ -44,6 +45,8 @@ const phaseItemVariants = {
 };
 
 export default function CurriculumHub({ embedded = false }: { embedded?: boolean }) {
+  const { audience } = useAudience();
+  const isParent = audience === 'parent';
   const [expandedTrack, setExpandedTrack] = useState<string | null>(null);
   const [modalData, setModalData] = useState<{
     track: Track;
@@ -176,7 +179,7 @@ export default function CurriculumHub({ embedded = false }: { embedded?: boolean
                           </motion.button>
                         ))}
 
-                        {track.scopeAndSequenceUrl && (
+                        {!isParent && track.scopeAndSequenceUrl && (
                           <motion.button
                             variants={phaseItemVariants}
                             whileHover={{ y: -2, transition: { duration: 0.15 } }}
@@ -212,8 +215,9 @@ export default function CurriculumHub({ embedded = false }: { embedded?: boolean
           })}
         </div>
 
-        {/* ── Digital Minds Publishing: Complete KG3–G12 Schoolbooks Library Banner ── */}
-        <motion.div
+        {/* ── Digital Minds Publishing: Complete KG3–G12 Schoolbooks Library Banner (School B2B only) ── */}
+        {!isParent && (
+          <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
@@ -262,6 +266,7 @@ export default function CurriculumHub({ embedded = false }: { embedded?: boolean
             </RoyalButton>
           </div>
         </motion.div>
+        )}
 
       {/* Cinematic Interactive Modal */}
       <AnimatePresence>

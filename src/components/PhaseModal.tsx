@@ -14,6 +14,7 @@ import {
   ExternalLink,
 } from 'lucide-react';
 import type { Track } from '../data/hubData';
+import { useAudience } from '../context/AudienceContext';
 import RoyalButton from './ui/RoyalButton';
 
 export type ModalTab = 'roadmap' | 'video' | 'book' | 'scope';
@@ -42,13 +43,19 @@ function formatVideoUrl(url: string) {
 }
 
 export default function PhaseModal({ track, phaseIdx, initialTab = 'roadmap', onClose }: Props) {
-  const [view, setView] = useState<ViewMode>('academic');
-  const [tab, setTab] = useState<ModalTab>(initialTab);
+  const { audience } = useAudience();
+  const isParent = audience === 'parent';
+  const [view, setView] = useState<ViewMode>(isParent ? 'parents' : 'academic');
+  const [tab, setTab] = useState<ModalTab>(
+    isParent && (initialTab === 'book' || initialTab === 'scope') ? 'roadmap' : initialTab
+  );
   const [zoom, setZoom] = useState(1);
   const [selectedBookIndex, setSelectedBookIndex] = useState(0);
   const [currentPhaseIdx, setCurrentPhaseIdx] = useState(phaseIdx);
 
-  const tabs = track.scopeAndSequenceUrl
+  const tabs = isParent
+    ? baseTabs.filter((t) => t.key === 'roadmap' || t.key === 'video')
+    : track.scopeAndSequenceUrl
     ? baseTabs
     : baseTabs.filter((t) => t.key !== 'scope');
 
@@ -128,40 +135,42 @@ export default function PhaseModal({ track, phaseIdx, initialTab = 'roadmap', on
           </div>
 
           <div className="flex shrink-0 items-center gap-3">
-            {/* View Toggle with Fluid Shared-Layout Glide (layoutId) */}
-            <div className="relative flex rounded-full border border-slate-200 bg-slate-100/70 p-0.5 text-xs font-medium">
-              <button
-                onClick={() => setView('academic')}
-                className={`relative z-10 rounded-full px-3.5 py-1.5 transition-colors ${
-                  view === 'academic' ? 'text-white' : 'text-slate-600 hover:text-slate-900'
-                }`}
-              >
-                {view === 'academic' && (
-                  <motion.div
-                    layoutId="activeViewPill"
-                    transition={{ type: 'spring', stiffness: 400, damping: 32 }}
-                    className="absolute inset-0 rounded-full bg-[#2C1B54] shadow-sm"
-                  />
-                )}
-                <span className="relative z-10">Academic View</span>
-              </button>
+            {/* View Toggle (only shown in School mode; Parents stay on Parents View) */}
+            {!isParent && (
+              <div className="relative flex rounded-full border border-slate-200 bg-slate-100/70 p-0.5 text-xs font-medium">
+                <button
+                  onClick={() => setView('academic')}
+                  className={`relative z-10 rounded-full px-3.5 py-1.5 transition-colors ${
+                    view === 'academic' ? 'text-white' : 'text-slate-600 hover:text-slate-900'
+                  }`}
+                >
+                  {view === 'academic' && (
+                    <motion.div
+                      layoutId="activeViewPill"
+                      transition={{ type: 'spring', stiffness: 400, damping: 32 }}
+                      className="absolute inset-0 rounded-full bg-[#2C1B54] shadow-sm"
+                    />
+                  )}
+                  <span className="relative z-10">Academic View</span>
+                </button>
 
-              <button
-                onClick={() => setView('parents')}
-                className={`relative z-10 rounded-full px-3.5 py-1.5 transition-colors ${
-                  view === 'parents' ? 'text-white' : 'text-slate-600 hover:text-slate-900'
-                }`}
-              >
-                {view === 'parents' && (
-                  <motion.div
-                    layoutId="activeViewPill"
-                    transition={{ type: 'spring', stiffness: 400, damping: 32 }}
-                    className="absolute inset-0 rounded-full bg-[#2C1B54] shadow-sm"
-                  />
-                )}
-                <span className="relative z-10">Parents View</span>
-              </button>
-            </div>
+                <button
+                  onClick={() => setView('parents')}
+                  className={`relative z-10 rounded-full px-3.5 py-1.5 transition-colors ${
+                    view === 'parents' ? 'text-white' : 'text-slate-600 hover:text-slate-900'
+                  }`}
+                >
+                  {view === 'parents' && (
+                    <motion.div
+                      layoutId="activeViewPill"
+                      transition={{ type: 'spring', stiffness: 400, damping: 32 }}
+                      className="absolute inset-0 rounded-full bg-[#2C1B54] shadow-sm"
+                    />
+                  )}
+                  <span className="relative z-10">Parents View</span>
+                </button>
+              </div>
+            )}
 
             <button
               onClick={onClose}

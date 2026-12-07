@@ -106,16 +106,16 @@ export default function TrainingModelStudyPlans({
           {/* Compact Top Bar: Description + Full PDF Download */}
           <div className="mb-5 flex flex-col gap-3 rounded-2xl border border-slate-200/80 bg-white px-5 py-4 sm:flex-row sm:items-center sm:justify-between">
             <div>
-              <div className="flex items-center gap-2">
+              <div className="flex flex-wrap items-center gap-2">
                 <span className="rounded-full bg-[#2C1B54]/10 px-2.5 py-0.5 text-[11px] font-bold text-[#2C1B54]">
                   Tech Book Model · Grades 1–9
                 </span>
-                <span className="text-xs font-medium text-[#6843E6]">
-                  11-Week School Term
+                <span className="rounded-full bg-[#38BDF8]/15 px-2.5 py-0.5 text-[11px] font-bold text-[#0096D6]">
+                  School Teachers + Student Books
                 </span>
               </div>
               <p className="mt-1 text-xs text-[#64748B]">
-                4 Coding + 4 AI + 2 Cybersecurity + 1 Final Tech Capstone Project + Parents&apos; Corner.
+                Taught by your school&apos;s ICT teachers using supplied student textbooks &amp; LMS (11 weeks: 4 Coding + 4 AI + 2 Cybersecurity + 1 Capstone).
               </p>
             </div>
             <a
@@ -280,16 +280,16 @@ export default function TrainingModelStudyPlans({
           {/* Compact Top Bar */}
           <div className="mb-5 flex flex-col gap-3 rounded-2xl border border-slate-200/80 bg-white px-5 py-4 sm:flex-row sm:items-center sm:justify-between">
             <div>
-              <div className="flex items-center gap-2">
+              <div className="flex flex-wrap items-center gap-2">
                 <span className="rounded-full bg-[#2C1B54]/10 px-2.5 py-0.5 text-[11px] font-bold text-[#2C1B54]">
                   Training Model · 24 Levels
                 </span>
-                <span className="text-xs font-medium text-[#6843E6]">
-                  Applied Intensive Track (KG3–G12)
+                <span className="rounded-full bg-[#6843E6]/10 px-2.5 py-0.5 text-[11px] font-bold text-[#6843E6]">
+                  Taught Directly by Eduverse Instructors
                 </span>
               </div>
               <p className="mt-1 text-xs text-[#64748B]">
-                Progressive intensive program (12 applied lessons per level: 4 Programming + 4 AI + 4 Cybersecurity).
+                Turnkey applied training delivered by certified Eduverse instructors for Schools &amp; B2C Parents (12 lessons per level: Programming, AI &amp; Cybersecurity).
               </p>
             </div>
             <a
