@@ -18,8 +18,6 @@ interface AudienceContextValue {
 
 const AudienceContext = createContext<AudienceContextValue | null>(null);
 
-const STORAGE_KEY = 'eduverse_hub_audience_v1';
-
 function detectInitialAudience(): {
   mode: AudienceMode;
   fromUrl: boolean;
@@ -32,6 +30,7 @@ function detectInitialAudience(): {
   const urlMode = params.get('mode')?.toLowerCase();
   const hash = window.location.hash.toLowerCase();
 
+  // Only skip the welcoming Entry Gateway if an explicit audience link (?mode=parent / ?mode=school / #parent / #school) is used
   if (urlMode === 'parent' || hash === '#parent' || hash === '#b2c') {
     return { mode: 'parent', fromUrl: true };
   }
@@ -42,17 +41,9 @@ function detectInitialAudience(): {
     hash === '#tech-plans' ||
     hash === '#business-plans' ||
     hash === '#study-plans' ||
-    hash === '#business-study-plans' ||
-    hash === '#training-plans' ||
-    hash === '#lms-walkthrough' ||
-    hash === '#tracks'
+    hash === '#business-study-plans'
   ) {
     return { mode: 'school', fromUrl: true };
-  }
-
-  const saved = window.sessionStorage.getItem(STORAGE_KEY);
-  if (saved === 'parent' || saved === 'school') {
-    return { mode: saved, fromUrl: true };
   }
 
   return { mode: 'school', fromUrl: false };
@@ -65,9 +56,6 @@ export function AudienceProvider({ children }: { children: ReactNode }) {
 
   const setAudience = (mode: AudienceMode) => {
     setAudienceState(mode);
-    if (typeof window !== 'undefined') {
-      window.sessionStorage.setItem(STORAGE_KEY, mode);
-    }
   };
 
   const selectAudienceFromGateway = (mode: AudienceMode) => {

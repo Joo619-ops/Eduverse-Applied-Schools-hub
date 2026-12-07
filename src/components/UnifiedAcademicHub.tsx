@@ -15,6 +15,7 @@ import { useAudience } from '../context/AudienceContext';
 import CurriculumHub from './CurriculumHub';
 import TrainingModelStudyPlans from './TrainingModelStudyPlans';
 import BusinessBooksStudyPlans from './BusinessBooksStudyPlans';
+import ParentGradeExplorer from './ParentGradeExplorer';
 
 export type AcademicHubTab =
   | 'overview'
@@ -173,12 +174,12 @@ export default function UnifiedAcademicHub() {
             </span>
             <h2 className="mt-2 font-heading text-3xl font-bold tracking-tight text-[#0F172A] sm:text-4xl">
               {isParent
-                ? 'Training Study Plans & Learning Outcomes'
+                ? "Select Your Child's Grade"
                 : 'Explore Curricula & Study Plans'}
             </h2>
             <p className="mt-2.5 text-sm leading-relaxed text-[#64748B] sm:text-base">
               {isParent
-                ? 'Inspect what your child will learn across all age stages and explore our 24-level applied training program taught by Eduverse instructors.'
+                ? "Pick your child's school grade below to immediately see their matched Training Study Plans (taught by Eduverse instructors) and Learning Outcomes."
                 : 'Choose between School-Delivered Book Models (your teachers + student books) and our Eduverse-Delivered Training Model (our instructors).'}
             </p>
           </motion.div>
@@ -191,120 +192,114 @@ export default function UnifiedAcademicHub() {
             {copied ? (
               <>
                 <Check size={14} className="text-emerald-600" />
-                <span className="text-emerald-700">Direct Tab Link Copied</span>
+                <span className="text-emerald-700">
+                  {isParent ? 'Parent Link Copied' : 'Direct Tab Link Copied'}
+                </span>
               </>
             ) : (
               <>
                 <Link2 size={14} className="text-[#6843E6]" />
                 <span>
-                  Share Link to{' '}
-                  {isParent && currentTabDef.parentLabel
-                    ? currentTabDef.parentLabel
-                    : currentTabDef.label}
+                  {isParent
+                    ? 'Copy Parent Portal Link'
+                    : `Share Link to ${currentTabDef.label}`}
                 </span>
               </>
             )}
           </button>
         </div>
 
-        {/* ── Unmistakable Interactive Selector Prompt + Segmented Tray ── */}
-        <div className="mt-8 rounded-3xl border-2 border-[#6843E6]/25 bg-[#EAE6F8]/80 p-3 shadow-inner sm:p-4">
-          <div className="mb-3 flex flex-wrap items-center justify-between gap-2 px-1">
-            <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#150568]">
-              <MousePointerClick size={15} className="text-[#6843E6]" />
-              <span>
-                Step 1 · Select a {isParent ? 'Training View' : 'Delivery Model'} to
-                Explore:
-              </span>
-            </div>
-            <span className="rounded-full bg-white px-3 py-0.5 text-[11px] font-bold text-[#6843E6] shadow-sm">
-              Showing:{' '}
-              {isParent && currentTabDef.parentLabel
-                ? currentTabDef.parentLabel
-                : currentTabDef.label}
-            </span>
+        {/* ── Parent Mode: Grade-First Simplified Experience ── */}
+        {isParent ? (
+          <div className="mt-8">
+            <ParentGradeExplorer />
           </div>
+        ) : (
+          <>
+            {/* ── School Mode: Unmistakable Interactive Selector Prompt + Segmented Tray ── */}
+            <div className="mt-8 rounded-3xl border-2 border-[#6843E6]/25 bg-[#EAE6F8]/80 p-3 shadow-inner sm:p-4">
+              <div className="mb-3 flex flex-wrap items-center justify-between gap-2 px-1">
+                <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#150568]">
+                  <MousePointerClick size={15} className="text-[#6843E6]" />
+                  <span>Step 1 · Select a Delivery Model to Explore:</span>
+                </div>
+                <span className="rounded-full bg-white px-3 py-0.5 text-[11px] font-bold text-[#6843E6] shadow-sm">
+                  Showing: {currentTabDef.label}
+                </span>
+              </div>
 
-          <div
-            className={`grid gap-2.5 ${
-              visibleTabs.length === 2
-                ? 'grid-cols-1 sm:grid-cols-2'
-                : 'grid-cols-1 sm:grid-cols-2 lg:grid-cols-4'
-            }`}
-          >
-            {visibleTabs.map((tab) => {
-              const Icon = tab.icon;
-              const isActive = tab.id === activeTab;
-              const displayLabel =
-                isParent && tab.parentLabel ? tab.parentLabel : tab.label;
-              const displaySub =
-                isParent && tab.parentSublabel ? tab.parentSublabel : tab.sublabel;
+              <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
+                {HUB_TABS.map((tab) => {
+                  const Icon = tab.icon;
+                  const isActive = tab.id === activeTab;
 
-              return (
-                <button
-                  key={tab.id}
-                  type="button"
-                  onClick={() => handleSelectTab(tab)}
-                  aria-pressed={isActive}
-                  className={`group relative flex flex-col justify-between rounded-2xl border-2 p-3.5 text-left transition-all duration-200 cursor-pointer ${
-                    isActive
-                      ? 'border-[#150568] bg-[#150568] text-white shadow-lg shadow-[#150568]/20 ring-2 ring-[#6843E6]/35'
-                      : 'border-white bg-white text-[#150568] shadow-sm hover:-translate-y-0.5 hover:border-[#6843E6]/60 hover:shadow-md'
-                  }`}
-                >
-                  <div className="flex w-full items-center justify-between gap-2">
-                    <span
-                      className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wide ${
+                  return (
+                    <button
+                      key={tab.id}
+                      type="button"
+                      onClick={() => handleSelectTab(tab)}
+                      aria-pressed={isActive}
+                      className={`group relative flex flex-col justify-between rounded-2xl border-2 p-3.5 text-left transition-all duration-200 cursor-pointer ${
                         isActive
-                          ? 'bg-[#6843E6] text-white'
-                          : 'bg-[#F7F6FF] text-[#6843E6] border border-[#D6C0FC]/60'
+                          ? 'border-[#150568] bg-[#150568] text-white shadow-lg shadow-[#150568]/20 ring-2 ring-[#6843E6]/35'
+                          : 'border-white bg-white text-[#150568] shadow-sm hover:-translate-y-0.5 hover:border-[#6843E6]/60 hover:shadow-md'
                       }`}
                     >
-                      <Icon size={11} />
-                      <span>{tab.deliveryTag}</span>
-                    </span>
+                      <div className="flex w-full items-center justify-between gap-2">
+                        <span
+                          className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wide ${
+                            isActive
+                              ? 'bg-[#6843E6] text-white'
+                              : 'bg-[#F7F6FF] text-[#6843E6] border border-[#D6C0FC]/60'
+                          }`}
+                        >
+                          <Icon size={11} />
+                          <span>{tab.deliveryTag}</span>
+                        </span>
 
-                    {isActive ? (
-                      <CheckCircle2 size={16} className="shrink-0 text-[#38BDF8]" />
-                    ) : (
-                      <Circle
-                        size={16}
-                        className="shrink-0 text-slate-300 group-hover:text-[#6843E6]"
-                      />
-                    )}
-                  </div>
+                        {isActive ? (
+                          <CheckCircle2 size={16} className="shrink-0 text-[#38BDF8]" />
+                        ) : (
+                          <Circle
+                            size={16}
+                            className="shrink-0 text-slate-300 group-hover:text-[#6843E6]"
+                          />
+                        )}
+                      </div>
 
-                  <div className="mt-2.5">
-                    <div className="font-heading text-sm font-bold leading-snug">
-                      {displayLabel}
-                    </div>
-                    <div
-                      className={`mt-0.5 text-[11px] font-medium leading-snug ${
-                        isActive ? 'text-[#D6C0FC]' : 'text-slate-500'
-                      }`}
-                    >
-                      {displaySub}
-                    </div>
-                  </div>
-                </button>
-              );
-            })}
-          </div>
-        </div>
+                      <div className="mt-2.5">
+                        <div className="font-heading text-sm font-bold leading-snug">
+                          {tab.label}
+                        </div>
+                        <div
+                          className={`mt-0.5 text-[11px] font-medium leading-snug ${
+                            isActive ? 'text-[#D6C0FC]' : 'text-slate-500'
+                          }`}
+                        >
+                          {tab.sublabel}
+                        </div>
+                      </div>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
 
-        {/* Active Tab Viewport */}
-        <div className="mt-7">
-          {activeTab === 'overview' && <CurriculumHub embedded />}
-          {!isParent && activeTab === 'tech-plans' && (
-            <TrainingModelStudyPlans mode="book" embedded />
-          )}
-          {!isParent && activeTab === 'business-plans' && (
-            <BusinessBooksStudyPlans embedded />
-          )}
-          {activeTab === 'training-plans' && (
-            <TrainingModelStudyPlans mode="training" embedded />
-          )}
-        </div>
+            {/* Active Tab Viewport */}
+            <div className="mt-7">
+              {activeTab === 'overview' && <CurriculumHub embedded />}
+              {activeTab === 'tech-plans' && (
+                <TrainingModelStudyPlans mode="book" embedded />
+              )}
+              {activeTab === 'business-plans' && (
+                <BusinessBooksStudyPlans embedded />
+              )}
+              {activeTab === 'training-plans' && (
+                <TrainingModelStudyPlans mode="training" embedded />
+              )}
+            </div>
+          </>
+        )}
       </div>
     </section>
   );
