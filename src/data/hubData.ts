@@ -295,8 +295,11 @@ export interface OpCard {
   body: string;
 }
 
+export type StudentProjectCategory = 'tech' | 'business';
+
 export interface StudentProject {
   id: string;
+  category: StudentProjectCategory;
   title: string;
   studentName?: string;
   grade: string;
@@ -306,11 +309,14 @@ export interface StudentProject {
   thumbnail: string;
   duration: string;
   award?: string;
+  isVertical?: boolean;
 }
 
 export const studentProjects: StudentProject[] = [
+  // ── Technology, Coding & Cybersecurity Projects ──
   {
     id: 'touleen-cyber-evaluator',
+    category: 'tech',
     title: 'CyberGuard: Password Strength & Vulnerability Auditor',
     studentName: 'Touleen Moamen Ghoneim',
     grade: 'Grade 10 · High School',
@@ -323,6 +329,7 @@ export const studentProjects: StudentProject[] = [
   },
   {
     id: 'roaa-flight-engine',
+    category: 'tech',
     title: 'AeroBook: Automated Flight Reservation Engine',
     studentName: 'Roaa Elzaablawy',
     grade: 'Grade 8 · Middle School',
@@ -335,6 +342,7 @@ export const studentProjects: StudentProject[] = [
   },
   {
     id: 'mona-web-assessment',
+    category: 'tech',
     title: 'Interactive Web Assessment Portal & Live Timer',
     studentName: 'Mona Zeineldin',
     grade: 'Grade 9 · Middle School',
@@ -347,6 +355,7 @@ export const studentProjects: StudentProject[] = [
   },
   {
     id: 'tennis-ball-physics',
+    category: 'tech',
     title: 'AceServe: 2D Tennis Arcade & Ball Physics',
     studentName: 'Eduverse Sports Tech Team',
     grade: 'Grade 4 · Upper Primary',
@@ -359,6 +368,7 @@ export const studentProjects: StudentProject[] = [
   },
   {
     id: 'interactive-quizbot',
+    category: 'tech',
     title: 'SmartMentor: Conversational Educational Quizbot',
     studentName: 'Eduverse Learner',
     grade: 'Grade 6 · Middle School',
@@ -371,6 +381,7 @@ export const studentProjects: StudentProject[] = [
   },
   {
     id: 'ocean-ecosystem-sim',
+    category: 'tech',
     title: 'AquaQuest: Marine Ecosystem & Predator Chase',
     studentName: 'Eduverse Young Coder',
     grade: 'Grade 5 · Upper Primary',
@@ -383,6 +394,7 @@ export const studentProjects: StudentProject[] = [
   },
   {
     id: 'aya-labyrinth-maze',
+    category: 'tech',
     title: 'StarNav: Labyrinth Maze & Coordinate Quest',
     studentName: 'Aya Rashad',
     grade: 'Grade 4 · Upper Primary',
@@ -395,6 +407,7 @@ export const studentProjects: StudentProject[] = [
   },
   {
     id: 'ayman-traffic-crossing',
+    category: 'tech',
     title: 'CrossSafe: Traffic Safety & Obstacle Crossing',
     studentName: 'Ayman Farghaly',
     grade: 'Grade 3 · Lower Primary',
@@ -404,6 +417,89 @@ export const studentProjects: StudentProject[] = [
     thumbnail: '/images/projects/K-pF4Gl2ni8.jpg',
     duration: '0:07 min',
     award: 'Junior Coder Milestone',
+  },
+
+  // ── Business, Entrepreneurship & Mini MBA Projects ──
+  {
+    id: 'mindguard-wearables-pitch',
+    category: 'business',
+    title: 'MindGuard Wearables: Health-Tech Startup Pitch',
+    studentName: 'Eduverse Mini MBA Founder',
+    grade: 'High School · Mini MBA',
+    summary: 'An investor-ready health-tech pitch for a minimalist stress-monitoring wristband and wellness app. Backed by a 50-user survey (85% demand), SWOT & PESTEL strategy, $18 cost vs. $30 price (66.7% ROI on 1,000 units), KPI dashboard, biometric privacy ethics, and a $50,000 seed ask.',
+    techStack: ['Lean Startup', 'SWOT & PESTEL', 'Unit Economics (66.7% ROI)', 'Investor Pitch Deck'],
+    videoUrl: 'https://www.youtube.com/embed/PIm1gc5_ILg',
+    thumbnail: '/images/projects/PIm1gc5_ILg.jpg',
+    duration: '3:53 min',
+    award: 'Executive Mini MBA Pitch Distinction',
+  },
+  {
+    id: 'pizza-fox-campus-startup',
+    category: 'business',
+    title: 'Pizza Fox: Hybrid Campus Delivery Startup',
+    studentName: 'Eduverse Business Founder',
+    grade: 'Middle School · Business',
+    summary: 'A complete hybrid venture pitch delivering hot, customizable pizzas to campus via an online order form. Covers primary research with 20 students, SWOT analysis, a 3-flavor MVP, transparent unit economics (30 EGP cost · 50 EGP price · 20 EGP profit), and eco-friendly ethical operations.',
+    techStack: ['Hybrid Business Model', 'MVP & SWOT', 'Value-Based Pricing', 'Ethical Operations'],
+    videoUrl: 'https://www.youtube.com/embed/H1vAKRz9LlQ',
+    thumbnail: '/images/projects/H1vAKRz9LlQ.jpg',
+    duration: '4:45 min',
+    award: 'Outstanding Campus Venture Pitch',
+  },
+  {
+    id: 'handmade-accessories-venture',
+    category: 'business',
+    title: 'Handmade Accessories Brand: From Hobby to First Orders',
+    studentName: 'Grade 3 Young Entrepreneur',
+    grade: 'Grade 3 · Lower Primary',
+    summary: 'A real-world young founder presentation sharing how she turned decorating beaded bracelets and necklaces into a growing micro-business—validating classmate demand, reinvesting savings into supplies, partnering with parents on promotion, and building her own brand.',
+    techStack: ['Micro-Entrepreneurship', 'Reinvesting Profits', 'Product Craft', 'Marketing & Promotion'],
+    videoUrl: 'https://www.youtube.com/embed/HUZqzN6K1js',
+    thumbnail: '/images/projects/HUZqzN6K1js.jpg',
+    duration: '2:00 min',
+    award: 'Young Founder Real-Venture Honor',
+    isVertical: true,
+  },
+  {
+    id: 'money-through-time-payment-mission',
+    category: 'business',
+    title: 'Money Through Time & The Payment Mission',
+    studentName: 'Eduverse Junior Presenter',
+    grade: 'Lower Primary · Business',
+    summary: 'A live slide-assisted financial literacy presentation exploring the history of money and walking through a real supermarket "Payment Mission"—purchasing 5 juices at 2.50 SAR each, paying with two 10 SAR notes, and accurately verifying paper and coin change.',
+    techStack: ['Financial Literacy', 'Currency & Change', 'Smart Budgeting', 'Public Presentation'],
+    videoUrl: 'https://www.youtube.com/embed/kHoU5srogJI',
+    thumbnail: '/images/projects/kHoU5srogJI.jpg',
+    duration: '1:52 min',
+    award: 'Financial Literacy Presentation Star',
+  },
+  {
+    id: 'art-class-supplies-microbusiness',
+    category: 'business',
+    title: 'Art Class Rescue: Classroom Supplies Micro-Business',
+    studentName: 'Eduverse Young Founder',
+    grade: 'Lower Primary · Business',
+    summary: 'A creative early-entrepreneurship pitch solving an everyday classroom problem when classmates forget glue, paper, or scissors—introducing tangible goods, flexible "pay later" customer care, and parent-assisted WhatsApp pre-orders.',
+    techStack: ['Problem Discovery', 'Goods vs. Services', 'Customer Empathy', 'Community Pre-Orders'],
+    videoUrl: 'https://www.youtube.com/embed/9EOkhSlHuuo',
+    thumbnail: '/images/projects/9EOkhSlHuuo.jpg',
+    duration: '1:42 min',
+    award: 'Creative Problem-Solver Pitch',
+    isVertical: true,
+  },
+  {
+    id: 'pencils-and-mini-canteen-pitch',
+    category: 'business',
+    title: 'Classroom Pencils & Mini Canteen Venture Pitch',
+    studentName: 'Eduverse Junior Entrepreneur',
+    grade: 'Lower Primary · Business',
+    summary: 'A concise business pitch addressing two everyday student needs: supplying pencils to classmates and launching a mini school canteen offering cookies, fruits, juice, and sandwiches while distinguishing goods, services, and customer feedback.',
+    techStack: ['Needs Identification', 'Goods & Services', 'Customer Discovery', 'First Business Idea'],
+    videoUrl: 'https://www.youtube.com/embed/cP3-NL9O95E',
+    thumbnail: '/images/projects/cP3-NL9O95E.jpg',
+    duration: '0:43 min',
+    award: 'Junior Entrepreneurship Milestone',
+    isVertical: true,
   },
 ];
 
