@@ -1,5 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { motion, useInView, animate } from 'framer-motion';
+import { FileDown } from 'lucide-react';
+import { useAudience } from '../context/AudienceContext';
 
 interface Metric {
   target: number;
@@ -67,15 +69,25 @@ const globalStandards = [
 ];
 
 const partnerSchools = [
-  'Futures Language School',
+  'Futures Language Schools',
+  'Donia Al-Ajyal International',
   'Nile Private Schools',
   'Sakr Immersion Schools',
+  'Royal International Schools',
+  'Matrix International Schools',
   'Al-Andalus Private Schools',
   'Irtiqaa International',
   'Oakwood International',
-  'Manar Al-Alem',
-  'Tabuk International',
-  'Obekan',
+  'Manar Al-Alem International',
+  'Nahj International Schools',
+  'Al-Sarawat National Schools',
+  'Tabuk International Schools',
+  'Elite Obhur International',
+  'Ali Mubarak Private Schools',
+  'Al-Falah International',
+  'Norwich International College',
+  'Helalia Language School',
+  'Obeikan',
   'Sunlight International',
 ];
 
@@ -101,28 +113,44 @@ function AnimatedCounter({ target, suffix = '' }: { target: number; suffix?: str
 }
 
 export default function TrustAccreditation() {
+  const { audience } = useAudience();
+  const isParent = audience === 'parent';
+
   return (
     <section id="standards" className="relative overflow-hidden bg-[#09090B] py-24 sm:py-32 text-white border-t border-white/10">
       <div className="relative mx-auto max-w-6xl px-6">
 
         {/* Section Heading — Editorial Luxury Typography */}
-        <motion.div
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.2 }}
-          transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-          className="mb-16 max-w-xl"
-        >
-          <span className="font-mono text-xs uppercase tracking-widest text-[#C29FFA]">
-            Accredited Global Reach
-          </span>
-          <h2 className="mt-2.5 font-heading text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">
-            Institutional Trust &amp; Standards
-          </h2>
-          <p className="mt-3.5 text-base text-slate-400">
-            Validated by international accreditation bodies and government ministries across the Middle East and worldwide.
-          </p>
-        </motion.div>
+        <div className="mb-16 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+            className="max-w-xl"
+          >
+            <span className="font-mono text-xs uppercase tracking-widest text-[#C29FFA]">
+              Accredited Global Reach
+            </span>
+            <h2 className="mt-2.5 font-heading text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">
+              Institutional Trust &amp; Standards
+            </h2>
+            <p className="mt-3.5 text-base text-slate-400">
+              Validated by international accreditation bodies and government ministries across the Middle East and worldwide.
+            </p>
+          </motion.div>
+
+          {!isParent && (
+            <a
+              href="/docs/Eduverse_Company_Profile.pdf"
+              download
+              className="inline-flex shrink-0 items-center gap-2 self-start rounded-xl border border-[#C29FFA]/30 bg-white/[0.06] px-4 py-2.5 text-xs font-semibold text-white transition hover:border-[#C29FFA]/60 hover:bg-[#6843E6]/25 md:self-auto"
+            >
+              <FileDown size={15} className="text-[#C29FFA]" />
+              <span>Download Company Profile (PDF)</span>
+            </a>
+          )}
+        </div>
 
         {/* ── 1. Editorial Metrics Row (Borderless, Separated Only by Thin Hairlines) ── */}
         <div className="border-y border-white/10 py-10 md:py-14 my-14">

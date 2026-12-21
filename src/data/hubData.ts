@@ -33,6 +33,7 @@ export interface Track {
   icon: string; // Lucide icon name
   color: string; // accent hex
   scopeAndSequenceUrl?: string;
+  learningOutcomesPdfUrl?: string;
   phases: Phase[];
 }
 
@@ -45,6 +46,7 @@ export const tracks: Track[] = [
     icon: 'Briefcase',
     color: '#C29FFA',
     scopeAndSequenceUrl: '/docs/business-scope-sequence.pdf',
+    learningOutcomesPdfUrl: '/docs/learning-outcomes/Eduverse_Business_Learning_Outcomes.pdf',
     phases: [
       {
         id: 'lower-primary',
@@ -107,6 +109,7 @@ export const tracks: Track[] = [
     icon: 'Brain',
     color: '#00B4D8',
     scopeAndSequenceUrl: '/docs/ai-scope-sequence.pdf',
+    learningOutcomesPdfUrl: '/docs/learning-outcomes/Eduverse_AI_Learning_Outcomes.pdf',
     phases: [
       {
         id: 'lower-primary',
@@ -114,7 +117,7 @@ export const tracks: Track[] = [
         grades: 'KG3 – Grade 3',
         content: {
           academicImage: '/images/ai-lower-academic.webp',
-          parentsImage: '/images/ai-lower-academic.webp',
+          parentsImage: '/images/ai-parents.webp',
           videoUrl: 'https://www.youtube.com/embed/Qn6e3WJ4At0',
           bookSampleUrl: 'https://heyzine.com/flip-book/f6c06c3b4d.html',
           bookDownloadUrl: 'https://heyzine.com/flip-book/f6c06c3b4d.html',
@@ -127,7 +130,7 @@ export const tracks: Track[] = [
         grades: 'Grade 4 – Grade 6',
         content: {
           academicImage: '/images/ai-upper-academic.webp',
-          parentsImage: '/images/ai-upper-academic.webp',
+          parentsImage: '/images/ai-parents.webp',
           videoUrl: 'https://www.youtube.com/embed/Qn6e3WJ4At0',
           bookSampleUrl: 'https://heyzine.com/flip-book/6463b6ad3c.html',
           bookDownloadUrl: 'https://heyzine.com/flip-book/6463b6ad3c.html',
@@ -140,7 +143,7 @@ export const tracks: Track[] = [
         grades: 'Grade 7 – Grade 9',
         content: {
           academicImage: '/images/ai-middle-academic.webp',
-          parentsImage: '/images/ai-middle-academic.webp',
+          parentsImage: '/images/ai-parents.webp',
           videoUrl: 'https://www.youtube.com/embed/Qn6e3WJ4At0',
           bookSampleUrl: 'https://heyzine.com/flip-book/47386ee56c.html',
           bookDownloadUrl: 'https://heyzine.com/flip-book/47386ee56c.html',
@@ -153,7 +156,7 @@ export const tracks: Track[] = [
         grades: 'Grade 10 – Grade 12',
         content: {
           academicImage: '/images/ai-senior-academic.webp',
-          parentsImage: '/images/ai-senior-academic.webp',
+          parentsImage: '/images/ai-parents.webp',
           videoUrl: 'https://www.youtube.com/embed/Qn6e3WJ4At0',
           bookSampleUrl: 'https://heyzine.com/flip-book/47386ee56c.html',
           bookDownloadUrl: 'https://heyzine.com/flip-book/47386ee56c.html',
@@ -169,6 +172,7 @@ export const tracks: Track[] = [
     icon: 'Code',
     color: '#C29FFA',
     scopeAndSequenceUrl: '/docs/programming-scope-sequence.pdf',
+    learningOutcomesPdfUrl: '/docs/learning-outcomes/Eduverse_Programming_Learning_Outcomes.pdf',
     phases: [
       {
         id: 'lower-primary',
@@ -176,7 +180,7 @@ export const tracks: Track[] = [
         grades: 'KG3 – Grade 3',
         content: {
           academicImage: '/images/programming-lower-academic.webp',
-          parentsImage: '/images/programming-lower-academic.webp',
+          parentsImage: '/images/programming-parents.webp',
           videoUrl: 'https://www.youtube.com/embed/_VVrm11L9OM',
           bookSampleUrl: 'https://heyzine.com/flip-book/869c14bc5b.html',
           bookDownloadUrl: 'https://heyzine.com/flip-book/869c14bc5b.html',
@@ -189,7 +193,7 @@ export const tracks: Track[] = [
         grades: 'Grade 4 – Grade 6',
         content: {
           academicImage: '/images/programming-upper-academic.webp',
-          parentsImage: '/images/programming-upper-academic.webp',
+          parentsImage: '/images/programming-parents.webp',
           videoUrl: 'https://www.youtube.com/embed/_VVrm11L9OM',
           bookSampleUrl: 'https://heyzine.com/flip-book/e609f9e7a2.html',
           bookDownloadUrl: 'https://heyzine.com/flip-book/e609f9e7a2.html',
@@ -202,7 +206,7 @@ export const tracks: Track[] = [
         grades: 'Grade 7 – Grade 9',
         content: {
           academicImage: '/images/programming-middle-academic.webp',
-          parentsImage: '/images/programming-middle-academic.webp',
+          parentsImage: '/images/programming-parents.webp',
           videoUrl: 'https://www.youtube.com/embed/_VVrm11L9OM',
           bookSampleUrl: 'https://heyzine.com/flip-book/3097d9b0bb.html',
           bookDownloadUrl: 'https://heyzine.com/flip-book/3097d9b0bb.html',
@@ -215,7 +219,7 @@ export const tracks: Track[] = [
         grades: 'Grade 10 – Grade 12',
         content: {
           academicImage: '/images/programming-senior-academic.webp',
-          parentsImage: '/images/programming-senior-academic.webp',
+          parentsImage: '/images/programming-parents.webp',
           videoUrl: 'https://www.youtube.com/embed/_VVrm11L9OM',
           bookSampleUrl: 'https://heyzine.com/flip-book/3097d9b0bb.html',
           bookDownloadUrl: 'https://heyzine.com/flip-book/3097d9b0bb.html',
@@ -231,6 +235,7 @@ export const tracks: Track[] = [
     icon: 'ShieldCheck',
     color: '#00B4D8',
     scopeAndSequenceUrl: '/docs/cybersecurity-scope-sequence.pdf',
+    learningOutcomesPdfUrl: '/docs/learning-outcomes/Eduverse_Cybersecurity_Learning_Outcomes.pdf',
     phases: [
       {
         id: 'lower-primary',
@@ -238,10 +243,10 @@ export const tracks: Track[] = [
         grades: 'KG3 – Grade 3',
         content: {
           academicImage: '/images/cyber-lower-academic.webp',
-          parentsImage: '/images/cyber-lower-academic.webp',
+          parentsImage: '/images/cyber-parents.webp',
           videoUrl: 'https://www.youtube.com/embed/-vCqWb7elTA',
-          bookSampleUrl: 'https://heyzine.com/flip-book/e609f9e7a2.html',
-          bookDownloadUrl: 'https://heyzine.com/flip-book/e609f9e7a2.html',
+          bookSampleUrl: 'https://heyzine.com/flip-book/869c14bc5b.html',
+          bookDownloadUrl: 'https://heyzine.com/flip-book/869c14bc5b.html',
           summary: 'Digital citizenship, online safety, and privacy awareness for KG3 – Grade 3. Young learners practice safe browsing habits, password basics, and responsible digital behavior.',
         },
       },
@@ -251,7 +256,7 @@ export const tracks: Track[] = [
         grades: 'Grade 4 – Grade 6',
         content: {
           academicImage: '/images/cyber-upper-academic.webp',
-          parentsImage: '/images/cyber-upper-academic.webp',
+          parentsImage: '/images/cyber-parents.webp',
           videoUrl: 'https://www.youtube.com/embed/-vCqWb7elTA',
           bookSampleUrl: 'https://heyzine.com/flip-book/e609f9e7a2.html',
           bookDownloadUrl: 'https://heyzine.com/flip-book/e609f9e7a2.html',
@@ -264,10 +269,10 @@ export const tracks: Track[] = [
         grades: 'Grade 7 – Grade 9',
         content: {
           academicImage: '/images/cyber-middle-academic.webp',
-          parentsImage: '/images/cyber-middle-academic.webp',
+          parentsImage: '/images/cyber-parents.webp',
           videoUrl: 'https://www.youtube.com/embed/-vCqWb7elTA',
-          bookSampleUrl: 'https://heyzine.com/flip-book/e609f9e7a2.html',
-          bookDownloadUrl: 'https://heyzine.com/flip-book/e609f9e7a2.html',
+          bookSampleUrl: 'https://heyzine.com/flip-book/3097d9b0bb.html',
+          bookDownloadUrl: 'https://heyzine.com/flip-book/3097d9b0bb.html',
           summary: 'Network architecture, firewall rules, and defensive security for Grade 7 – Grade 9. Learners analyze network packets, authentication protocols, and system vulnerabilities.',
         },
       },
@@ -277,10 +282,10 @@ export const tracks: Track[] = [
         grades: 'Grade 10 – Grade 12',
         content: {
           academicImage: '/images/cyber-senior-academic.webp',
-          parentsImage: '/images/cyber-senior-academic.webp',
+          parentsImage: '/images/cyber-parents.webp',
           videoUrl: 'https://www.youtube.com/embed/-vCqWb7elTA',
-          bookSampleUrl: 'https://heyzine.com/flip-book/e609f9e7a2.html',
-          bookDownloadUrl: 'https://heyzine.com/flip-book/e609f9e7a2.html',
+          bookSampleUrl: 'https://heyzine.com/flip-book/3097d9b0bb.html',
+          bookDownloadUrl: 'https://heyzine.com/flip-book/3097d9b0bb.html',
           summary: 'Ethical hacking, penetration testing, and security auditing for Grade 10 – Grade 12. Students write automated security validators in Python and practice incident response.',
         },
       },
@@ -516,7 +521,7 @@ export const operationalCards: OpCard[] = [
   },
   {
     icon: 'GraduationCap',
-    title: 'ICT Faculty Training (ICTodEd)',
+    title: 'ICT Faculty Training (ICT CodeEd)',
     body: "Certified Eduverse instructors or specialized training to upskill your school's ICT teachers in AI & modern pedagogy.",
   },
   {
@@ -565,6 +570,9 @@ export interface TrainingStage {
   pdfUrl: string;
   description: string;
 }
+
+export const TRAINING_MODEL_FULL_PDF =
+  '/docs/training-model/Eduverse_Training_Model_All_Levels_01_to_24.pdf';
 
 export const trainingStages: TrainingStage[] = [
   {

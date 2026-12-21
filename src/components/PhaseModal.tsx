@@ -135,42 +135,90 @@ export default function PhaseModal({ track, phaseIdx, initialTab = 'roadmap', on
           </div>
 
           <div className="flex shrink-0 items-center gap-3">
-            {/* View Toggle (only shown in School mode; Parents stay on Parents View) */}
-            {!isParent && (
-              <div className="relative flex rounded-full border border-slate-200 bg-slate-100/70 p-0.5 text-xs font-medium">
-                <button
-                  onClick={() => setView('academic')}
-                  className={`relative z-10 rounded-full px-3.5 py-1.5 transition-colors ${
-                    view === 'academic' ? 'text-white' : 'text-slate-600 hover:text-slate-900'
-                  }`}
-                >
-                  {view === 'academic' && (
-                    <motion.div
-                      layoutId="activeViewPill"
-                      transition={{ type: 'spring', stiffness: 400, damping: 32 }}
-                      className="absolute inset-0 rounded-full bg-[#2C1B54] shadow-sm"
-                    />
-                  )}
-                  <span className="relative z-10">Academic View</span>
-                </button>
+            {/* View Toggle (available in both School and Parent modes with tailored labels) */}
+            <div className="relative flex rounded-full border border-slate-200 bg-slate-100/70 p-0.5 text-xs font-medium">
+              {isParent ? (
+                <>
+                  <button
+                    onClick={() => {
+                      setView('parents');
+                      setZoom(1);
+                    }}
+                    className={`relative z-10 rounded-full px-3.5 py-1.5 transition-colors ${
+                      view === 'parents' ? 'text-white' : 'text-slate-600 hover:text-slate-900'
+                    }`}
+                  >
+                    {view === 'parents' && (
+                      <motion.div
+                        layoutId="activeViewPill"
+                        transition={{ type: 'spring', stiffness: 400, damping: 32 }}
+                        className="absolute inset-0 rounded-full bg-[#6843E6] shadow-sm"
+                      />
+                    )}
+                    <span className="relative z-10">Parent Overview</span>
+                  </button>
 
-                <button
-                  onClick={() => setView('parents')}
-                  className={`relative z-10 rounded-full px-3.5 py-1.5 transition-colors ${
-                    view === 'parents' ? 'text-white' : 'text-slate-600 hover:text-slate-900'
-                  }`}
-                >
-                  {view === 'parents' && (
-                    <motion.div
-                      layoutId="activeViewPill"
-                      transition={{ type: 'spring', stiffness: 400, damping: 32 }}
-                      className="absolute inset-0 rounded-full bg-[#2C1B54] shadow-sm"
-                    />
-                  )}
-                  <span className="relative z-10">Parents View</span>
-                </button>
-              </div>
-            )}
+                  <button
+                    onClick={() => {
+                      setView('academic');
+                      setZoom(1);
+                    }}
+                    className={`relative z-10 rounded-full px-3.5 py-1.5 transition-colors ${
+                      view === 'academic' ? 'text-white' : 'text-slate-600 hover:text-slate-900'
+                    }`}
+                  >
+                    {view === 'academic' && (
+                      <motion.div
+                        layoutId="activeViewPill"
+                        transition={{ type: 'spring', stiffness: 400, damping: 32 }}
+                        className="absolute inset-0 rounded-full bg-[#2C1B54] shadow-sm"
+                      />
+                    )}
+                    <span className="relative z-10">Stage Details</span>
+                  </button>
+                </>
+              ) : (
+                <>
+                  <button
+                    onClick={() => {
+                      setView('academic');
+                      setZoom(1);
+                    }}
+                    className={`relative z-10 rounded-full px-3.5 py-1.5 transition-colors ${
+                      view === 'academic' ? 'text-white' : 'text-slate-600 hover:text-slate-900'
+                    }`}
+                  >
+                    {view === 'academic' && (
+                      <motion.div
+                        layoutId="activeViewPill"
+                        transition={{ type: 'spring', stiffness: 400, damping: 32 }}
+                        className="absolute inset-0 rounded-full bg-[#2C1B54] shadow-sm"
+                      />
+                    )}
+                    <span className="relative z-10">Academic View</span>
+                  </button>
+
+                  <button
+                    onClick={() => {
+                      setView('parents');
+                      setZoom(1);
+                    }}
+                    className={`relative z-10 rounded-full px-3.5 py-1.5 transition-colors ${
+                      view === 'parents' ? 'text-white' : 'text-slate-600 hover:text-slate-900'
+                    }`}
+                  >
+                    {view === 'parents' && (
+                      <motion.div
+                        layoutId="activeViewPill"
+                        transition={{ type: 'spring', stiffness: 400, damping: 32 }}
+                        className="absolute inset-0 rounded-full bg-[#2C1B54] shadow-sm"
+                      />
+                    )}
+                    <span className="relative z-10">Parents View</span>
+                  </button>
+                </>
+              )}
+            </div>
 
             <button
               onClick={onClose}
@@ -216,25 +264,46 @@ export default function PhaseModal({ track, phaseIdx, initialTab = 'roadmap', on
         <div className="relative flex-1 overflow-auto bg-[#F7F9FC]">
           {tab === 'roadmap' && (
             <div className="relative p-6">
-              <div className="absolute right-8 top-8 z-10 flex gap-1.5">
-                <button
-                  onClick={() => setZoom((z) => Math.max(0.5, z - 0.25))}
-                  className="flex h-8 w-8 items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-600 shadow-sm transition hover:bg-slate-50 active:scale-95"
-                >
-                  <ZoomOut size={14} />
-                </button>
-                <button
-                  onClick={() => setZoom((z) => Math.min(3, z + 0.25))}
-                  className="flex h-8 w-8 items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-600 shadow-sm transition hover:bg-slate-50 active:scale-95"
-                >
-                  <ZoomIn size={14} />
-                </button>
+              <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
+                <span className="text-xs font-medium text-slate-500">
+                  {view === 'parents'
+                    ? `${track.title} — Family-Friendly Parents Overview (KG3–G12)`
+                    : `${track.title} — ${phase.label} (${phase.grades}) Learning Outcomes`}
+                </span>
+                <div className="flex flex-wrap items-center gap-2">
+                  {track.learningOutcomesPdfUrl && (
+                    <a
+                      href={track.learningOutcomesPdfUrl}
+                      download
+                      className="inline-flex items-center gap-1.5 rounded-lg bg-[#2C1B54] px-3 py-1.5 text-xs font-semibold text-white shadow-sm transition hover:bg-[#6843E6]"
+                    >
+                      <Download size={13} />
+                      <span>Download Learning Outcomes PDF</span>
+                    </a>
+                  )}
+                  <div className="flex gap-1">
+                    <button
+                      onClick={() => setZoom((z) => Math.max(0.5, z - 0.25))}
+                      aria-label="Zoom out"
+                      className="flex h-8 w-8 items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-600 shadow-sm transition hover:bg-slate-50 active:scale-95"
+                    >
+                      <ZoomOut size={14} />
+                    </button>
+                    <button
+                      onClick={() => setZoom((z) => Math.min(3, z + 0.25))}
+                      aria-label="Zoom in"
+                      className="flex h-8 w-8 items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-600 shadow-sm transition hover:bg-slate-50 active:scale-95"
+                    >
+                      <ZoomIn size={14} />
+                    </button>
+                  </div>
+                </div>
               </div>
               <div className="flex min-h-[380px] items-center justify-center overflow-auto rounded-2xl border border-slate-200/80 bg-white p-4 shadow-sm">
                 <img
                   src={image}
                   alt={`${phase.label} – ${view}`}
-                  className="max-h-[500px] w-auto rounded-lg object-contain transition-transform duration-200"
+                  className="max-h-[540px] w-auto rounded-lg object-contain transition-transform duration-200"
                   style={{ transform: `scale(${zoom})`, transformOrigin: 'center center' }}
                 />
               </div>

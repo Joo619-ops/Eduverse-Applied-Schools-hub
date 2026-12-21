@@ -16,6 +16,7 @@ import {
 import {
   tracks,
   trainingLevels,
+  TRAINING_MODEL_FULL_PDF,
   type Track,
   type TrainingLevel,
 } from '../data/hubData';
@@ -147,17 +148,29 @@ export default function ParentGradeExplorer() {
             </p>
           </div>
 
-          <button
-            type="button"
-            onClick={() => setShowAllLevels((prev) => !prev)}
-            className="inline-flex shrink-0 items-center gap-1.5 self-start rounded-xl border border-slate-200 bg-white px-4 py-2 text-xs font-bold text-[#150568] shadow-sm transition hover:border-[#6843E6]/50 sm:self-auto"
-          >
-            <span>
-              {showAllLevels
-                ? `Show Only ${activeGrade.label} Plans`
-                : 'Browse All 24 Levels'}
-            </span>
-          </button>
+          <div className="flex flex-wrap items-center gap-2 self-start sm:self-auto">
+            {showAllLevels && (
+              <a
+                href={TRAINING_MODEL_FULL_PDF}
+                download
+                className="inline-flex shrink-0 items-center gap-1.5 rounded-xl bg-[#150568] px-3.5 py-2 text-xs font-bold text-white shadow-sm transition hover:bg-[#6843E6]"
+              >
+                <Download size={13} />
+                <span>All 24 Levels PDF</span>
+              </a>
+            )}
+            <button
+              type="button"
+              onClick={() => setShowAllLevels((prev) => !prev)}
+              className="inline-flex shrink-0 items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-4 py-2 text-xs font-bold text-[#150568] shadow-sm transition hover:border-[#6843E6]/50"
+            >
+              <span>
+                {showAllLevels
+                  ? `Show Only ${activeGrade.label} Plans`
+                  : 'Browse All 24 Levels'}
+              </span>
+            </button>
+          </div>
         </div>
 
         <div
@@ -247,16 +260,26 @@ export default function ParentGradeExplorer() {
       {/* ── STEP 2B: Learning Outcomes Visual Maps for Child's Stage ── */}
       <div>
         <div className="mb-4">
-          <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#6843E6]">
-            Visual Learning Outcomes · {activeGrade.stageLabel}
-          </span>
-          <h3 className="mt-1 font-heading text-xl font-bold text-[#150568] sm:text-2xl">
-            What Your Child Will Master in {activeGrade.label}
-          </h3>
-          <p className="mt-1 text-xs text-[#64748B] sm:text-sm">
-            Click any track below to view the full Parent Learning Outcomes roadmap and watch a
-            quick overview video.
-          </p>
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+              <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#6843E6]">
+                Visual Learning Outcomes · {activeGrade.stageLabel}
+              </span>
+              <h3 className="mt-1 font-heading text-xl font-bold text-[#150568] sm:text-2xl">
+                What Your Child Will Master in {activeGrade.label}
+              </h3>
+              <p className="mt-1 text-xs text-[#64748B] sm:text-sm">
+                Click any track below to view the Parent Overview poster, inspect {activeGrade.stageLabel} stage details, watch an intro video, or download the Learning Outcomes PDF.
+              </p>
+            </div>
+            <a
+              href="#projects"
+              className="inline-flex shrink-0 items-center gap-1.5 self-start rounded-xl border border-[#D6C0FC] bg-white px-3.5 py-2 text-xs font-bold text-[#6843E6] shadow-xs transition hover:border-[#6843E6] hover:text-[#150568] sm:self-auto"
+            >
+              <span>Watch Real Student Projects (Tech &amp; Business)</span>
+              <ArrowUpRight size={13} />
+            </a>
+          </div>
         </div>
 
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">

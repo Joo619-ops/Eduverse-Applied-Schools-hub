@@ -220,7 +220,8 @@ export default function LmsWalkthrough() {
   };
 
   const handleCopyDirectLink = () => {
-    const url = `${window.location.origin}/#lms-walkthrough`;
+    const query = isParent ? '?mode=parent' : '?mode=school';
+    const url = `${window.location.origin}/${query}#lms-walkthrough`;
     navigator.clipboard.writeText(url);
     setCopiedLink(true);
     setTimeout(() => setCopiedLink(false), 2500);
@@ -252,8 +253,9 @@ export default function LmsWalkthrough() {
               Experience the Eduverse LMS in Action
             </h2>
             <p className="mt-3 text-base leading-relaxed text-[#64748B]">
-              Switch between school roles below to watch real, concise screen recordings of how
-              teachers, students, and parents operate on the platform daily.
+              {isParent
+                ? 'Switch between the Parent and Student portals below to watch real, concise screen recordings of how your child learns and how you track monthly progress.'
+                : 'Switch between school roles below to watch real, concise screen recordings of how teachers, students, and parents operate on the platform daily.'}
             </p>
           </motion.div>
 
@@ -362,7 +364,7 @@ export default function LmsWalkthrough() {
                   </span>
                   <span className="inline-flex items-center gap-1 rounded-full bg-white px-2.5 py-0.5 text-xs font-medium text-slate-500 border border-slate-200">
                     <PlayCircle size={12} className="text-[#6843E6]" />
-                    {activeClip.duration} min
+                    {activeClip.duration}
                   </span>
                 </div>
 

@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ChevronDown, ArrowUpRight, BookOpen, ExternalLink, FileText } from 'lucide-react';
+import { ChevronDown, ArrowUpRight, BookOpen, ExternalLink, FileText, Download } from 'lucide-react';
 import type { Track } from '../data/hubData';
 import { tracks } from '../data/hubData';
 import { useAudience } from '../context/AudienceContext';
@@ -205,6 +205,35 @@ export default function CurriculumHub({ embedded = false }: { embedded?: boolean
                               className="text-slate-400 transition-colors group-hover:text-[#2C1B54]"
                             />
                           </motion.button>
+                        )}
+
+                        {track.learningOutcomesPdfUrl && (
+                          <motion.a
+                            variants={phaseItemVariants}
+                            whileHover={{ y: -2, transition: { duration: 0.15 } }}
+                            whileTap={{ scale: 0.99 }}
+                            href={track.learningOutcomesPdfUrl}
+                            download
+                            className="group col-span-2 flex items-center justify-between rounded-xl border border-[#6843E6]/20 bg-[#F7F6FF]/80 px-4 py-2.5 text-left shadow-xs transition-all hover:border-[#6843E6]/45 hover:bg-white hover:shadow-sm"
+                          >
+                            <div className="flex items-center gap-2.5">
+                              <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-[#6843E6]/10 text-[#6843E6]">
+                                <Download size={14} />
+                              </span>
+                              <div>
+                                <span className="block text-xs font-semibold text-[#150568]">
+                                  Learning Outcomes Pack (All 4 Stages + Parents View)
+                                </span>
+                                <span className="block text-[11px] text-[#64748B]">
+                                  Ready-to-share PDF covering KG3 – Grade 12
+                                </span>
+                              </div>
+                            </div>
+                            <Download
+                              size={14}
+                              className="text-[#6843E6] transition-transform group-hover:translate-y-0.5"
+                            />
+                          </motion.a>
                         )}
                       </motion.div>
                     </motion.div>

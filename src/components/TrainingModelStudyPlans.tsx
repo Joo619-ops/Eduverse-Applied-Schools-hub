@@ -18,6 +18,7 @@ import {
   bookStages,
   bookGrades,
   BOOK_MODEL_FULL_PDF,
+  TRAINING_MODEL_FULL_PDF,
   type TrainingLevel,
   type TrainingStage,
   type BookGrade,
@@ -293,12 +294,12 @@ export default function TrainingModelStudyPlans({
               </p>
             </div>
             <a
-              href={activeTrainingStage.pdfUrl}
+              href={TRAINING_MODEL_FULL_PDF}
               download
               className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-[#2C1B54] px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-[#3B2570]"
             >
               <Download size={14} />
-              <span>Download Stage PDF ({activeTrainingStage.levelRange})</span>
+              <span>Download Full Training PDF (L1–L24)</span>
             </a>
           </div>
 

@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Award, CheckCircle2, ZoomIn, X, ShieldCheck, Download } from 'lucide-react';
+import { useAudience } from '../context/AudienceContext';
 import MagicCard from './ui/MagicCard';
 
 interface Certificate {
@@ -51,6 +52,8 @@ const certificates: Certificate[] = [
 ];
 
 export default function Certifications() {
+  const { audience } = useAudience();
+  const isParent = audience === 'parent';
   const [activeCert, setActiveCert] = useState<Certificate | null>(null);
 
   return (
@@ -143,7 +146,7 @@ export default function Certifications() {
                 {/* Card Content & Highlights */}
                 <div className="flex flex-1 flex-col justify-between p-7 sm:p-8">
                   <div>
-                    <span className="font-mono text-xs font-semibold uppercase tracking-wider text-[#C29FFA]">
+                    <span className="font-mono text-xs font-semibold uppercase tracking-wider text-[#6843E6]">
                       {cert.issuer}
                     </span>
 
@@ -216,8 +219,12 @@ export default function Certifications() {
           </div>
 
           <div className="flex flex-col gap-1.5 border-t sm:border-t-0 sm:border-l border-slate-100 pt-4 sm:pt-0 sm:pl-6">
-            <span className="font-mono text-xs font-bold text-[#2C1B54]">03 / Turnkey Issuance</span>
-            <h4 className="font-heading text-sm font-bold text-[#0F172A]">Zero Overhead for School Staff</h4>
+            <span className="font-mono text-xs font-bold text-[#2C1B54]">
+              {isParent ? '03 / Direct Issuance' : '03 / Turnkey Issuance'}
+            </span>
+            <h4 className="font-heading text-sm font-bold text-[#0F172A]">
+              {isParent ? 'Evaluated & Delivered Directly' : 'Zero Overhead for School Staff'}
+            </h4>
             <p className="text-xs leading-relaxed text-[#64748B]">
               Eduverse audits student project rubrics, grades portfolios, and delivers physical and digital certificates directly.
             </p>
